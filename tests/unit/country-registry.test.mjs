@@ -51,8 +51,8 @@ test('the maintained registry has complete names, continents and flags', async (
     isoOverridesPath: new URL('../../src/data/noc-iso-overrides.json', import.meta.url)
   });
   const continents = new Set(['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']);
-  assert.equal(countries.length, 205);
-  assert.equal(new Set(countries.map((country) => country.noc)).size, 205);
+  assert.equal(countries.length, 206);
+  assert.equal(new Set(countries.map((country) => country.noc)).size, 206);
   for (const legacy of ['LIB', 'MAL', 'SIN', 'RHO'])
     assert.equal(
       countries.some((country) => country.noc === legacy),
