@@ -1,0 +1,28 @@
+{
+  "agent": "gymnastics (ministral-14b retry)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Artistic: 12 mannen + 8 vrouwen apparatus World Cup quota's (top 2 per apparatus) nog niet toegekend; 2026/2027 World Cup Series pending.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Artistic.pdf",
+      "whyUncertain": "Rules-only; geen NOC bevestigd. De agent gaf noc 'UNCERTAIN' — geen candidate."
+    },
+    {
+      "claim": "Rhythmic: BRA/ESP/JPN group en BUL/GER/ITA individual staan al in dataset; extra 2 group + 4 individual quota's via WK 2026 nog pending.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.2%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Rhythmic.pdf",
+      "whyUncertain": "WK 2026 results pending; geen bevestigde NOCs."
+    },
+    {
+      "claim": "Trampoline: 0 cards in runtime.json; quota's pas via 2027 Trampoline World Cup Series (Baku), top 2 per gender.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.4%20-%20Appendix%20to%20the%20TRA%20World%20Cup%20Rules%202025-2028_Olympic%20Qualification.pdf",
+      "whyUncertain": "Event pas juni 2027."
+    }
+  ],
+  "summary": "0 nieuwe bevestigde quota places in gymnastics t/m 2026-12-01. Bestaande 12 cards (6 artistic teams Rotterdam 2026, 6 rhythmic Frankfurt 2026) dekken de huidige bevestigingen. Trampoline blijft leeg tot 2027 World Cup Series.",
+  "monitoringSources": [
+    "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Artistic.pdf",
+    "https://www.gymnastics.sport/publicdir/rules/files/en_1.2%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Rhythmic.pdf",
+    "https://www.gymnastics.sport/publicdir/rules/files/en_1.4%20-%20Appendix%20to%20the%20TRA%20World%20Cup%20Rules%202025-2028_Olympic%20Qualification.pdf"
+  ]
+}

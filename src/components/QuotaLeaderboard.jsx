@@ -9,7 +9,7 @@ export default function QuotaLeaderboard({ entries = [], limit = QUOTA_LEADERBOA
     <section className="page-section quota-leaderboard" aria-labelledby="quota-leaderboard-heading">
       <div className="section-heading section-heading--flush">
         <div>
-          <p className="eyebrow">Leaderboard · top {limit} max</p>
+          <p className="eyebrow">Leaderboard · top {limit}</p>
           <h2 id="quota-leaderboard-heading">Countries by earned quota places</h2>
         </div>
         <div className="heading-meta">

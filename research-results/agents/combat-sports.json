@@ -1,0 +1,41 @@
+{
+  "agent": "combat-sports (deepseek retry)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Boxing: 0 quota's; kwalificatieperiode start 1 apr 2027 (WK Astana), alle 248 plaatsen nog onverdeeld. Wel host country quota 3M+3W=6 (zie usa-host-verified).",
+      "sourceUrl": "https://worldboxing.org/wp-content/uploads/2026/05/Qualification-System-LA28-Boxing.pdf",
+      "whyUncertain": "not_yet_started"
+    },
+    {
+      "claim": "Judo: 0 quota's via ranking (periode 15 jun 2026 - 12 jun 2028); WK Baku 2026 was ranking-only. Host quota 14 (zie usa-host-verified).",
+      "sourceUrl": "https://www.ijf.org/inside-ijf/documents/26",
+      "whyUncertain": "ranking_only"
+    },
+    {
+      "claim": "Taekwondo: 0 quota's; ranking publicatie 6 jan 2028; Grand Slam 2027. Host quota 4 (zie usa-host-verified).",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TKW-LA28-Qualification-System.pdf",
+      "whyUncertain": "ranking_only"
+    },
+    {
+      "claim": "Wrestling: 0 quota's; WK 2026 telt alleen voor seeding; quota's via WK 2027/UWW rankings/continentaal 2028. Explicit geen host places (WRE QS).",
+      "sourceUrl": "https://cdn.uww.org/2026-02/01_qs_la28.pdf",
+      "whyUncertain": "not_yet_started"
+    },
+    {
+      "claim": "Fencing: geen enkele officiële FIE/IOC LA28 quota-bevestiging t/m 2026-11-27.",
+      "sourceUrl": "https://fie.org/news",
+      "whyUncertain": "no_official_confirmation"
+    }
+  ],
+  "summary": "0 bevestigde LA28 quota places in de vijf vechtsporten t/m 2026-12-01. Alle kwalificatiepaden starten 2027-2028 of zijn ranking-gebaseerd (nooit bewijs). Eerste echte momenten: boksen WK Astana apr 2027, worstelen WK 2027, taekwondo ranking 6 jan 2028, judo eindlijst medio 2028.",
+  "monitoringSources": [
+    "https://worldboxing.org/competitions/la28-olympics/",
+    "https://www.ijf.org/inside-ijf/documents/26",
+    "https://www.worldtaekwondo.org/",
+    "https://uww.org/articles",
+    "https://fie.org/news",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/"
+  ]
+}

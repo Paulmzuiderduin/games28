@@ -1,0 +1,110 @@
+{
+  "agent": "orchestrator-verificatie (Lima Championship of the Americas)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "usa-shooting-lima-2026-aggregate",
+      "noc": "USA",
+      "sport": "Shooting (Rifle & Pistol)",
+      "disciplines": [
+        "10m Air Pistol Women",
+        "50m Rifle 3 Positions Men",
+        "50m Rifle 3 Positions Women",
+        "10m Air Rifle Women",
+        "+ 4 additional events"
+      ],
+      "subjectType": "noc_quota",
+      "state": "earned",
+      "quotaCount": 8,
+      "qualificationRoute": "15th ISSF Championship of the Americas, Lima (21 Nov - 1 Dec 2026) - 8 of 12 LA28 quota places",
+      "sourceId": "if-shooting",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3524",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "evidence": "olympics.com (30 Nov 2026): 'The United States secured eight of the 12 available shooting quota places for LA28 at the Championship of the Americas in Lima'. ISSF news 5352 confirms event-level: Korkhin (10m AP W), Barnick (50m 3P M), Zaun (50m 3P W), Maddalena (10m AR W).",
+      "notes": "Event-level detail van de overige 4 USA quota's volgt uit de volledige Lima-resultaten; quota's gaan naar de NOC. olympics.com-artikel als aanvullende bron in evidence."
+    },
+    {
+      "id": "per-skeet-men-lima-2026",
+      "noc": "PER",
+      "sport": "Shooting (Shotgun)",
+      "disciplines": ["Skeet Men"],
+      "subjectType": "noc_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "qualificationRoute": "15th ISSF Championship of the Americas, Lima - Skeet Men gold (Pacheco, 34 hits, won shoot-off 16-15 vs USA Elliott)",
+      "sourceId": "if-shooting",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/news/5352",
+      "sourcePublishedAt": "2026-11-26",
+      "verifiedAt": "2026-12-01",
+      "evidence": "ISSF news 5352 (26 Nov 2026): 'Peru's Nicolas Pacheco Espinosa won gold in front of his home supporters... Pacheco prevailed 16–15 to secure the title'. olympics.com 30 Nov: Peru among the NOCs securing LA28 quotas at Lima.",
+      "notes": "Quota belongs to NOC PER."
+    },
+    {
+      "id": "cub-25m-rapid-fire-pistol-men-lima-2026",
+      "noc": "CUB",
+      "sport": "Shooting (Rifle & Pistol)",
+      "disciplines": ["25m Rapid Fire Pistol Men"],
+      "subjectType": "noc_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "qualificationRoute": "15th ISSF Championship of the Americas, Lima - 25m Rapid Fire Pistol Men gold (Jorge Grau Potrille, 23 hits)",
+      "sourceId": "if-shooting",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/news/5352",
+      "sourcePublishedAt": "2026-11-26",
+      "verifiedAt": "2026-12-01",
+      "evidence": "ISSF news 5352: \"Cuba's Jorge Grau Potrille secured the 25m Rapid Fire Pistol Men title, finishing the final with 23 hits.\" olympics.com 30 Nov: Cuba secured LA28 quota at Lima.",
+      "notes": "Quota belongs to NOC CUB."
+    },
+    {
+      "id": "arg-shooting-lima-2026",
+      "noc": "ARG",
+      "sport": "Shooting (Rifle & Pistol)",
+      "disciplines": ["Championship of the Americas Lima 2026 (event TBD)"],
+      "subjectType": "noc_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "qualificationRoute": "15th ISSF Championship of the Americas, Lima - 1 of 12 LA28 quota places",
+      "sourceId": "if-shooting",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3524",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "evidence": "olympics.com (30 Nov 2026): 'The United States secured eight of the 12 available shooting quota places for LA28 at the Championship of the Americas in Lima, with Mexico, Argentina, Cuba and [Peru]...'",
+      "notes": "Event-level detail pending uit volledige Lima-resultaten."
+    },
+    {
+      "id": "mex-shooting-lima-2026",
+      "noc": "MEX",
+      "sport": "Shooting (Rifle & Pistol)",
+      "disciplines": ["Championship of the Americas Lima 2026 (event TBD)"],
+      "subjectType": "noc_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "qualificationRoute": "15th ISSF Championship of the Americas, Lima - 1 of 12 LA28 quota places",
+      "sourceId": "if-shooting",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3524",
+      "sourcePublishedAt": "2026-11-30",
+      "verifiedAt": "2026-12-01",
+      "evidence": "olympics.com (30 Nov 2026): USA 8 of 12, 'with Mexico, Argentina, Cuba and [Peru]' securing the rest.",
+      "notes": "Event-level detail pending."
+    }
+  ],
+  "uncertain": [
+    {
+      "claim": "Resterende 6 Lima-events (10m AR Men, 10m AP Men, 25m Pistol Women, Trap Men/Women, Skeet Women): winnaars nog niet per event geverifieerd; ISSF results-pagina is JS-gedreven.",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3524",
+      "whyUncertain": "Alleen aggregate (USA 8, MEX/ARG/CUB/PER 1 elk) bevestigd via olympics.com; per-event toekenning volgt."
+    }
+  ],
+  "summary": "Lima Championship of the Americas (21 nov-1 dec 2026) leverde 12 LA28 shooting quota places op: USA 8 (deels event-level bevestigd via ISSF news 5352), PER (Skeet Men), CUB (25m RFP Men), ARG 1, MEX 1. Bronnen: olympics.com 30 nov 2026 + issf-sports.org news/5352.",
+  "monitoringSources": [
+    "https://www.issf-sports.org/competitions/olympic-qualification-data",
+    "https://www.issf-sports.org/news/5352",
+    "https://www.olympics.com/en/news/shooting-united-states-peru-argentina-cuba-mexico-secure-la28-quotas-shooting"
+  ]
+}

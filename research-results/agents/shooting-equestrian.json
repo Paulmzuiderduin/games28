@@ -1,0 +1,35 @@
+{
+  "agent": "shooting-equestrian",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Shooting: 5 disciplines zonder NOC in Doha 2026 (50m Rifle 3P Women, 25m Pistol Men, 25m Rapid Fire Pistol Women, Skeet Men, Trap Women) — toekenning pas bij volgende WK/WC events (New Delhi mei 2027, Daegu nov 2027, Cairo okt 2027).",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-tracker/quota-place-by-nation-and-number",
+      "whyUncertain": "Nog geen expliciete toekenning; alleen tracker-,"
+    },
+    {
+      "claim": "Shooting: USA host country places (12 events) nog niet officeel gepubliceerd in structured records.",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3488",
+      "whyUncertain": "Host places moeten door IOC LA28 QS PDF of USOPC expliciet bevestigd worden — zie USA-agent."
+    },
+    {
+      "claim": "Equestrian: 29 team quota's nog open (Jumping 11, Dressage 9, Eventing 9) via regionale kwalificatie-events vanaf december 2026.",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "whyUncertain": "Nog niet toegekend; events starten dec 2026."
+    },
+    {
+      "claim": "ISSF mixed team events: geen officiële kwalificatiemethode gepubliceerd; universality places nog niet toegewezen door IOC.",
+      "sourceUrl": "https://www.issf-sports.org/news/5126",
+      "whyUncertain": "Geen expliciete bron voor toekenning."
+    }
+  ],
+  "summary": "Geen nieuwe bevestigde LA28 quota places in shooting/equestrian t/m 2026-12-01 bovenop de bestaande 34 shooting + 22 equestrian cards. Bestaande dekking: Doha 2026 WK shooting (23 rifle/pistol, 11 shotgun); WK Aachen 2026 equestrian (jumping 8, dressage 6, eventing 7 teams incl. USA). Resterende quota's worden pas toegekend op events vanaf dec 2026 (FEI regionaal) en 2027 (ISSF WC/WC).",
+  "monitoringSources": [
+    "https://www.issf-sports.org/competitions/olympic-qualification-tracker/quota-place-by-nation-and-number",
+    "https://www.issf-sports.org/news/5126",
+    "https://inside.fei.org/fei/games/la28/disciplines",
+    "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+    "https://www.fei.org/stories/sport/la28-equestrian-line-ups-begin-take-shape"
+  ]
+}

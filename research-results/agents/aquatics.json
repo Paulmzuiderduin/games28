@@ -1,0 +1,40 @@
+{
+  "agent": "aquatics (na quality-steer)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "AUS Water Polo men's team quota via continentale pathway (Oceania).",
+      "sourceUrl": "https://www.worldaquatics.com/news/4498571/la28-olympic-games-angeles-2028-water-polo-qualification-system-finalised-ioc-world-aquatics",
+      "whyUncertain": "Evidence is de REGEL ('highest-placed NOC at each continental championship will qualify') uit het QS-goedkeuringsartikel (2026-05-07), NIET een expliciete toekenning aan AUS. Geen results-bron. USA waterpolo host cards staan al in runtime.json."
+    },
+    {
+      "claim": "CHN Artistic Swimming men's team quota via '2026 World Artistic Gymnastics Championships Rotterdam'.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4431689/artistic-swimming-path-to-la-28-confirmed-as-olympic-qualification-system-approved",
+      "whyUncertain": "Hallucinatie: olympisch artistiek zwemmen heeft geen mannenteam; Rotterdam 2026 is WK turnen (FIG). Source is QS-approval artikel, geen allocatie."
+    },
+    {
+      "claim": "CHN/USA/JPN Artistic Swimming women's team quota via WK Rotterdam 2026.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4431689/artistic-swimming-path-to-la-28-confirmed-as-olympic-qualification-system-approved",
+      "whyUncertain": "Evidence is opnieuw de regel-quote ('top 3 NOCs will obtain a quota place'), geen allocatie-aan kondiging met NOC-namen. USA artistic swimming (Open Team + Women's Duet, host) staat al in runtime.json."
+    },
+    {
+      "claim": "Swimming/Open Water/Diving: 0 bevestigde quota's; kwalificatie via WK Budapest 2027, WK Doha 2027, continentale kampioenschappen 2026-2028, World Cup 2027-2028.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4418041/la28-los-angeles-2028-olympic-games-qualification-system-principles-finalised-swimming-open-water-swimming",
+      "whyUncertain": "Correct: systemen zijn goedgekeurd maar allocaties pas 2027-2028. USA host places in diving (4x synchro) en waterpolo staan al in runtime.json."
+    }
+  ],
+  "summary": "0 betrouwbare nieuwe aquatics candidates t/m 2026-12-01. De 5 geclaimde candidates waren rule-quotes/hallucinaties (verkeerde domein, hypothetische bron, FIG/WA-verwarring), dus uncertain. Bestaande dekking in runtime.json: USA host places in Artistic Swimming (2), Diving (4), Water Polo (2). Swimming/Open Water kwalificeren pas vanaf WK Budapest 2027.",
+  "monitoringSources": [
+    "https://www.worldaquatics.com/news",
+    "https://www.olympics.com/ioc/documents/olympic-games/la28",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWM-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/OWS-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWA-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/DIV-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WPO-LA28-Qualification-System.pdf",
+    "https://www.len.eu/",
+    "https://www.aasf.net/",
+    "https://www.teamusa.org/"
+  ]
+}

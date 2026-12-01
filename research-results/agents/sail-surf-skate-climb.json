@@ -1,0 +1,102 @@
+{
+  "agent": "sail-surf-skate-climb (na quality-steer)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "verified-kor-sailing-men-dinghy-asian-games-2026",
+      "noc": "KOR",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "disciplines": ["Men's Dinghy"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games Aichi-Nagoya - Men's Dinghy",
+      "sourceId": "if-sailing",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-aichi-nagoya-2026-republic-of-korea-and-thailand-obtain-first-olympic-sailing-quotas-la-2028",
+      "sourcePublishedAt": "2026-10-03",
+      "verifiedAt": "2026-12-01",
+      "evidence": "South Korea and Thailand obtain first Olympic sailing quotas for LA 2028 through the 2026 Asian Games in Aichi-Nagoya, with Jeemin Ha securing the Men's Dinghy quota place.",
+      "notes": "Eerste bevestigde LA28 zeil-quota via continentaal event."
+    },
+    {
+      "id": "verified-tha-sailing-women-dinghy-asian-games-2026",
+      "noc": "THA",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "disciplines": ["Women's Dinghy"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games Aichi-Nagoya - Women's Dinghy",
+      "sourceId": "if-sailing",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-aichi-nagoya-2026-republic-of-korea-and-thailand-obtain-first-olympic-sailing-quotas-la-2028",
+      "sourcePublishedAt": "2026-10-03",
+      "verifiedAt": "2026-12-01",
+      "evidence": "South Korea and Thailand obtain first Olympic sailing quotas for LA 2028 through the 2026 Asian Games in Aichi-Nagoya, with Sophia Montgomery securing the Women's Dinghy quota place.",
+      "notes": "Eerste bevestigde LA28 zeil-quota via continentaal event."
+    },
+    {
+      "id": "verified-aus-surfing-women-shortboard-wsg-2026",
+      "noc": "AUS",
+      "sport": "Surfing",
+      "disciplines": ["Women's Shortboard"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "teamSizeMax": 3,
+      "qualificationRoute": "2026 ISA World Surfing Games - women's team gold",
+      "sourceId": "if-surfing",
+      "sourceTier": "if",
+      "sourceUrl": "https://isasurf.org/australia-sweeps-2026-isa-world-surfing-games-claims-gold-across-the-board-womens-la28-olympic-slot/",
+      "sourcePublishedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
+      "evidence": "Australia secured the women's LA28 Olympic surfing slot by winning gold in the women's team competition at the 2026 ISA World Surfing Games in Punta Rocas, Peru.",
+      "notes": "Quota via team performance WSG 2026."
+    },
+    {
+      "id": "verified-per-surfing-men-shortboard-wsg-2026",
+      "noc": "PER",
+      "sport": "Surfing",
+      "disciplines": ["Men's Shortboard"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "teamSizeMax": 3,
+      "qualificationRoute": "2026 ISA World Surfing Games - men's team silver",
+      "sourceId": "if-surfing",
+      "sourceTier": "if",
+      "sourceUrl": "https://isasurf.org/australia-sweeps-2026-isa-world-surfing-games-claims-gold-across-the-board-womens-la28-olympic-slot/",
+      "sourcePublishedAt": "2026-11-15",
+      "verifiedAt": "2026-12-01",
+      "evidence": "Peru secured the men's LA28 Olympic surfing slot by winning silver in the men's team competition at the 2026 ISA World Surfing Games in Punta Rocas, Peru.",
+      "notes": "Quota via team performance WSG 2026."
+    }
+  ],
+  "uncertain": [
+    {
+      "claim": "Skateboarding (Park & Street): OQS events Tokyo/Montreal/Orlando/Shanghai 2026 — geen officiële results gepubliceerd op worldskate.org.",
+      "sourceUrl": "https://www.worldskate.org/olympic-qualifying-system/road-to-la28.html",
+      "whyUncertain": "Geen officiële qualified lijsten; rankings niet toegestaan als bewijs."
+    },
+    {
+      "claim": "Climbing: IFSC OQS Tokyo/Shanghai/Orlando 2026 — geen officiële results gepubliceerd.",
+      "sourceUrl": "https://www.ifsc-climbing.org/events/olympic-games-la28-x7861/news/qualification-system-for-la28-released",
+      "whyUncertain": "Geen officiële qualified lijsten gepubliceerd."
+    },
+    {
+      "claim": "Sailing windsurfing/kite/iQFOiL (Sailing Windsurfing & Kite): geen qualified NOCs gepubliceerd.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf",
+      "whyUncertain": "QS PDF bevat regels, geen allocaties; events 2027-2028."
+    }
+  ],
+  "summary": "4 bevestigde candidates: KOR + THA zeilen dinghy (Asian Games 2026, olympics.com bron) en AUS (vrouwen) + PER (mannen) surfen (ISA WSG 2026, isasurf.org bron). Skateboarden, klimmen en windsurfing/kite hebben nog 0 bevestigde quota's — OQS results nog niet gepubliceerd.",
+  "monitoringSources": [
+    "https://www.sailing.org/la28/la28-qualification-and-entry/",
+    "https://isasurf.org/event/la-2028/",
+    "https://www.worldskate.org/olympic-qualifying-system/road-to-la28.html",
+    "https://www.ifsc-climbing.org/events/olympic-games-la28-x7861/news/qualification-system-for-la28-released",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SRF-LA28-Qualification-System.pdf"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "agent": "rowing-canoe (retry)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Rowing classic: geen official 'qualified boats' lijst voor LA28; kwalificatie via WK 2027 Luzern + continentale regatta's 2027-2028.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf",
+      "whyUncertain": "Geen expliciete toekenning gepubliceerd; events pas in 2027-2028."
+    },
+    {
+      "claim": "Coastal Beach Sprints: WK Beach Sprints 2026 Qingdao was kwalificatietoernooi voor Beach Sprint Series 2027, maar geen LA28 qualified boats lijst.",
+      "sourceUrl": "https://worldrowing.com/2026/10/01/222-crews-from-53-nations-confirmed-for-2026-world-rowing-beach-sprint-finals",
+      "whyUncertain": "Nog geen LA28-specifieke bevestiging."
+    },
+    {
+      "claim": "Canoe Sprint (162 quota via Olympische Ranking + 72 continentaal) en Slalom: geen bevestigde quota's; WK 2026 Oklahoma City is eerste ranking-event.",
+      "sourceUrl": "https://canoeicf.com/news/icf-unveils-new-olympic-qualification-system-race-la28-begins",
+      "whyUncertain": "Ranking-gebaseerd; geen expliciete quota-bevestigingen."
+    }
+  ],
+  "summary": "0 bevestigde LA28 quota places in roeien, coastal beach sprints, kanovaren sprint en slalom t/m 2026-12-01. Kwalificatie loopt goeddeels via 2027-2028 events (WK Luzern 2027, continentale regatta's, ICF Olympische Ranking).",
+  "monitoringSources": [
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSL-LA28-Qualification-System.pdf",
+    "https://worldrowing.com/",
+    "https://canoeicf.com/",
+    "https://rankings.canoeicf.com/"
+  ]
+}

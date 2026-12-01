@@ -1,0 +1,147 @@
+{
+  "candidates": [
+    {
+      "id": "confirmed-mas-squash-mens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "disciplines": ["Men's Singles"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games - Continental Games",
+      "sourceId": "if-squash",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-2026-malaysia-ng-eain-yow-sivasangari-subramaniam-squash-la28-quotas",
+      "sourcePublishedAt": "2026-09-27",
+      "verifiedAt": "2026-12-01",
+      "evidence": "Gold medal at 2026 Asian Games secured LA28 quota place",
+      "notes": "Athlete: Ng Eain Yow"
+    },
+    {
+      "id": "confirmed-mas-squash-womens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "disciplines": ["Women's Singles"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games - Continental Games",
+      "sourceId": "if-squash",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-2026-malaysia-ng-eain-yow-sivasangari-subramaniam-squash-la28-quotas",
+      "sourcePublishedAt": "2026-09-27",
+      "verifiedAt": "2026-12-01",
+      "evidence": "Gold medal at 2026 Asian Games secured LA28 quota place",
+      "notes": "Athlete: Sivasangari Subramaniam"
+    }
+  ],
+  "uncertain": [
+    {
+      "sport": "Badminton",
+      "expected_quota": 46,
+      "current_confirmed": 0,
+      "reason": "No confirmed quota places found yet - qualification period starts 3 May 2027"
+    },
+    {
+      "sport": "Table Tennis",
+      "expected_quota": 172,
+      "current_confirmed": 0,
+      "reason": "No confirmed quota places found yet - qualification via 2026 Asian Games, 2027 African Games, 2027 Pacific Games"
+    },
+    {
+      "sport": "Tennis",
+      "expected_quota": 176,
+      "current_confirmed": 0,
+      "reason": "No confirmed quota places found yet - qualification via 2026 Asian Games, 2027 Pan American Games, 2027 African Games, 2027 Pacific Games"
+    }
+  ],
+  "sports_summary": {
+    "Badminton": {
+      "total_expected": 46,
+      "total_confirmed": 0,
+      "total_nocs": 0,
+      "gaps": "Alle 46 quota places nog niet bevestigd",
+      "status": "❌ Geen bevestigde quota places gevonden"
+    },
+    "Table Tennis": {
+      "total_expected": 172,
+      "total_confirmed": 0,
+      "total_nocs": 0,
+      "gaps": "Alle 172 quota places nog niet bevestigd",
+      "status": "❌ Geen bevestigde quota places gevonden"
+    },
+    "Tennis": {
+      "total_expected": 176,
+      "total_confirmed": 0,
+      "total_nocs": 0,
+      "gaps": "Alle 176 quota places nog niet bevestigd",
+      "status": "❌ Geen bevestigde quota places gevonden"
+    },
+    "Squash": {
+      "total_expected": 32,
+      "total_confirmed": 2,
+      "total_nocs": 1,
+      "gaps": "30 quota places nog niet bevestigd",
+      "status": "✅ 2 bevestigde quota places (MAS)"
+    }
+  },
+  "official_sources": {
+    "Badminton": {
+      "federation": "Badminton World Federation (BWF)",
+      "domain": "corporate.bwfbadminton.com",
+      "qualification_regulations": "https://corporate.bwfbadminton.com/news-single/2025/12/15/ioc-approves-badminton-qualification-regulations-for-la-2028",
+      "qualification_period": "3 May 2027 - 30 April 2028",
+      "la28_ranking_date": "2 May 2028"
+    },
+    "Table Tennis": {
+      "federation": "International Table Tennis Federation (ITTF)",
+      "domain": "ittf.com",
+      "qualification_system": "https://ittf.com/2026/02/13/road-to-la28-mapped-out-as-qualification-system-released",
+      "events": ["2026 Asian Games", "2027 African Games", "2027 Pacific Games"],
+      "medal_events": [
+        "Men's Singles",
+        "Women's Singles",
+        "Men's Doubles",
+        "Women's Doubles",
+        "Mixed Doubles",
+        "Mixed Team"
+      ]
+    },
+    "Tennis": {
+      "federation": "International Tennis Federation (ITF)",
+      "domain": "itftennis.com",
+      "qualification_system": "https://itftennis.com/media/15928/tennis-la28-qualification-system.pdf",
+      "events": ["2026 Asian Games", "2027 Pan American Games", "2027 African Games", "2027 Pacific Games"],
+      "medal_events": ["Men's Singles", "Women's Singles", "Men's Doubles", "Women's Doubles", "Mixed Doubles"]
+    },
+    "Squash": {
+      "federation": "World Squash Federation (WSF)",
+      "domain": "worldsquash.sport",
+      "qualification_system": "https://www.worldsquash.sport/qualification-system",
+      "events": [
+        "2026 Asian Games",
+        "2027 African Games",
+        "2027 European Games",
+        "2027 Pan American Games",
+        "2027 Pacific Games"
+      ],
+      "medal_events": ["Men's Singles", "Women's Singles"]
+    },
+    "IOC": {
+      "domain": "olympics.com",
+      "la28_qualification_documents": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/"
+    }
+  },
+  "research_summary": {
+    "scope": "Racketsporten (Badminton, Table Tennis, Tennis, Squash) LA28 quota places confirmed up to 1 December 2026",
+    "methodology": "Deep web search on official IF domains, IOC/LA28 documents, and federation websites",
+    "verification_rules": "Only explicit confirmations from IF/IOC/LA28/NOC sources accepted",
+    "verified_at": "2026-12-01",
+    "gaps_identified": [
+      "All quota places for Badminton, Table Tennis, and Tennis not yet confirmed",
+      "Squash has 30 more quota places to be confirmed",
+      "Host country places (USA) not yet announced",
+      "Universality places not yet announced"
+    ]
+  }
+}

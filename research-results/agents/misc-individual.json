@@ -1,0 +1,36 @@
+{
+  "agent": "misc-individual",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Weightlifting: kwalificatie loopt 27 jul 2026 - 7 mei 2028; eerste event IWF WK Ningbo (okt-nov 2026); nog geen official qualified lists.",
+      "sourceUrl": "https://iwf.sport/2026/10/07/updated-la28-olympic-qualification-system-published",
+      "whyUncertain": "Ranking-gebaseerde kwalificatie (OQR) sluit pas mei 2028; geen expliciete quota-bevestigingen nu."
+    },
+    {
+      "claim": "Golf: OGR loopt juni 2026 - juni 2028; geen official qualified lists tot sluiting.",
+      "sourceUrl": "https://www.igfgolf.org/olympic-golf-ranking/mens-olympic-golf-ranking",
+      "whyUncertain": "Ranking-based, sluit juni 2028."
+    },
+    {
+      "claim": "Modern Pentathlon: UIPM ranking 2026-2028; geen bevestigde quota's.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/MPN-LA28-Qualification-System.pdf",
+      "whyUncertain": "Ranking-based; deadline juni 2028."
+    },
+    {
+      "claim": "Triathlon: qualification ranking 18 mei 2026 - 18 mei 2028; geen bevestigde quota's.",
+      "sourceUrl": "https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line",
+      "whyUncertain": "Ranking-based; deadline mei 2028."
+    }
+  ],
+  "summary": "Geen expliciete bevestigde LA28 quota places gevonden in weightlifting, golf, modern pentathlon en triatlon t/m 2026-12-01. Alle vier gebruiken ranking-gebaseerde kwalificatiesystemen die pas in 2028 sluiten; eerste events (IWF WK Ningbo okt-nov 2026) leveren nog geen official qualified lists op. Aanbeveling: maandelijks monitoren van IF ranking trackers en NOC-nominaties.",
+  "monitoringSources": [
+    "https://iwf.sport/la28-ranking",
+    "https://www.igfgolf.org/olympic-golf-ranking/mens-olympic-golf-ranking",
+    "https://www.uipmworld.org/olympic-games",
+    "https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WLF-LA28-Qualification-System.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/MPN-LA28-Qualification-System.pdf"
+  ]
+}

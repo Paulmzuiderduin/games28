@@ -1,0 +1,24 @@
+{
+  "agent": "cycling (na quality-steer)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "UCI persbericht bevestigt kwalificatiesystemen (514 places, 257 per gender) maar zonder NOC-allocaties.",
+      "sourceUrl": "https://www.uci.org/pressrelease/los-angeles-2028-olympic-games-qualification-systems-and-quotas-for-cycling/43qivaAiGWBf621RhQBvDI",
+      "whyUncertain": "Regels maar geen 'qualified nations' lijst; UCI rankings zijn niet toegestaan als bewijs."
+    },
+    {
+      "claim": "IOC LA28 cycling QS PDFs bestaan maar bevatten geen concrete allocaties; events 2027-2028.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "whyUncertain": "Geen bevestigde toewijzingen t/m 2026-12-01."
+    }
+  ],
+  "summary": "0 bevestigde LA28 wielren-quota places t/m 2026-12-01 in alle UCI-disciplines (road, track, MTB, BMX). UCI publiceerde alleen de systemen; allocaties volgen bij WK/continentale events 2027-2028.",
+  "monitoringSources": [
+    "https://www.uci.org/press-releases",
+    "https://www.uci.org/news/cycling",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+    "https://www.olympics.com/ioc/national-olympic-committees"
+  ]
+}

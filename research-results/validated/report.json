@@ -1,0 +1,826 @@
+{
+  "generatedAt": "2026-12-01T10:15:47.324Z",
+  "agents": [
+    "aquatics (na quality-steer)",
+    "athletics (glm-5.3-flash retry)",
+    "combat-sports (deepseek retry)",
+    "cycling (na quality-steer)",
+    "gymnastics (ministral-14b retry)",
+    "misc-individual",
+    "racket-sports (na quality-steer)",
+    "rowing-canoe (retry)",
+    "sail-surf-skate-climb (na quality-steer)",
+    "shooting-equestrian",
+    "orchestrator-verificatie (Lima Championship of the Americas)",
+    "team-sports-gap (ministral-8b retry)",
+    "team-sports-gap (mistral-small quality retry)",
+    "usa-host-verificatie round 2 (mistral-small)",
+    "orchestrator-verificatie (eigen wide search)",
+    "usa-host (na quality-steer)"
+  ],
+  "totals": {
+    "rawCandidates": 62,
+    "afterDedupe": 0,
+    "validated": 0,
+    "duplicatesSkipped": 62,
+    "rejected": 0,
+    "uncertain": 59,
+    "pendingReviewEntries": 0
+  },
+  "bySport": {},
+  "byNoc": {},
+  "byAgent": {},
+  "duplicates": [
+    {
+      "id": "confirmed-mas-squash-mens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "reason": "already published or already proposed",
+      "_agent": "racket-sports (na quality-steer)"
+    },
+    {
+      "id": "confirmed-mas-squash-womens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "reason": "already published or already proposed",
+      "_agent": "racket-sports (na quality-steer)"
+    },
+    {
+      "id": "verified-kor-sailing-men-dinghy-asian-games-2026",
+      "noc": "KOR",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "reason": "already published or already proposed",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "id": "verified-tha-sailing-women-dinghy-asian-games-2026",
+      "noc": "THA",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "reason": "already published or already proposed",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "id": "verified-aus-surfing-women-shortboard-wsg-2026",
+      "noc": "AUS",
+      "sport": "Surfing",
+      "reason": "already published or already proposed",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "id": "verified-per-surfing-men-shortboard-wsg-2026",
+      "noc": "PER",
+      "sport": "Surfing",
+      "reason": "already published or already proposed",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "id": "usa-shooting-lima-2026-aggregate",
+      "noc": "USA",
+      "sport": "Shooting (Rifle & Pistol)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "id": "per-skeet-men-lima-2026",
+      "noc": "PER",
+      "sport": "Shooting (Shotgun)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "id": "cub-25m-rapid-fire-pistol-men-lima-2026",
+      "noc": "CUB",
+      "sport": "Shooting (Rifle & Pistol)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "id": "arg-shooting-lima-2026",
+      "noc": "ARG",
+      "sport": "Shooting (Rifle & Pistol)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "id": "mex-shooting-lima-2026",
+      "noc": "MEX",
+      "sport": "Shooting (Rifle & Pistol)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "id": "ind-hockey-men-asian-games-2026",
+      "noc": "IND",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "ind-hockey-women-asian-games-2026",
+      "noc": "IND",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "dom-baseball-wbc-2026",
+      "noc": "DOM",
+      "sport": "Baseball",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "ven-baseball-wbc-2026",
+      "noc": "VEN",
+      "sport": "Baseball",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "bel-hockey-men-proleague-2026",
+      "noc": "BEL",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "ned-hockey-women-proleague-2026",
+      "noc": "NED",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "aus-cricket-women-t20wc-2026",
+      "noc": "AUS",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "gbr-cricket-women-t20wc-2026",
+      "noc": "GBR",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "ind-cricket-women-t20wc-2026",
+      "noc": "IND",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "rsa-cricket-women-t20wc-2026",
+      "noc": "RSA",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "usa-basketball-men-host-la28",
+      "noc": "USA",
+      "sport": "Basketball",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "usa-basketball-women-host-la28",
+      "noc": "USA",
+      "sport": "Basketball",
+      "reason": "already published or already proposed",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "id": "usa-equestrian-eventing-host-la28",
+      "noc": "USA",
+      "sport": "Equestrian",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "id": "usa-equestrian-dressage-host-la28",
+      "noc": "USA",
+      "sport": "Equestrian",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "id": "usa-skateboarding-street-host-la28",
+      "noc": "USA",
+      "sport": "Skateboarding (Street)",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "id": "usa-judo-host-la28",
+      "noc": "USA",
+      "sport": "Judo",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-boxing-host-la28",
+      "noc": "USA",
+      "sport": "Boxing - Preliminary Stages",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-taekwondo-host-la28",
+      "noc": "USA",
+      "sport": "Taekwondo",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-sailing-dinghy-host-la28",
+      "noc": "USA",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-sailing-windsurf-kite-host-la28",
+      "noc": "USA",
+      "sport": "Sailing (Windsurfing & Kite)",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-canoe-slalom-host-la28",
+      "noc": "USA",
+      "sport": "Slalom Paddle",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-flag-football-host-la28",
+      "noc": "USA",
+      "sport": "Flag Football",
+      "reason": "already published or already proposed",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "id": "usa-basketball-men-host-la28",
+      "noc": "USA",
+      "sport": "Basketball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-basketball-women-host-la28",
+      "noc": "USA",
+      "sport": "Basketball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-hockey-men-host-la28",
+      "noc": "USA",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-hockey-women-host-la28",
+      "noc": "USA",
+      "sport": "Hockey",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-handball-men-host-la28",
+      "noc": "USA",
+      "sport": "Handball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-handball-women-host-la28",
+      "noc": "USA",
+      "sport": "Handball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-weightlifting-men-host-la28",
+      "noc": "USA",
+      "sport": "Weightlifting",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-weightlifting-women-host-la28",
+      "noc": "USA",
+      "sport": "Weightlifting",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-skateboarding-host-la28",
+      "noc": "USA",
+      "sport": "Skateboarding (Park)",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-shooting-rifle-pistol-host-la28",
+      "noc": "USA",
+      "sport": "Shooting (Rifle & Pistol)",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-shooting-shotgun-host-la28",
+      "noc": "USA",
+      "sport": "Shooting (Shotgun)",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-tennis-host-la28",
+      "noc": "USA",
+      "sport": "Tennis",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-surfing-host-la28",
+      "noc": "USA",
+      "sport": "Surfing",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-rhythmic-gymnastics-individual-host-la28",
+      "noc": "USA",
+      "sport": "Rhythmic Gymnastics",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-rhythmic-gymnastics-group-host-la28",
+      "noc": "USA",
+      "sport": "Rhythmic Gymnastics",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-artistic-gymnastics-host-la28",
+      "noc": "USA",
+      "sport": "Artistic Gymnastics",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-equestrian-jumping-host-la28",
+      "noc": "USA",
+      "sport": "Equestrian",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-beach-volleyball-men-host-la28",
+      "noc": "USA",
+      "sport": "Beach Volleyball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-beach-volleyball-women-host-la28",
+      "noc": "USA",
+      "sport": "Beach Volleyball",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-archery-recurve-host-la28",
+      "noc": "USA",
+      "sport": "Archery",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-triathlon-host-la28",
+      "noc": "USA",
+      "sport": "Triathlon",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-rugby-sevens-host-la28",
+      "noc": "USA",
+      "sport": "Rugby Sevens",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-climbing-host-la28",
+      "noc": "USA",
+      "sport": "Climbing",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-modern-pentathlon-host-la28",
+      "noc": "USA",
+      "sport": "Modern Pentathlon",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-lacrosse-men-host-la28",
+      "noc": "USA",
+      "sport": "Lacrosse",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-lacrosse-women-host-la28",
+      "noc": "USA",
+      "sport": "Lacrosse",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-table-tennis-host-la28",
+      "noc": "USA",
+      "sport": "Table Tennis",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-cricket-men-host-la28",
+      "noc": "USA",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "id": "usa-cricket-women-host-la28",
+      "noc": "USA",
+      "sport": "Cricket",
+      "reason": "already published or already proposed",
+      "_agent": "usa-host (na quality-steer)"
+    }
+  ],
+  "rejected": [],
+  "uncertain": [
+    {
+      "claim": "AUS Water Polo men's team quota via continentale pathway (Oceania).",
+      "sourceUrl": "https://www.worldaquatics.com/news/4498571/la28-olympic-games-angeles-2028-water-polo-qualification-system-finalised-ioc-world-aquatics",
+      "whyUncertain": "Evidence is de REGEL ('highest-placed NOC at each continental championship will qualify') uit het QS-goedkeuringsartikel (2026-05-07), NIET een expliciete toekenning aan AUS. Geen results-bron. USA waterpolo host cards staan al in runtime.json.",
+      "_agent": "aquatics (na quality-steer)"
+    },
+    {
+      "claim": "CHN Artistic Swimming men's team quota via '2026 World Artistic Gymnastics Championships Rotterdam'.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4431689/artistic-swimming-path-to-la-28-confirmed-as-olympic-qualification-system-approved",
+      "whyUncertain": "Hallucinatie: olympisch artistiek zwemmen heeft geen mannenteam; Rotterdam 2026 is WK turnen (FIG). Source is QS-approval artikel, geen allocatie.",
+      "_agent": "aquatics (na quality-steer)"
+    },
+    {
+      "claim": "CHN/USA/JPN Artistic Swimming women's team quota via WK Rotterdam 2026.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4431689/artistic-swimming-path-to-la-28-confirmed-as-olympic-qualification-system-approved",
+      "whyUncertain": "Evidence is opnieuw de regel-quote ('top 3 NOCs will obtain a quota place'), geen allocatie-aan kondiging met NOC-namen. USA artistic swimming (Open Team + Women's Duet, host) staat al in runtime.json.",
+      "_agent": "aquatics (na quality-steer)"
+    },
+    {
+      "claim": "Swimming/Open Water/Diving: 0 bevestigde quota's; kwalificatie via WK Budapest 2027, WK Doha 2027, continentale kampioenschappen 2026-2028, World Cup 2027-2028.",
+      "sourceUrl": "https://www.worldaquatics.com/news/4418041/la28-los-angeles-2028-olympic-games-qualification-system-principles-finalised-swimming-open-water-swimming",
+      "whyUncertain": "Correct: systemen zijn goedgekeurd maar allocaties pas 2027-2028. USA host places in diving (4x synchro) en waterpolo staan al in runtime.json.",
+      "_agent": "aquatics (na quality-steer)"
+    },
+    {
+      "claim": "Track & field: kwalificatieperiode opent pas 9 juli 2027 (t/m 18 juni 2028) via entry standards + world rankings; geen quota's bevestigd.",
+      "sourceUrl": "https://worldathletics.org/news/press-releases/qualification-system-la28-olympic-games",
+      "whyUncertain": "WA press release 10 nov 2026 bevestigt systeem, niet individuele quota's.",
+      "_agent": "athletics (glm-5.3-flash retry)"
+    },
+    {
+      "claim": "Marathon: venster open sinds 1 nov 2026, maar 'Road to LA' quota's pas bevestigd 19 maart 2028 (top-55/56, max 3 per NOC).",
+      "sourceUrl": "https://worldathletics.org/competitions/olympic-games/la28",
+      "whyUncertain": "Nog geen bevestigde quotaplaatsen; cutoff in 2028.",
+      "_agent": "athletics (glm-5.3-flash retry)"
+    },
+    {
+      "claim": "Race walk: automatische plaatsen via World Athletics Race Walking Team Championships Hefei, 9 april 2028 (top-12).",
+      "sourceUrl": "https://www.olympics.com/en/news/la28-olympics-athletics-qualification-system-explained-key-facts",
+      "whyUncertain": "Event pas april 2028.",
+      "_agent": "athletics (glm-5.3-flash retry)"
+    },
+    {
+      "claim": "Relays: top-14 bij World Athletics Relays Bahamas 22-23 april 2028 + rest via rankings.",
+      "sourceUrl": "https://www.olympics.com/ioc/documents/olympic-games/la28",
+      "whyUncertain": "Event pas april 2028.",
+      "_agent": "athletics (glm-5.3-flash retry)"
+    },
+    {
+      "claim": "Boxing: 0 quota's; kwalificatieperiode start 1 apr 2027 (WK Astana), alle 248 plaatsen nog onverdeeld. Wel host country quota 3M+3W=6 (zie usa-host-verified).",
+      "sourceUrl": "https://worldboxing.org/wp-content/uploads/2026/05/Qualification-System-LA28-Boxing.pdf",
+      "whyUncertain": "not_yet_started",
+      "_agent": "combat-sports (deepseek retry)"
+    },
+    {
+      "claim": "Judo: 0 quota's via ranking (periode 15 jun 2026 - 12 jun 2028); WK Baku 2026 was ranking-only. Host quota 14 (zie usa-host-verified).",
+      "sourceUrl": "https://www.ijf.org/inside-ijf/documents/26",
+      "whyUncertain": "ranking_only",
+      "_agent": "combat-sports (deepseek retry)"
+    },
+    {
+      "claim": "Taekwondo: 0 quota's; ranking publicatie 6 jan 2028; Grand Slam 2027. Host quota 4 (zie usa-host-verified).",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TKW-LA28-Qualification-System.pdf",
+      "whyUncertain": "ranking_only",
+      "_agent": "combat-sports (deepseek retry)"
+    },
+    {
+      "claim": "Wrestling: 0 quota's; WK 2026 telt alleen voor seeding; quota's via WK 2027/UWW rankings/continentaal 2028. Explicit geen host places (WRE QS).",
+      "sourceUrl": "https://cdn.uww.org/2026-02/01_qs_la28.pdf",
+      "whyUncertain": "not_yet_started",
+      "_agent": "combat-sports (deepseek retry)"
+    },
+    {
+      "claim": "Fencing: geen enkele officiële FIE/IOC LA28 quota-bevestiging t/m 2026-11-27.",
+      "sourceUrl": "https://fie.org/news",
+      "whyUncertain": "no_official_confirmation",
+      "_agent": "combat-sports (deepseek retry)"
+    },
+    {
+      "claim": "UCI persbericht bevestigt kwalificatiesystemen (514 places, 257 per gender) maar zonder NOC-allocaties.",
+      "sourceUrl": "https://www.uci.org/pressrelease/los-angeles-2028-olympic-games-qualification-systems-and-quotas-for-cycling/43qivaAiGWBf621RhQBvDI",
+      "whyUncertain": "Regels maar geen 'qualified nations' lijst; UCI rankings zijn niet toegestaan als bewijs.",
+      "_agent": "cycling (na quality-steer)"
+    },
+    {
+      "claim": "IOC LA28 cycling QS PDFs bestaan maar bevatten geen concrete allocaties; events 2027-2028.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "whyUncertain": "Geen bevestigde toewijzingen t/m 2026-12-01.",
+      "_agent": "cycling (na quality-steer)"
+    },
+    {
+      "claim": "Artistic: 12 mannen + 8 vrouwen apparatus World Cup quota's (top 2 per apparatus) nog niet toegekend; 2026/2027 World Cup Series pending.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.1%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Artistic.pdf",
+      "whyUncertain": "Rules-only; geen NOC bevestigd. De agent gaf noc 'UNCERTAIN' — geen candidate.",
+      "_agent": "gymnastics (ministral-14b retry)"
+    },
+    {
+      "claim": "Rhythmic: BRA/ESP/JPN group en BUL/GER/ITA individual staan al in dataset; extra 2 group + 4 individual quota's via WK 2026 nog pending.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.2%20-%20Olympic%20Qualification%20System%20Los%20Angeles%202028%20Rhythmic.pdf",
+      "whyUncertain": "WK 2026 results pending; geen bevestigde NOCs.",
+      "_agent": "gymnastics (ministral-14b retry)"
+    },
+    {
+      "claim": "Trampoline: 0 cards in runtime.json; quota's pas via 2027 Trampoline World Cup Series (Baku), top 2 per gender.",
+      "sourceUrl": "https://www.gymnastics.sport/publicdir/rules/files/en_1.4%20-%20Appendix%20to%20the%20TRA%20World%20Cup%20Rules%202025-2028_Olympic%20Qualification.pdf",
+      "whyUncertain": "Event pas juni 2027.",
+      "_agent": "gymnastics (ministral-14b retry)"
+    },
+    {
+      "claim": "Weightlifting: kwalificatie loopt 27 jul 2026 - 7 mei 2028; eerste event IWF WK Ningbo (okt-nov 2026); nog geen official qualified lists.",
+      "sourceUrl": "https://iwf.sport/2026/10/07/updated-la28-olympic-qualification-system-published",
+      "whyUncertain": "Ranking-gebaseerde kwalificatie (OQR) sluit pas mei 2028; geen expliciete quota-bevestigingen nu.",
+      "_agent": "misc-individual"
+    },
+    {
+      "claim": "Golf: OGR loopt juni 2026 - juni 2028; geen official qualified lists tot sluiting.",
+      "sourceUrl": "https://www.igfgolf.org/olympic-golf-ranking/mens-olympic-golf-ranking",
+      "whyUncertain": "Ranking-based, sluit juni 2028.",
+      "_agent": "misc-individual"
+    },
+    {
+      "claim": "Modern Pentathlon: UIPM ranking 2026-2028; geen bevestigde quota's.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/MPN-LA28-Qualification-System.pdf",
+      "whyUncertain": "Ranking-based; deadline juni 2028.",
+      "_agent": "misc-individual"
+    },
+    {
+      "claim": "Triathlon: qualification ranking 18 mei 2026 - 18 mei 2028; geen bevestigde quota's.",
+      "sourceUrl": "https://triathlon.org/news/the-olympic-qualification-pathways-to-the-la28-start-line",
+      "whyUncertain": "Ranking-based; deadline mei 2028.",
+      "_agent": "misc-individual"
+    },
+    {
+      "claim": "Badminton: 0 confirmed; kwalificatieperiode start 3 mei 2027 - 30 april 2028 (LA28 ranking 2 mei 2028).",
+      "sourceUrl": "https://corporate.bwfbadminton.com/news-single/2025/12/15/ioc-approves-badminton-qualification-regulations-for-la-2028",
+      "whyUncertain": "Ranking-based; geen allocaties nu.",
+      "_agent": "racket-sports (na quality-steer)"
+    },
+    {
+      "claim": "Table Tennis: 0 confirmed; via 2026 Asian Games / 2027 African Games / 2027 Pacific Games.",
+      "sourceUrl": "https://ittf.com/2026/02/13/road-to-la28-mapped-out-as-qualification-system-released",
+      "whyUncertain": "Nog geen officiële toewijzingen gepubliceerd.",
+      "_agent": "racket-sports (na quality-steer)"
+    },
+    {
+      "claim": "Tennis: 0 confirmed; via 2026 Asian Games / 2027 Pan-Am/African/Pacific Games.",
+      "sourceUrl": "https://itftennis.com/media/15928/tennis-la28-qualification-system.pdf",
+      "whyUncertain": "Nog geen officiële toewijzingen gepubliceerd.",
+      "_agent": "racket-sports (na quality-steer)"
+    },
+    {
+      "claim": "Rowing classic: geen official 'qualified boats' lijst voor LA28; kwalificatie via WK 2027 Luzern + continentale regatta's 2027-2028.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf",
+      "whyUncertain": "Geen expliciete toekenning gepubliceerd; events pas in 2027-2028.",
+      "_agent": "rowing-canoe (retry)"
+    },
+    {
+      "claim": "Coastal Beach Sprints: WK Beach Sprints 2026 Qingdao was kwalificatietoernooi voor Beach Sprint Series 2027, maar geen LA28 qualified boats lijst.",
+      "sourceUrl": "https://worldrowing.com/2026/10/01/222-crews-from-53-nations-confirmed-for-2026-world-rowing-beach-sprint-finals",
+      "whyUncertain": "Nog geen LA28-specifieke bevestiging.",
+      "_agent": "rowing-canoe (retry)"
+    },
+    {
+      "claim": "Canoe Sprint (162 quota via Olympische Ranking + 72 continentaal) en Slalom: geen bevestigde quota's; WK 2026 Oklahoma City is eerste ranking-event.",
+      "sourceUrl": "https://canoeicf.com/news/icf-unveils-new-olympic-qualification-system-race-la28-begins",
+      "whyUncertain": "Ranking-gebaseerd; geen expliciete quota-bevestigingen.",
+      "_agent": "rowing-canoe (retry)"
+    },
+    {
+      "claim": "Skateboarding (Park & Street): OQS events Tokyo/Montreal/Orlando/Shanghai 2026 — geen officiële results gepubliceerd op worldskate.org.",
+      "sourceUrl": "https://www.worldskate.org/olympic-qualifying-system/road-to-la28.html",
+      "whyUncertain": "Geen officiële qualified lijsten; rankings niet toegestaan als bewijs.",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "claim": "Climbing: IFSC OQS Tokyo/Shanghai/Orlando 2026 — geen officiële results gepubliceerd.",
+      "sourceUrl": "https://www.ifsc-climbing.org/events/olympic-games-la28-x7861/news/qualification-system-for-la28-released",
+      "whyUncertain": "Geen officiële qualified lijsten gepubliceerd.",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "claim": "Sailing windsurfing/kite/iQFOiL (Sailing Windsurfing & Kite): geen qualified NOCs gepubliceerd.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf",
+      "whyUncertain": "QS PDF bevat regels, geen allocaties; events 2027-2028.",
+      "_agent": "sail-surf-skate-climb (na quality-steer)"
+    },
+    {
+      "claim": "Shooting: 5 disciplines zonder NOC in Doha 2026 (50m Rifle 3P Women, 25m Pistol Men, 25m Rapid Fire Pistol Women, Skeet Men, Trap Women) — toekenning pas bij volgende WK/WC events (New Delhi mei 2027, Daegu nov 2027, Cairo okt 2027).",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-tracker/quota-place-by-nation-and-number",
+      "whyUncertain": "Nog geen expliciete toekenning; alleen tracker-,",
+      "_agent": "shooting-equestrian"
+    },
+    {
+      "claim": "Shooting: USA host country places (12 events) nog niet officeel gepubliceerd in structured records.",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3488",
+      "whyUncertain": "Host places moeten door IOC LA28 QS PDF of USOPC expliciet bevestigd worden — zie USA-agent.",
+      "_agent": "shooting-equestrian"
+    },
+    {
+      "claim": "Equestrian: 29 team quota's nog open (Jumping 11, Dressage 9, Eventing 9) via regionale kwalificatie-events vanaf december 2026.",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "whyUncertain": "Nog niet toegekend; events starten dec 2026.",
+      "_agent": "shooting-equestrian"
+    },
+    {
+      "claim": "ISSF mixed team events: geen officiële kwalificatiemethode gepubliceerd; universality places nog niet toegewezen door IOC.",
+      "sourceUrl": "https://www.issf-sports.org/news/5126",
+      "whyUncertain": "Geen expliciete bron voor toekenning.",
+      "_agent": "shooting-equestrian"
+    },
+    {
+      "claim": "Resterende 6 Lima-events (10m AR Men, 10m AP Men, 25m Pistol Women, Trap Men/Women, Skeet Women): winnaars nog niet per event geverifieerd; ISSF results-pagina is JS-gedreven.",
+      "sourceUrl": "https://www.issf-sports.org/competitions/3524",
+      "whyUncertain": "Alleen aggregate (USA 8, MEX/ARG/CUB/PER 1 elk) bevestigd via olympics.com; per-event toekenning volgt.",
+      "_agent": "orchestrator-verificatie (Lima Championship of the Americas)"
+    },
+    {
+      "claim": "5x5 Basketball women: USA (host), France (OQT), Belgium/Spain (EuroBasket 2027), Australia (Asia Cup 2027).",
+      "sourceUrl": null,
+      "whyUncertain": "EuroBasket 2027 en Asia Cup 2027 liggen in de toekomst (vandaag 2026-12-01) — hallucinatie of projectie; geen sourceUrl/evidence. USA host place moet door IOC QS PDF bevestigd worden (zie USA-agent).",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "5x5 Basketball men: USA (host), Canada (Americas), France/Germany/Turkey (EuroBasket 2027).",
+      "sourceUrl": null,
+      "whyUncertain": "EuroBasket 2027 is toekomst; geen Officiële bron/evidence.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Water polo: USA host; Greece/France/Spain/Italy men en NED/AUS/GER/HUN women via '2027 World Championships/World Cup'.",
+      "sourceUrl": null,
+      "whyUncertain": "2027 events bestaan nog niet; geen sourceUrl.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Lacrosse: Canada/Australia/Japan/Ireland (men), Canada/Australia/Japan/Mexico (vrouwen) via '2027 World Lacrosse Sixes'.",
+      "sourceUrl": null,
+      "whyUncertain": "2027 event is toekomst; geen sourceUrl.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Hockey men: USA host, Belgium (FIH Pro League 2025-26 winner), India (Asian Games 2026). Hockey women: USA, Netherlands (Pro League).",
+      "sourceUrl": "https://www.fih.hockey/events/fih-pro-league/news/belgium-men-seal-the-deal-as-irish-women-bow-out",
+      "whyUncertain": "België/Nederland Pro League kan echt zijn (zie bestaande reviewQueue FIH item) maar agent leverde geen evidence-quote; India via Asian Games 2026 (Aichi-Nagoya, sept-okt 2026) mogelijk echt — moet opnieuw geverifieerd met officiële FIH-bron.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Handball: Denmark/Croatia (WK 2025 mannen), France/Germany/Norway (WK 2025 vrouwen), USA wildcard.",
+      "sourceUrl": null,
+      "whyUncertain": "WK 2025 was echt (jan 2025) maar IHF WK is geen LA28-kwalificatie per se; geen sourceUrl/evidence. Opnieuw verifiëren.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Volleyball: Poland/Japan (VNL 2026 mannen), Italy/Japan (VNL 2026 vrouwen).",
+      "sourceUrl": null,
+      "whyUncertain": "VNL 2026 is echt maar VNL is geen directe LA28-kwalificatie; geen sourceUrl.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Beach volleyball: Sweden/Australia (m), Netherlands/Brazil (v) via CEV/AVC/CSV 2026.",
+      "sourceUrl": null,
+      "whyUncertain": "Geen sourceUrl/evidence; CEV EuroBeachVolley 2026 kan echt zijn — opnieuw verifiëren.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Rugby sevens: Fiji/Zuid-Afrika (SVNS 2025-26), Nieuw-Zeeland (vrouwen SVNS).",
+      "sourceUrl": null,
+      "whyUncertain": "SVNS 2025-26 kan echt zijn maar geen sourceUrl; SVNS is ranking-gebaseerd, geen expliciete quota-bevestiging.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "Flag football: Italy/Canada (m), Canada/Mexico (v) via IFAF WK 2026.",
+      "sourceUrl": null,
+      "whyUncertain": "IFAF WK 2026 kan echt zijn; geen sourceUrl/evidence. Opnieuw verifiëren.",
+      "_agent": "team-sports-gap (ministral-8b retry)"
+    },
+    {
+      "claim": "USA cricket women host place — agent citeerde per ongeluk de West Indies-paragraaf als evidence.",
+      "sourceUrl": "https://www.icc-cricket.com/news/first-four-teams-confirmed-for-women-s-cricket-at-la28",
+      "whyUncertain": "Evidence-quote bevestigt AUS/GBR/IND/RSA, niet USA. USA cricket host place is geverifieerd via CRT-LA28 QS PDF (zie usa-host.json).",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "claim": "USA flag football host — agent citeerde een pathway-tekst met verkeerde federatie (FIBA 3x3) en geen host-bevestiging.",
+      "sourceUrl": "https://www.americanfootball.sport/",
+      "whyUncertain": "Zwakke evidence; host quota flag football geverifieerd via FFB-LA28 QS PDF (zie usa-host-verified.json).",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "claim": "3x3 basketball, waterpolo (non-USA), lacrosse, football, rugby sevens, handball (non-USA), volleyball: geen bevestigde teams t/m 2026-12-01.",
+      "sourceUrl": "https://worldlacrosse.sport/lacrosse-qualification-set-for-olympic-games-los-angeles-2028",
+      "whyUncertain": "Kwalificatie 2027-2028.",
+      "_agent": "team-sports-gap (mistral-small quality retry)"
+    },
+    {
+      "claim": "Fencing, golf, badminton, rowing, canoe sprint, open water, diving individual, trampoline, squash, climbing boulder/lead, archery compound/mixed: QS PDFs niet bereikbaar vanuit de environment; geen expliciete host quota geverifieerd.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "whyUncertain": "IOC principe 'ensure participation of host country' is geen expliciete per-sport host quota; zonder PDF-quote niet publiceerbaar volgens confirmation-only policy.",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "claim": "Wrestling, swimming, athletics: expliciet GEEN host country places.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WRE-LA28-Qualification-System.pdf",
+      "whyUncertain": "WRE QS: 'No host country places will be allocated for wrestling.'",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "claim": "Rhythmic gymnastics GRY QS: HOST COUNTRY QUOTA 6 (1 individual + 1 group team van 5) — al gedekt door de 2 gepubliceerde records (1 individual + 1 group teamSizeMax 5).",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GRY-LA28-Qualification-System.pdf",
+      "whyUncertain": "Dekking 확인, geen nieuw record nodig.",
+      "_agent": "usa-host-verificatie round 2 (mistral-small)"
+    },
+    {
+      "sport": "Canoe Sprint (Sprint Paddle)",
+      "reason": "CSP-LA28-Qualification-System.pdf niet kunnen fetchen (timeout); host quota onbekend.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSP-LA28-Qualification-System.pdf",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "sport": "Fencing / Golf / Badminton / Rowing / Archery / Trampoline / Modern Pentathlon (check)",
+      "reason": "QS PDFs niet allemaal geverifieerd via wide search; MPN host place (1) al geverifieerd via USA-agent; archery 8 per agent te verifiëren via WAR PDF.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "sport": "Wrestling",
+      "reason": "WRE-LA28 QS bevestigt expliciet: 'No host country places will be allocated for wrestling.' — GEEN host places.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WRE-LA28-Qualification-System.pdf",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "sport": "Swimming / Open Water / Athletics",
+      "reason": "Geen host country quota in SWM/OWS/athletics QS; universality places wel, maar die zijn geen host guarantee.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWM-LA28-Qualification-System.pdf",
+      "_agent": "orchestrator-verificatie (eigen wide search)"
+    },
+    {
+      "sport": "Football (Soccer)",
+      "reason": "Geen expliciete host guarantee in FIFA/IOC QS docs gevonden door agent; WEL al USA football cards in runtime.json (if-fifa-usa-host-la28).",
+      "sourceUrl": "https://inside.fifa.com/organisation/fifa-council/media-releases/council-approves-record-breaking-world-cup-2026-financial-contribution",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "sport": "Water Polo",
+      "reason": "Agent vond geen expliciete host guarantee in WA QS, maar runtime heeft WEL USA waterpolo cards via if-aquatics-usa-water-polo-host-la28 (worldaquatics.com/news/4498571: 'As host nation, the United States of America automatically qualifies for both tournaments').",
+      "sourceUrl": "https://www.worldaquatics.com/news/4498571/la28-olympic-games-angeles-2028-water-polo-qualification-system-finalised-ioc-world-aquatics",
+      "_agent": "usa-host (na quality-steer)"
+    },
+    {
+      "sport": "Athletics / Swimming / Cycling / Golf / Sailing / Judo / Wrestling / Boxing / Fencing / Taekwondo / Badminton / 3x3 Basketball",
+      "reason": "Geen expliciete host nation garantie gevonden in de respectieve LA28 QS PDFs — deze sporten hebben (nog) geen host places.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "_agent": "usa-host (na quality-steer)"
+    }
+  ]
+}

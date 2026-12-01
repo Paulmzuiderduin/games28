@@ -1,0 +1,64 @@
+{
+  "agent": "team-sports-gap (ministral-8b retry)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "5x5 Basketball women: USA (host), France (OQT), Belgium/Spain (EuroBasket 2027), Australia (Asia Cup 2027).",
+      "sourceUrl": null,
+      "whyUncertain": "EuroBasket 2027 en Asia Cup 2027 liggen in de toekomst (vandaag 2026-12-01) — hallucinatie of projectie; geen sourceUrl/evidence. USA host place moet door IOC QS PDF bevestigd worden (zie USA-agent)."
+    },
+    {
+      "claim": "5x5 Basketball men: USA (host), Canada (Americas), France/Germany/Turkey (EuroBasket 2027).",
+      "sourceUrl": null,
+      "whyUncertain": "EuroBasket 2027 is toekomst; geen Officiële bron/evidence."
+    },
+    {
+      "claim": "Water polo: USA host; Greece/France/Spain/Italy men en NED/AUS/GER/HUN women via '2027 World Championships/World Cup'.",
+      "sourceUrl": null,
+      "whyUncertain": "2027 events bestaan nog niet; geen sourceUrl."
+    },
+    {
+      "claim": "Lacrosse: Canada/Australia/Japan/Ireland (men), Canada/Australia/Japan/Mexico (vrouwen) via '2027 World Lacrosse Sixes'.",
+      "sourceUrl": null,
+      "whyUncertain": "2027 event is toekomst; geen sourceUrl."
+    },
+    {
+      "claim": "Hockey men: USA host, Belgium (FIH Pro League 2025-26 winner), India (Asian Games 2026). Hockey women: USA, Netherlands (Pro League).",
+      "sourceUrl": "https://www.fih.hockey/events/fih-pro-league/news/belgium-men-seal-the-deal-as-irish-women-bow-out",
+      "whyUncertain": "België/Nederland Pro League kan echt zijn (zie bestaande reviewQueue FIH item) maar agent leverde geen evidence-quote; India via Asian Games 2026 (Aichi-Nagoya, sept-okt 2026) mogelijk echt — moet opnieuw geverifieerd met officiële FIH-bron."
+    },
+    {
+      "claim": "Handball: Denmark/Croatia (WK 2025 mannen), France/Germany/Norway (WK 2025 vrouwen), USA wildcard.",
+      "sourceUrl": null,
+      "whyUncertain": "WK 2025 was echt (jan 2025) maar IHF WK is geen LA28-kwalificatie per se; geen sourceUrl/evidence. Opnieuw verifiëren."
+    },
+    {
+      "claim": "Volleyball: Poland/Japan (VNL 2026 mannen), Italy/Japan (VNL 2026 vrouwen).",
+      "sourceUrl": null,
+      "whyUncertain": "VNL 2026 is echt maar VNL is geen directe LA28-kwalificatie; geen sourceUrl."
+    },
+    {
+      "claim": "Beach volleyball: Sweden/Australia (m), Netherlands/Brazil (v) via CEV/AVC/CSV 2026.",
+      "sourceUrl": null,
+      "whyUncertain": "Geen sourceUrl/evidence; CEV EuroBeachVolley 2026 kan echt zijn — opnieuw verifiëren."
+    },
+    {
+      "claim": "Rugby sevens: Fiji/Zuid-Afrika (SVNS 2025-26), Nieuw-Zeeland (vrouwen SVNS).",
+      "sourceUrl": null,
+      "whyUncertain": "SVNS 2025-26 kan echt zijn maar geen sourceUrl; SVNS is ranking-gebaseerd, geen expliciete quota-bevestiging."
+    },
+    {
+      "claim": "Flag football: Italy/Canada (m), Canada/Mexico (v) via IFAF WK 2026.",
+      "sourceUrl": null,
+      "whyUncertain": "IFAF WK 2026 kan echt zijn; geen sourceUrl/evidence. Opnieuw verifiëren."
+    }
+  ],
+  "summary": "OPGELET: output van ministral-8b bevatte meerdere claims over TOEKOMSTIGE events (2027) en geen sourceUrls — niet bruikbaar als candidates. Team-sports moet opnieuw geresearched worden met een sterker model zodra rate limits het toelaten. Mogelijk echte leads om te verifiëren: FIH Pro League 2025-26 (BEL/NED hockey), Asian Games 2026 hockey, IFAF WK 2026 flag football, WK handbal 2025, VNL 2026.",
+  "monitoringSources": [
+    "https://www.fih.hockey/events/fih-pro-league",
+    "https://www.iffaf.org/",
+    "https://www.ihf.info/",
+    "https://www.fivb.com/"
+  ]
+}

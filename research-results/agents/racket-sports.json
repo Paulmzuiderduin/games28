@@ -1,0 +1,65 @@
+{
+  "agent": "racket-sports (na quality-steer)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "confirmed-mas-squash-mens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "disciplines": ["Men's Singles"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games (Aichi-Nagoya) - gold = first LA28 qualification",
+      "sourceId": "if-squash",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.worldsquash.sport/historic-gold-for-malaysias-subramaniam-and-yow-ng-at-2026-asian-games/",
+      "sourcePublishedAt": "2026-09-27",
+      "verifiedAt": "2026-12-01",
+      "evidence": "There was double delight for Malaysia as Sivasanagri Subramaniam and Eain Yow Ng claimed Gold at the 2026 Asian Games to become the first-ever squash players to qualify for the LA28 Olympic Games*.",
+      "notes": "Ng Eain Yow (MAS) won men's gold vs Abhay Singh (IND) 3-0. Quota gaat naar NOC (allocationRecipient=noc)."
+    },
+    {
+      "id": "confirmed-mas-squash-womens-singles-la28-asian-games-2026",
+      "noc": "MAS",
+      "sport": "Squash",
+      "disciplines": ["Women's Singles"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Asian Games (Aichi-Nagoya) - gold = first LA28 qualification",
+      "sourceId": "if-squash",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.worldsquash.sport/historic-gold-for-malaysias-subramaniam-and-yow-ng-at-2026-asian-games/",
+      "sourcePublishedAt": "2026-09-27",
+      "verifiedAt": "2026-12-01",
+      "evidence": "There was double delight for Malaysia as Sivasanagri Subramaniam and Eain Yow Ng claimed Gold at the 2026 Asian Games to become the first-ever squash players to qualify for the LA28 Olympic Games*.",
+      "notes": "Sivasangari Subramaniam (MAS) won women's gold vs Anahat Singh (IND) 3-0. Quota gaat naar NOC."
+    }
+  ],
+  "uncertain": [
+    {
+      "claim": "Badminton: 0 confirmed; kwalificatieperiode start 3 mei 2027 - 30 april 2028 (LA28 ranking 2 mei 2028).",
+      "sourceUrl": "https://corporate.bwfbadminton.com/news-single/2025/12/15/ioc-approves-badminton-qualification-regulations-for-la-2028",
+      "whyUncertain": "Ranking-based; geen allocaties nu."
+    },
+    {
+      "claim": "Table Tennis: 0 confirmed; via 2026 Asian Games / 2027 African Games / 2027 Pacific Games.",
+      "sourceUrl": "https://ittf.com/2026/02/13/road-to-la28-mapped-out-as-qualification-system-released",
+      "whyUncertain": "Nog geen officiële toewijzingen gepubliceerd."
+    },
+    {
+      "claim": "Tennis: 0 confirmed; via 2026 Asian Games / 2027 Pan-Am/African/Pacific Games.",
+      "sourceUrl": "https://itftennis.com/media/15928/tennis-la28-qualification-system.pdf",
+      "whyUncertain": "Nog geen officiële toewijzingen gepubliceerd."
+    }
+  ],
+  "summary": "2 bevestigde LA28 quota places gevonden: MAS squash men's singles + women's singles via 2026 Asian Games (eerste squash-kwalificaties ooit), met officiële worldsquash.sport bron en expliciete quote. Badminton/tafeldtennis/tennis: nog 0 bevestigd (kwalificatieperiodes 2027-2028 of continentale events zonder gepubliceerde lijsten).",
+  "monitoringSources": [
+    "https://www.worldsquash.sport/qualification-system",
+    "https://corporate.bwfbadminton.com/news-single/2025/12/15/ioc-approves-badminton-qualification-regulations-for-la-2028",
+    "https://ittf.com/2026/02/13/road-to-la28-mapped-out-as-qualification-system-released",
+    "https://itftennis.com/media/15928/tennis-la28-qualification-system.pdf",
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/"
+  ]
+}

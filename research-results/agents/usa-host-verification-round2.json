@@ -1,0 +1,81 @@
+{
+  "agent": "usa-host-verificatie round 2 (mistral-small)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "usa-equestrian-eventing-host-la28",
+      "noc": "USA",
+      "sport": "Equestrian",
+      "disciplines": ["Eventing - Team"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "teamSizeMax": 3,
+      "qualificationRoute": "Host country team quota place (eventing)",
+      "sourceId": "ioc-equ-eve-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/EQU-EVE-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-09-03",
+      "verifiedAt": "2026-12-01",
+      "evidence": "EQU-EVE-LA28-Qualification-System.pdf: 'The host country will be allocated one team quota place with a maximum of three athletes.'",
+      "notes": "NIEUW — gepubliceerd in round 2."
+    },
+    {
+      "id": "usa-equestrian-dressage-host-la28",
+      "noc": "USA",
+      "sport": "Equestrian",
+      "disciplines": ["Dressage - Team"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "teamSizeMax": 3,
+      "qualificationRoute": "Host country team quota place (dressage)",
+      "sourceId": "ioc-equ-drs-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/EQU-DRS-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-09-03",
+      "verifiedAt": "2026-12-01",
+      "evidence": "EQU-DRS-LA28-Qualification-System.pdf: 'The host country will be allocated one team quota place with a maximum of three athletes.'",
+      "notes": "NIEUW — gepubliceerd in round 2."
+    },
+    {
+      "id": "usa-skateboarding-street-host-la28",
+      "noc": "USA",
+      "sport": "Skateboarding (Street)",
+      "disciplines": ["Street Men", "Street Women"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country guaranteed place (1 per gender, street)",
+      "sourceId": "ioc-skb-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SKB-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-10",
+      "verifiedAt": "2026-12-01",
+      "evidence": "SKB-LA28-Qualification-System.pdf: host guaranteed one athlete in each men's and women's event (park + street = 4 places).",
+      "notes": "NIEUW — park was al gepubliceerd; street toegevoegd in round 2."
+    }
+  ],
+  "uncertain": [
+    {
+      "claim": "Fencing, golf, badminton, rowing, canoe sprint, open water, diving individual, trampoline, squash, climbing boulder/lead, archery compound/mixed: QS PDFs niet bereikbaar vanuit de environment; geen expliciete host quota geverifieerd.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+      "whyUncertain": "IOC principe 'ensure participation of host country' is geen expliciete per-sport host quota; zonder PDF-quote niet publiceerbaar volgens confirmation-only policy."
+    },
+    {
+      "claim": "Wrestling, swimming, athletics: expliciet GEEN host country places.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WRE-LA28-Qualification-System.pdf",
+      "whyUncertain": "WRE QS: 'No host country places will be allocated for wrestling.'"
+    },
+    {
+      "claim": "Rhythmic gymnastics GRY QS: HOST COUNTRY QUOTA 6 (1 individual + 1 group team van 5) — al gedekt door de 2 gepubliceerde records (1 individual + 1 group teamSizeMax 5).",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GRY-LA28-Qualification-System.pdf",
+      "whyUncertain": "Dekking 확인, geen nieuw record nodig."
+    }
+  ],
+  "summary": "Round 2 verificatie: 3 extra USA host places bevestigd en gepubliceerd (equestrian eventing team, equestrian dressage team, skateboarding street 2). Rhythmic gymnastics host quota 6 = al gedekt. Fencing/golf/badminton/rowing/canoe sprint/open water/diving individual/trampoline/squash/climbing boulder-lead/archery compound niet geverifieerd (PDFs onbereikbaar) — blijven zonder host cards volgens policy.",
+  "monitoringSources": [
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+    "https://www.olympics.com/en/news/how-to-qualify-*"
+  ]
+}

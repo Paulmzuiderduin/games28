@@ -1,0 +1,153 @@
+{
+  "agent": "orchestrator-verificatie (eigen wide search)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "usa-judo-host-la28",
+      "noc": "USA",
+      "sport": "Judo",
+      "disciplines": ["7 men's weight categories", "7 women's weight categories"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 14,
+      "qualificationRoute": "Host country quota (1 per individual weight category, 7M+7W) + mixed team participation place",
+      "sourceId": "ioc-jud-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/JUD-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "evidence": "JUD-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA 7 7 14'; D.2: 'The host country will be allocated 14 quota places, seven for men and seven for women in each individual event, as well as a participation place in the mixed team'. Bevestigd via olympics.com how-to-qualify-judo-la28: 'As host nation, the USA receives 14 quota places, one per individual weight category'.",
+      "notes": "NIEUW: judo heeft nu 0 cards."
+    },
+    {
+      "id": "usa-boxing-host-la28",
+      "noc": "USA",
+      "sport": "Boxing - Preliminary Stages",
+      "disciplines": ["Men's weight categories (3 host places)", "Women's weight categories (3 host places)"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 6,
+      "qualificationRoute": "Host country quota (max 6: 3 men + 3 women, if eligibility criteria met)",
+      "sourceId": "ioc-box-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/BOX-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-08-05",
+      "verifiedAt": "2026-12-01",
+      "evidence": "BOX-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA 3 3 6'; D.2: 'The host country will be guaranteed a maximum of six quota places, three for women and three for men, provided that the eligibility criteria in Section C are respected.'",
+      "notes": "NIEUW: boxing heeft nu 0 cards. Agent had dit gemist."
+    },
+    {
+      "id": "usa-taekwondo-host-la28",
+      "noc": "USA",
+      "sport": "Taekwondo",
+      "disciplines": ["Men's events (2 guaranteed)", "Women's events (2 guaranteed)"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 4,
+      "qualificationRoute": "Host country quota (guaranteed up to 4: 2 men + 2 women)",
+      "sourceId": "ioc-tkw-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TKW-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "evidence": "TKW-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA 2 2 4'; D.4: 'The Host Country is guaranteed up to a total of four quota places: two for men and...'.",
+      "notes": "NIEUW: taekwondo heeft nu 0 cards."
+    },
+    {
+      "id": "usa-sailing-dinghy-host-la28",
+      "noc": "USA",
+      "sport": "Sailing (Dinghy, Skiff & Multihull)",
+      "disciplines": ["Dinghy Men", "Dinghy Women", "Skiff Men", "Skiff Women", "Multihull"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 6,
+      "qualificationRoute": "Host country places (1 boat per sailing event; 14 athlete quota places 7M+7W over all 10 events)",
+      "sourceId": "ioc-sal-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-22",
+      "verifiedAt": "2026-12-01",
+      "evidence": "SAL-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA PLACES 7 7 14'; D.2: 'The host country will be allocated 14 athlete quota places, seven for men and seven for women athletes. The host country will automatically have one boat qualified in each of the 10 sailing events...'",
+      "notes": "NIEUW: zeilen dinghy/skiff/multihull heeft nu 2 cards (KOR/THA dinghy). 6 of 10 host boats zitten in deze sport-groep."
+    },
+    {
+      "id": "usa-sailing-windsurf-kite-host-la28",
+      "noc": "USA",
+      "sport": "Sailing (Windsurfing & Kite)",
+      "disciplines": ["Windsurfing Men", "Windsurfing Women", "Kite Men", "Kite Women"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 4,
+      "qualificationRoute": "Host country places (1 boat per sailing event; 14 athlete quota places 7M+7W over all 10 events)",
+      "sourceId": "ioc-sal-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SAL-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-22",
+      "verifiedAt": "2026-12-01",
+      "evidence": "SAL-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA PLACES 7 7 14'; D.2: '...one boat qualified in each of the 10 sailing events...'",
+      "notes": "NIEUW: windsurfing/kite heeft nu 0 cards. 4 of 10 host boats."
+    },
+    {
+      "id": "usa-canoe-slalom-host-la28",
+      "noc": "USA",
+      "sport": "Slalom Paddle",
+      "disciplines": ["Kayak Single / Canoe Single / Kayak Cross Men", "Women"],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country quota (1 men + 1 women)",
+      "sourceId": "ioc-csl-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSL-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "evidence": "CSL-LA28-Qualification-System.pdf p1: 'HOST COUNTRY QUOTA 1 1 2'.",
+      "notes": "NIEUW: slalom heeft nu 0 cards. Canoe sprint host quota nogon geverifieerd (CSP PDF) — zie uncertain."
+    },
+    {
+      "id": "usa-flag-football-host-la28",
+      "noc": "USA",
+      "sport": "Flag Football",
+      "disciplines": ["Men's tournament", "Women's tournament"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "teamSizeMax": 10,
+      "qualificationRoute": "Host country quota (1 per gender), subject to participation in 2026 IFAF World Championships + 2027 continental championships; written confirmation to IFAF by 17 Aug 2026",
+      "sourceId": "ioc-ffb-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/FFB-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-10",
+      "verifiedAt": "2026-12-01",
+      "evidence": "FFB-LA28-Qualification-System.pdf: 'Host country quota: The host country is guaranteed one quota place in the women's competition and one quota place in the men's competition... subject to their ongoing participation in the 2026 IFAF World Championships and the 2027 continental championships'.",
+      "notes": "NIEUW: USA flag football ontbreekt in runtime.json (wel CAN/ITA/MEX). Voorwaardelijke garantie — markeer als allocated met conditie in notes."
+    }
+  ],
+  "uncertain": [
+    {
+      "sport": "Canoe Sprint (Sprint Paddle)",
+      "reason": "CSP-LA28-Qualification-System.pdf niet kunnen fetchen (timeout); host quota onbekend.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSP-LA28-Qualification-System.pdf"
+    },
+    {
+      "sport": "Fencing / Golf / Badminton / Rowing / Archery / Trampoline / Modern Pentathlon (check)",
+      "reason": "QS PDFs niet allemaal geverifieerd via wide search; MPN host place (1) al geverifieerd via USA-agent; archery 8 per agent te verifiëren via WAR PDF.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/"
+    },
+    {
+      "sport": "Wrestling",
+      "reason": "WRE-LA28 QS bevestigt expliciet: 'No host country places will be allocated for wrestling.' — GEEN host places.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/WRE-LA28-Qualification-System.pdf"
+    },
+    {
+      "sport": "Swimming / Open Water / Athletics",
+      "reason": "Geen host country quota in SWM/OWS/athletics QS; universality places wel, maar die zijn geen host guarantee.",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SWM-LA28-Qualification-System.pdf"
+    }
+  ],
+  "summary": "Eigen verificatie via IOC LA28 QS PDFs (stillmed.olympics.com) bevestigt extra USA host quota's die de agent miste: judo 14, boxing 6, taekwondo 4, sailing 10 boats/14 athlete places (6 dinghy-skiff-multihull + 4 windsurf-kite), canoe slalom 2, flag football 2 (voorwaardelijk). Wrestling heeft expliciet GEEN host places; zwemmen/atletiek geen host quota.",
+  "monitoringSources": [
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/",
+    "https://www.olympics.com/en/news/how-to-qualify-judo-at-la28-the-olympic-qualification-system-explained"
+  ]
+}
