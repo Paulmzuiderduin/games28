@@ -1,0 +1,21 @@
+{
+  "agent": "zero-card-sports-2026 (small)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    { "claim": "Alle zero-card sporten (atletiek, zwemmen, open water, duiken, badminton, 5x5 basketball non-host, boksen non-host, BMX/MTB/wielrennen, schermen, golf, judo non-host, lacrosse non-host, pentatlon non-host, roeien, kanosprint, windsurf/kite, skate street non-host, slalom non-host, tafeltennis non-host, taekwondo non-host, trampoline, gewichtheffen non-host, worstelen, klimmen non-host, 3x3 non-host, waterpolo non-host): géén bevestigde LA28 allocaties in 2026; kwalificatie start 2027-2028 (marathon/10.000m/race walk vanaf nov/dec 2026).", "sourceUrl": "https://worldathletics.org/download/download?filename=39f40a8d-3d15-4743-9222-6538a86f56cf.pdf", "whyUncertain": "QS gepubliceerd maar geen allocaties; rankings nooit bewijs." }
+  ],
+  "summary": "Zero-card sporten hebben terecht 0 cards: hun LA28-kwalificatie start pas 2027-2028 (marathon/10.000m/race walk/relays vanaf 19 dec 2026). Monitoring: WK 2027 per IF + continentale games 2027.",
+  "monitoringSources": [
+    "https://worldathletics.org/",
+    "https://worldrowing.com/",
+    "https://www.uci.org/press-releases",
+    "https://www.worldaquatics.com/news",
+    "https://www.ittf.com/",
+    "https://corporate.bwfbadminton.com/",
+    "https://fie.org/",
+    "https://cdn.uww.org/",
+    "https://www.worldskate.org/",
+    "https://ifsc-climbing.org/"
+  ]
+}

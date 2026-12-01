@@ -2331,6 +2331,46 @@
       "verifiedAt": "2026-12-01",
       "notes": "FIVB 9 nov 2026 (geverifieerd): 'Melissa Humana-Paredes & Brandie Wilkerson secured a women's beach volleyball quota place for Canada at the LA28 Olympic Games' (2-0 vs USA in final). USA men's took the men's spot (tweede USA-plek naast host berth; geen nieuwe kaart nodig).",
       "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-pol-volleyball-men-eurovolley-2026",
+      "noc": "POL",
+      "sport": "Volleyball",
+      "disciplines": [
+        "Volleyball - Men's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "teamSizeMax": 12,
+      "qualificationRoute": "2026 CEV Men's EuroVolley, Milaan - champion = direct LA28 quota berth",
+      "sourceId": "if-volleyball",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.fivb.com/poland-punch-ticket-to-la28-with-eurovolley-triumph",
+      "sourcePublishedAt": "2026-09-26",
+      "verifiedAt": "2026-12-01",
+      "notes": "FIVB 26 sep 2026 (geverifieerd): 'Poland triumphed 3-1 (31-29, 25-19, 20-25, 25-16) over France to claim continental glory and a direct quota berth to compete in the LA28 Olympic Games.'",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-tun-volleyball-men-cavb-2026",
+      "noc": "TUN",
+      "sport": "Volleyball",
+      "disciplines": [
+        "Volleyball - Men's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "earned",
+      "quotaCount": 1,
+      "teamSizeMax": 12,
+      "qualificationRoute": "2026 CAVB Men's African Nations Championship, Tunis - champion = direct LA28 quota berth for Africa",
+      "sourceId": "if-volleyball",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.fivb.com/tunisia-crowned-african-champions-and-secure-la28-olympic-berth/",
+      "sourcePublishedAt": "2026-09-25",
+      "verifiedAt": "2026-12-01",
+      "notes": "FIVB 25 sep 2026 (geverifieerd): Tunisia beat Cameroon 3-0 in the final and 'secured a direct quota place for Africa at the Olympic Games Los Angeles 2028'.",
+      "sourceRecordType": "structured_allocation"
     }
   ],
   "reviewQueue": [

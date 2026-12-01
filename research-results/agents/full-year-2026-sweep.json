@@ -1,0 +1,12 @@
+{
+  "agent": "full-year-2026-sweep (small)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [],
+  "summary": "Geen nieuwe bevestigde LA28 quota places in 2026 buiten de 182 die al in runtime.json staan. Alle WK 2026 / World Cup 2026 events gecontroleerd; dataset is volledig geactualiseerd zonder dubbels.",
+  "monitoringSources": [
+    "https://www.olympics.com/en/news",
+    "https://oca.asia",
+    "IF-domeinen (ISSF, FIG, FEI, FIVB, World Athletics, ITF, World Triathlon, ISA, IFAF)"
+  ]
+}

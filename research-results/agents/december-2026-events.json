@@ -1,0 +1,26 @@
+{
+  "agent": "december-2026-events (glm-5.3-flash)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    { "id": "pol-volleyball-men-eurovolley-2026", "noc": "POL", "sport": "Volleyball", "disciplines": ["Volleyball - Men's tournament"], "subjectType": "team_quota", "state": "earned", "quotaCount": 1, "teamSizeMax": 12, "qualificationRoute": "2026 CEV Men's EuroVolley Milaan - champion = direct LA28 quota berth (3-1 vs France, 26 sep 2026)", "sourceId": "if-volleyball", "sourceTier": "if", "sourceUrl": "https://www.fivb.com/poland-punch-ticket-to-la28-with-eurovolley-triumph", "sourcePublishedAt": "2026-09-26", "verifiedAt": "2026-12-01", "evidence": "FIVB: 'Poland triumphed 3-1 ... over France to claim continental glory and a direct quota berth to compete in the LA28 Olympic Games.'", "notes": "Gepubliceerd (backfill sept 2026)." },
+    { "id": "tun-volleyball-men-cavb-2026", "noc": "TUN", "sport": "Volleyball", "disciplines": ["Volleyball - Men's tournament"], "subjectType": "team_quota", "state": "earned", "quotaCount": 1, "teamSizeMax": 12, "qualificationRoute": "2026 CAVB Men's African Nations Championship Tunis - champion = direct LA28 quota berth for Africa (3-0 vs Cameroon, 25 sep 2026)", "sourceId": "if-volleyball", "sourceTier": "if", "sourceUrl": "https://www.fivb.com/tunisia-crowned-african-champions-and-secure-la28-olympic-berth/", "sourcePublishedAt": "2026-09-25", "verifiedAt": "2026-12-01", "evidence": "FIVB: hosts 'secured a direct quota place for Africa at the Olympic Games Los Angeles 2028'.", "notes": "Gepubliceerd (backfill sept 2026)." }
+  ],
+  "uncertain": [
+    { "claim": "Women's EHF EURO 2026 handbal (3-20 dec 2026): winnaar krijgt eerste LA28 team quota via kwalificatiepad; finale pas 20 dec — nog niets bevestigd.", "sourceUrl": "https://www.ihf.info/media-center/news/two-years-go-handball-set-centre-stage-los-angeles-2028", "whyUncertain": "Toekomstig event (na 1 dec 2026)." },
+    { "claim": "ICC Men's T20 rankings cut-off 31 dec 2026: eerste 4 mannen-cricket LA28 quota's (top NOC per continent) + USA host criterium.", "sourceUrl": "https://www.icc-cricket.com/media-releases/qualification-and-format-confirmed-for-cricket-s-historic-return-at-la28-olympic-games", "whyUncertain": "Ranking-based; allocatie pas na 31 dec 2026." },
+    { "claim": "FIH Pro League Season 8 (vanaf 8 dec 2026): winnaar krijgt 2e LA28 hockey ticket, pas na seizoenseinde juni 2027.", "sourceUrl": "https://www.fih.hockey/events/fih-pro-league", "whyUncertain": "Toekomstig." },
+    { "claim": "SVNS World Championship finale Bordeaux 28-30 mei 2027: 4 rugby sevens quota's per geslacht.", "sourceUrl": "https://www.world.rugby/news/1046251", "whyUncertain": "Toekomstig." },
+    { "claim": "WT Grand Slam Champions Series Wuxi 13 dec 2026 = alleen merit-punten; taekwondo quota's pas na editie 2027.", "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/TKW-LA28-Qualification-System.pdf", "whyUncertain": "Ranking/points only." },
+    { "claim": "Marathon kwalificatieperiode loopt 1 nov 2026-30 apr 2028; 10.000m/meerkamp/race walk/relays openen 19 dec 2026 — december-resultaten tellen mee, geen directe toewijzing.", "sourceUrl": "https://worldathletics.org/news/press-releases/qualification-system-la28-olympic-games", "whyUncertain": "Geen directe quota in dec 2026." },
+    { "claim": "Volleyball: volgende indoor LA28 quota's (3 per geslacht) pas op FIVB World Cup 2027.", "sourceUrl": "https://www.fivb.com/", "whyUncertain": "2027 event." }
+  ],
+  "summary": "December 2026: slechts 2 echte toewijzingsmomenten (EHF Euro handbal-finale 20 dec, ICC T20 cut-off 31 dec), beide nog toekomstig op 1 dec. Belangrijkste backfill: POL + TUN mannen-volleybal via continentale kampioenschappen sept 2026 (gepubliceerd).",
+  "monitoringSources": [
+    "https://www.ihf.info/media-center/news/two-years-go-handball-set-centre-stage-los-angeles-2028",
+    "https://www.icc-cricket.com/media-releases/qualification-and-format-confirmed-for-cricket-s-historic-return-at-la28-olympic-games",
+    "https://www.fih.hockey/events/fih-pro-league",
+    "https://www.world.rugby/news/1046251",
+    "https://www.fivb.com/",
+    "https://worldathletics.org/news/press-releases/qualification-system-la28-olympic-games"
+  ]
+}
