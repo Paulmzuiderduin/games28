@@ -1159,6 +1159,16 @@
     "status": "awaiting_endpoint"
   },
   {
+    "countryName": "Hong Kong, China",
+    "nationalFederationUrls": [],
+    "noc": "HKG",
+    "nocAuthorityUrl": "https://www.olympics.com/ioc/hong-kong-china",
+    "officialNocUrl": null,
+    "referenceOnlyUrls": [],
+    "selectionSources": [],
+    "status": "awaiting_endpoint"
+  },
+  {
     "countryName": "Hungary",
     "nationalFederationUrls": [],
     "noc": "HUN",

@@ -549,6 +549,13 @@
       "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
     },
     {
+      "noc": "HKG",
+      "name": "Hong Kong, China",
+      "continent": "Asia",
+      "profileUrl": "https://www.olympics.com/ioc/hong-kong-china",
+      "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
+    },
+    {
       "noc": "HUN",
       "name": "Hungary",
       "continent": "Europe",
@@ -874,13 +881,6 @@
       "noc": "MYA",
       "name": "Myanmar",
       "continent": "Asia",
-      "profileUrl": "https://www.olympics.com/ioc/national-olympic-committees",
-      "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
-    },
-    {
-      "noc": "TUV",
-      "name": "Tuvalu",
-      "continent": "Oceania",
       "profileUrl": "https://www.olympics.com/ioc/national-olympic-committees",
       "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
     },
@@ -1336,6 +1336,13 @@
       "noc": "TKM",
       "name": "Turkmenistan",
       "continent": "Asia",
+      "profileUrl": "https://www.olympics.com/ioc/national-olympic-committees",
+      "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
+    },
+    {
+      "noc": "TUV",
+      "name": "Tuvalu",
+      "continent": "Oceania",
       "profileUrl": "https://www.olympics.com/ioc/national-olympic-committees",
       "sourceUrl": "https://www.olympics.com/ioc/national-olympic-committees"
     },
