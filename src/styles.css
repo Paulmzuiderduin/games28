@@ -1715,6 +1715,7 @@ body {
 .home-top-grid,
 .home-discovery,
 .home-meta-strip,
+.quota-leaderboard,
 .schedule-preview,
 .site-footer,
 .support-cta {
@@ -1946,7 +1947,91 @@ body {
   font-size: 12px;
 }
 
+.quota-leaderboard h2 {
+  font-size: clamp(1.15rem, 1.9vw, 1.5rem);
+}
+.quota-leaderboard-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 14px 0 0;
+  list-style: none;
+}
+.quota-leaderboard-item {
+  min-width: 0;
+}
+.quota-leaderboard-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+.quota-leaderboard-row:hover {
+  border-color: var(--line-strong);
+  color: var(--primary);
+}
+.quota-leaderboard-rank {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+.quota-leaderboard-rank--top {
+  background: var(--warn-soft);
+  color: var(--warn-text);
+}
+.quota-leaderboard-row .row-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 9px;
+}
+.quota-leaderboard-country {
+  min-width: 0;
+}
+.quota-leaderboard-country h3 {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+.quota-leaderboard-country p {
+  margin: 1px 0 0;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+.quota-leaderboard-count {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  text-align: right;
+}
+.quota-leaderboard-count strong {
+  font-size: 15px;
+  letter-spacing: -0.02em;
+}
+.quota-leaderboard-count small {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+.quota-leaderboard-empty {
+  padding-top: 14px;
+}
+
 .schedule-preview,
+.quota-leaderboard,
 .country-directory-page,
 .sports-directory-page,
 .changes-page,
@@ -1958,6 +2043,11 @@ body {
   border-radius: var(--radius-lg);
   background: rgba(255, 253, 248, 0.8);
   box-shadow: var(--shadow-soft);
+}
+
+/* The homepage leaderboard stays more compact than the full-width panels. */
+.quota-leaderboard {
+  padding: 20px 22px;
 }
 
 .schedule-preview .filters-grid,
@@ -2834,6 +2924,9 @@ body {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+  .quota-leaderboard-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .home-stats .summary-card {
     padding: 0 10px;
   }
@@ -2847,6 +2940,7 @@ body {
     display: none;
   }
   .schedule-preview,
+  .quota-leaderboard,
   .country-directory-page,
   .sports-directory-page,
   .changes-page,
@@ -3297,6 +3391,7 @@ body {
 :root[data-theme='dark'] .summary-grid--quiet .summary-card,
 :root[data-theme='dark'] .home-discovery,
 :root[data-theme='dark'] .schedule-preview,
+:root[data-theme='dark'] .quota-leaderboard,
 :root[data-theme='dark'] .country-directory-page,
 :root[data-theme='dark'] .sports-directory-page,
 :root[data-theme='dark'] .changes-page,

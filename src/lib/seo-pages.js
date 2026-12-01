@@ -1,5 +1,11 @@
 import { findVenue, venueAddress, eventOrganizer } from './venues.js';
-import { buildSportQualificationOverview, buildCountryDashboard, getQualificationSportLabels } from './view-models.js';
+import {
+  buildSportQualificationOverview,
+  buildCountryDashboard,
+  buildQuotaLeaderboard,
+  getQualificationSportLabels,
+  QUOTA_LEADERBOARD_LIMIT
+} from './view-models.js';
 import { getSportGroup } from './sport-groups.js';
 import { countUniqueSessions, groupEntriesBySession } from './schedule-events.js';
 import {
@@ -430,6 +436,7 @@ export function buildSeoPages(runtime, { sessionEntries = selectSeoSessionEntrie
     }));
 
   const qualificationSourceCount = (runtime.meta?.qualificationSources || []).length;
+  const quotaLeaderboard = buildQuotaLeaderboard(runtime, { limit: QUOTA_LEADERBOARD_LIMIT });
 
   /** @type {any[]} */
   const pages = [
@@ -443,6 +450,17 @@ export function buildSeoPages(runtime, { sessionEntries = selectSeoSessionEntrie
         `${sports.length} sports tracked`,
         'Times shown in each visitor local timezone'
       ],
+      sections: quotaLeaderboard.length
+        ? [
+            {
+              heading: `Top ${quotaLeaderboard.length} countries by earned quota places`,
+              items: quotaLeaderboard.map((entry) => ({
+                text: `${entry.name} (${entry.noc}): ${entry.quotaCount} earned quota ${entry.quotaCount === 1 ? 'place' : 'places'} across ${entry.sportCount} ${entry.sportCount === 1 ? 'sport' : 'sports'}`,
+                links: [{ href: `/countries/${entry.noc}`, label: `${entry.name} dashboard` }]
+              }))
+            }
+          ]
+        : [],
       links: [
         { href: '/schedule', label: 'Full LA 2028 schedule' },
         { href: '/changes', label: 'Recent schedule changes' },

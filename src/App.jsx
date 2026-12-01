@@ -22,6 +22,7 @@ import { findSportBySlug } from './lib/seo.js';
 import {
   buildCountryDashboard,
   buildHomeStats,
+  buildQuotaLeaderboard,
   buildScheduleOptions,
   buildSportDirectory,
   filterCountries,
@@ -171,6 +172,7 @@ export default function App() {
 
   const scheduleOptions = useMemo(() => buildScheduleOptions(runtime.scheduleEntries || []), [runtime.scheduleEntries]);
   const homeStats = useMemo(() => buildHomeStats(runtime), [runtime]);
+  const quotaLeaderboard = useMemo(() => buildQuotaLeaderboard(runtime), [runtime]);
   const sports = useMemo(() => buildSportDirectory(runtime), [runtime]);
 
   const countryFilters = useMemo(
@@ -321,6 +323,7 @@ export default function App() {
               scheduleEntries={scheduleEntries}
               scheduleOptions={scheduleOptions}
               homeStats={homeStats}
+              quotaLeaderboard={quotaLeaderboard}
               countryFilters={countryFilters}
               onCountryFiltersChange={setCountryFiltersState}
               countries={countries}

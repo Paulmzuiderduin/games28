@@ -7,6 +7,7 @@ import { TrustLine } from '../components/ContentLinks.jsx';
 import FilterBar from '../components/FilterBar.jsx';
 import ScheduleCard from '../components/ScheduleCard.jsx';
 import CountdownCard from '../components/CountdownCard.jsx';
+import QuotaLeaderboard from '../components/QuotaLeaderboard.jsx';
 import useCountrySearchNoResults from '../hooks/useCountrySearchNoResults.js';
 import { getExportableEntries } from '../lib/ics.js';
 
@@ -21,6 +22,7 @@ export default function HomeView({
   scheduleEntries,
   scheduleOptions,
   homeStats,
+  quotaLeaderboard,
   countryFilters,
   onCountryFiltersChange,
   countries,
@@ -132,6 +134,8 @@ export default function HomeView({
           ))}
         </div>
       </section>
+
+      <QuotaLeaderboard entries={quotaLeaderboard} />
 
       <section className="page-section schedule-preview">
         <div className="section-heading section-heading--flush">

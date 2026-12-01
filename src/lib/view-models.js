@@ -487,3 +487,54 @@ export function buildHomeStats(runtime) {
     }
   ];
 }
+
+export const QUOTA_LEADERBOARD_LIMIT = 10;
+const INACTIVE_LEADERBOARD_STATES = new Set(['withdrawn', 'replaced']);
+
+/**
+ * Ranks countries by confirmed (earned) quota places so the homepage
+ * leaderboard stays in sync with the runtime dataset automatically.
+ * Only active quota records count; linked named athletes never double-count.
+ * @param {any} runtime @param {{ limit?: number }} [options]
+ */
+export function buildQuotaLeaderboard(runtime, { limit = QUOTA_LEADERBOARD_LIMIT } = {}) {
+  const countryByNoc = new Map((runtime.countries || []).map((country) => [country.noc, country]));
+  const totalsByNoc = new Map();
+
+  (runtime.athleteCards || []).forEach((card) => {
+    if (card.status !== 'quota' || !card.noc) return;
+    if (INACTIVE_LEADERBOARD_STATES.has(String(card.state || '').toLowerCase())) return;
+    const quotaCount = Number.isInteger(card.quotaCount) && card.quotaCount > 0 ? card.quotaCount : 0;
+    if (!quotaCount) return;
+    const entry = totalsByNoc.get(card.noc) || { noc: card.noc, quotaCount: 0, sports: new Set() };
+    entry.quotaCount += quotaCount;
+    const sport = getSportGroup(card.sport);
+    if (sport) entry.sports.add(sport);
+    totalsByNoc.set(card.noc, entry);
+  });
+
+  const ranked = [...totalsByNoc.values()]
+    .map((entry) => {
+      const country = countryByNoc.get(entry.noc);
+      return {
+        noc: entry.noc,
+        name: country?.name || entry.noc,
+        country: country || { noc: entry.noc, name: entry.noc },
+        quotaCount: entry.quotaCount,
+        sportCount: entry.sports.size
+      };
+    })
+    .sort((left, right) => right.quotaCount - left.quotaCount || left.name.localeCompare(right.name))
+    .slice(0, Math.max(0, limit));
+
+  // Competition ranking: tied countries share a rank and the next rank skips.
+  let previous = null;
+  return ranked.map((entry, index) => {
+    const withRank = {
+      ...entry,
+      rank: previous && previous.quotaCount === entry.quotaCount ? previous.rank : index + 1
+    };
+    previous = withRank;
+    return withRank;
+  });
+}
