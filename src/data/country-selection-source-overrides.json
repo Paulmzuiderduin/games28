@@ -1300,6 +1300,126 @@
           "status": "review_required",
           "kind": "host_qualification",
           "sourcePublishedAt": "2026-09-03"
+        },
+        {
+          "id": "ioc-fen-usa-host-la28",
+          "qualificationSystemKey": "fencing",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - FIE Fencing LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/FEN-LA28-Qualification-System.pdf",
+          "sport": "Fencing",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-09-17"
+        },
+        {
+          "id": "ioc-ath-usa-host-la28",
+          "qualificationSystemKey": "athletics",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Athletics LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ATH-LA28-Qualification-System.pdf",
+          "sport": "Athletics (Track & Field)",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-11-09"
+        },
+        {
+          "id": "ioc-ows-usa-host-la28",
+          "qualificationSystemKey": "aquatics",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Aquatics Open Water LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/OWS-LA28-Qualification-System.pdf",
+          "sport": "Open Water Swimming",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-05-12"
+        },
+        {
+          "id": "ioc-glf-usa-host-la28",
+          "qualificationSystemKey": "golf",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - IGF Golf LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GLF-LA28-Qualification-System.pdf",
+          "sport": "Golf",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-08-28"
+        },
+        {
+          "id": "ioc-row-usa-host-la28",
+          "qualificationSystemKey": "rowing",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Rowing LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf",
+          "sport": "Rowing",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-05-12"
+        },
+        {
+          "id": "ioc-squ-usa-host-la28",
+          "qualificationSystemKey": "squash",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Squash LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SQU-LA28-Qualification-System.pdf",
+          "sport": "Squash",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-06-22"
+        },
+        {
+          "id": "ioc-gtr-usa-host-la28",
+          "qualificationSystemKey": "gymnastics",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - FIG Trampoline LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GTR-LA28-Qualification-System.pdf",
+          "sport": "Trampoline Gymnastics",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-05-12"
+        },
+        {
+          "id": "ioc-csp-usa-host-la28",
+          "qualificationSystemKey": "canoe",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - ICF Canoe Sprint LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSP-LA28-Qualification-System.pdf",
+          "sport": "Sprint Paddle",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-05-12"
+        },
+        {
+          "id": "ioc-clb-boulder-usa-host-la28",
+          "qualificationSystemKey": "climbing",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Climbing Boulder LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CLB-Boulder-LA28-Qualification-System.pdf",
+          "sport": "Climbing",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-07-22"
+        },
+        {
+          "id": "ioc-clb-lead-usa-host-la28",
+          "qualificationSystemKey": "climbing",
+          "governingBody": "International Olympic Committee",
+          "label": "IOC - World Climbing Lead LA28 QS (USA host)",
+          "url": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CLB-Lead-LA28-Qualification-System.pdf",
+          "sport": "Climbing",
+          "sourceTier": "ioc",
+          "status": "review_required",
+          "kind": "host_qualification",
+          "sourcePublishedAt": "2026-07-22"
         }
       ]
     }

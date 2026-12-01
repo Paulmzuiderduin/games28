@@ -1,0 +1,31 @@
+{
+  "agent": "host-quota-systematic-check (small) + orchestrator PDF-verificatie via r.jina.ai",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    { "sport": "Fencing", "hostPlaces": 12, "pdf": "FEN-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 6 6; D.3: host NOC allocated six quota places per gender, distributed between team and individual events", "verified": "eigen fetch van de PDF (p1 + D.3)", "published": true },
+    { "sport": "Athletics (Track & Field)", "hostPlaces": 2, "pdf": "ATH-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY row in B.1 (1 per gender = 2 binnen totaal 1810); QS dekt ook marathon/race walk", "verified": "eigen fetch (B.1-tekst partially garbled in extractie; agent las 1 1 2)", "published": true },
+    { "sport": "Open Water Swimming", "hostPlaces": 2, "pdf": "OWS-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.1 priority 3.B host country quota (one athlete per gender)", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Golf", "hostPlaces": 2, "pdf": "GLF-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.3: at least 2 quota places, one per gender individual stroke play (+ mixed team place if applicable)", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Rowing", "hostPlaces": 2, "pdf": "ROW-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.6: guaranteed one quota place for men's and one for women's single sculls", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Squash", "hostPlaces": 2, "pdf": "SQU-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.2: guaranteed one quota place per gender subject to top-50 PSA ranking", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Trampoline Gymnastics", "hostPlaces": 2, "pdf": "GTR-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1** 1** 2; D.2: one quota place per event (one man AND one woman)", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Sprint Paddle (Canoe Sprint)", "hostPlaces": 4, "pdf": "CSP-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 2 2 4; D.5: one quota each in Men's Kayak, Men's Canoe, Women's Kayak, Women's Canoe (conditional on 2027 WCH participation)", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Climbing - Boulder", "hostPlaces": 2, "pdf": "CLB-Boulder-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.2: one host country place per gender", "verified": "eigen fetch van de PDF", "published": true },
+    { "sport": "Climbing - Lead", "hostPlaces": 2, "pdf": "CLB-Lead-LA28-Qualification-System.pdf", "quote": "HOST COUNTRY QUOTA 1 1 2; D.2: one host country place per gender", "verified": "eigen fetch van de PDF", "published": true }
+  ],
+  "noHost": [
+    { "sport": "Cycling (Track)", "quote": "No host country quota places are available in track cycling for the LA28 Olympic Games.", "pdf": "CTR-LA28-Qualification-System.pdf" },
+    { "sport": "Swimming", "quote": "Geen expliciete host country quota in SWM-LA28 QS (alleen universality places).", "pdf": "SWM-LA28-Qualification-System.pdf" },
+    { "sport": "Wrestling", "quote": "No host country places will be allocated for wrestling.", "pdf": "WRE-LA28-Qualification-System.pdf" }
+  ],
+  "uncertain": [
+    { "sport": "Badminton", "reason": "BMD-LA28 PDF gaf 404; host quota niet geverifieerd." },
+    { "sport": "Cycling Road / MTB / BMX", "reason": "CRM-LA28 PDF gaf 403; CTR (track) expliciet geen host. Road/MTB/BMX onbevestigd." },
+    { "sport": "Coastal rowing (RCB)", "reason": "PDF niet gecheckt; ROW QS betreft classic rowing." },
+    { "sport": "Diving individual", "reason": "DIV QS: alleen synchro host places (al gepubliceerd)." }
+  ],
+  "summary": "Systematische check van IOC LA28 QS PDFs: 10 nieuwe USA host quota records geverifieerd en gepubliceerd (fencing 12, athletics 2, open water 2, golf 2, rowing 2, squash 2, trampoline 2, canoe sprint 4, climbing boulder 2, climbing lead 2). Geen host: track cycling, swimming, wrestling. Onbevestigd: badminton, road/MTB/BMX cycling, coastal rowing.",
+  "monitoringSources": [
+    "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/"
+  ]
+}

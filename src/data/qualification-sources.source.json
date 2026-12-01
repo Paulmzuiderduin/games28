@@ -2371,6 +2371,208 @@
       "verifiedAt": "2026-12-01",
       "notes": "FIVB 25 sep 2026 (geverifieerd): Tunisia beat Cameroon 3-0 in the final and 'secured a direct quota place for Africa at the Olympic Games Los Angeles 2028'.",
       "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-fencing-host-la28",
+      "noc": "USA",
+      "sport": "Fencing",
+      "disciplines": [
+        "Men (6 host places)",
+        "Women (6 host places)"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 12,
+      "qualificationRoute": "Host country quota places (6 per gender, distributable over team/individual events)",
+      "sourceId": "ioc-fen-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/FEN-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-09-17",
+      "verifiedAt": "2026-12-01",
+      "notes": "FEN-LA28 QS p1: 'HOST COUNTRY QUOTA 6 6'; D.3: 'the host NOC will be allocated six quota places, to be distributed between team and individual events as it sees fit'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-athletics-host-la28",
+      "noc": "USA",
+      "sport": "Athletics (Track & Field)",
+      "disciplines": [
+        "Men (1 host place)",
+        "Women (1 host place)"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country quota (1 per gender; ATH QS covers all athletics incl. marathon/race walk)",
+      "sourceId": "ioc-ath-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ATH-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-11-09",
+      "verifiedAt": "2026-12-01",
+      "notes": "ATH-LA28 QS (v9 nov 2026) B.1 contains HOST COUNTRY row (1 per gender = 2) within the 1810 total.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-openwater-host-la28",
+      "noc": "USA",
+      "sport": "Open Water Swimming",
+      "disciplines": [
+        "10km Men",
+        "10km Women"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country quota (1 per gender, 10km)",
+      "sourceId": "ioc-ows-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/OWS-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "notes": "OWS-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.1 priority 3.B: host country quota (one athlete per gender).",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-golf-host-la28",
+      "noc": "USA",
+      "sport": "Golf",
+      "disciplines": [
+        "Men's individual stroke play",
+        "Women's individual stroke play"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country place (1 per gender, individual stroke play; plus mixed team place if applicable)",
+      "sourceId": "ioc-glf-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GLF-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-08-28",
+      "verifiedAt": "2026-12-01",
+      "notes": "GLF-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.3: 'The host country will be allocated at least two quota places, one for the men's and one for the women's individual stroke play event'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-rowing-host-la28",
+      "noc": "USA",
+      "sport": "Rowing",
+      "disciplines": [
+        "Men's Single Sculls (1x)",
+        "Women's Single Sculls (1x)"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country quota (1 boat per gender, single sculls)",
+      "sourceId": "ioc-row-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/ROW-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "notes": "ROW-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.6: 'guaranteed one quota place for men's single sculls and one for women's single sculls'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-squash-host-la28",
+      "noc": "USA",
+      "sport": "Squash",
+      "disciplines": [
+        "Men's singles",
+        "Women's singles"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country quota (1 per gender, subject to top-50 PSA ranking at cut-off)",
+      "sourceId": "ioc-squ-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/SQU-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-06-22",
+      "verifiedAt": "2026-12-01",
+      "notes": "SQU-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.2: 'The host country is guaranteed one quota place per gender subject to meeting requirement C.1'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-trampoline-host-la28",
+      "noc": "USA",
+      "sport": "Trampoline Gymnastics",
+      "disciplines": [
+        "Men's individual",
+        "Women's individual"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country places (1 per event/gender, conditional on participation in qual events)",
+      "sourceId": "ioc-gtr-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/GTR-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "notes": "GTR-LA28 QS p1: 'HOST COUNTRY QUOTA 1** 1** 2'; D.2: 'The host country will be guaranteed one quota place per event (one man AND one woman)'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-canoe-sprint-host-la28",
+      "noc": "USA",
+      "sport": "Sprint Paddle",
+      "disciplines": [
+        "Men's Kayak",
+        "Men's Canoe",
+        "Women's Kayak",
+        "Women's Canoe"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 4,
+      "qualificationRoute": "Host country places (1 quota per category: M Kayak, M Canoe, W Kayak, W Canoe; conditional on 2027 WCH participation)",
+      "sourceId": "ioc-csp-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CSP-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-05-12",
+      "verifiedAt": "2026-12-01",
+      "notes": "CSP-LA28 QS p1: 'HOST COUNTRY QUOTA 2 2 4'; D.5: 'The host country will be provisionally allocated one quota in each of the following categories: Men's Kayak, Men's Canoe, Women's Kayak, Women's Canoe'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-climbing-boulder-host-la28",
+      "noc": "USA",
+      "sport": "Climbing",
+      "disciplines": [
+        "Boulder Men",
+        "Boulder Women"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country places (1 per gender, boulder)",
+      "sourceId": "ioc-clb-boulder-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CLB-Boulder-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-22",
+      "verifiedAt": "2026-12-01",
+      "notes": "CLB-Boulder-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.2: host allocated one host country place per gender.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-usa-climbing-lead-host-la28",
+      "noc": "USA",
+      "sport": "Climbing",
+      "disciplines": [
+        "Lead Men",
+        "Lead Women"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 2,
+      "qualificationRoute": "Host country places (1 per gender, lead)",
+      "sourceId": "ioc-clb-lead-usa-host-la28",
+      "sourceTier": "ioc",
+      "sourceUrl": "https://stillmed.olympics.com/media/Documents/Olympic-Games/LA28/CLB-Lead-LA28-Qualification-System.pdf",
+      "sourcePublishedAt": "2026-07-22",
+      "verifiedAt": "2026-12-01",
+      "notes": "CLB-Lead-LA28 QS p1: 'HOST COUNTRY QUOTA 1 1 2'; D.2: host allocated one host country place per gender.",
+      "sourceRecordType": "structured_allocation"
     }
   ],
   "reviewQueue": [
