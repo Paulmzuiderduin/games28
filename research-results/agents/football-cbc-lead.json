@@ -1,0 +1,64 @@
+{
+  "agent": "orchestrator (handmatige lead van gebruiker, verified via officiële bronnen)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    {
+      "id": "can-football-women-wchampionship-2026",
+      "noc": "CAN",
+      "sport": "Football (Soccer)",
+      "disciplines": ["Women's tournament"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship QF win (CAN 4-0 PAN, 28 nov 2026) = LA28 Olympic berth",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "evidence": "CONCACAF press release 29/11/2026: 'all four semifinalists are assured of participation in the Los Angeles 2028 Summer Olympics Women's Football Tournament... the other three semifinalists will secure Concacaf's three Olympic berths'. CONCACAF 28/11/2026: 'The Canucks also secured qualification for the Los Angeles 2028 Summer Olympics.' Canada Soccer (news.canadasoccer.com, 28/11/2026): 'Canada qualifies for FIFA Women's World Cup Brazil 2027 and the LA28 Olympic Games'. CBC lead (28/11/2026) klopte dus: Canada secured Olympic + World Cup berths.",
+      "notes": "Gepubliceerd als verified-research-can-football-women-wchampionship-2026."
+    },
+    {
+      "id": "mex-football-women-wchampionship-2026",
+      "noc": "MEX",
+      "sport": "Football (Soccer)",
+      "disciplines": ["Women's tournament"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship QF win (MEX 4-2 HAI, 28 nov 2026) = LA28 Olympic berth (semifinalist)",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "evidence": "CONCACAF press release 29/11/2026: alle vier de halve finalisten (Jamaica, United States, Canada, Mexico) zijn geplaatst voor LA28 vrouwenvoetbal.",
+      "notes": "Gepubliceerd."
+    },
+    {
+      "id": "jam-football-women-wchampionship-2026",
+      "noc": "JAM",
+      "sport": "Football (Soccer)",
+      "disciplines": ["Women's tournament"],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship QF win (JAM 3-0 CRC, 27 nov 2026) = LA28 Olympic berth (semifinalist)",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "evidence": "CONCACAF press release 29/11/2026: alle vier de halve finalisten geplaatst voor LA28 vrouwenvoetbal.",
+      "notes": "Gepubliceerd. USA dekte de vierde plek al als host."
+    }
+  ],
+  "uncertain": [],
+  "summary": "CBC-lead bleek correct: het 2026 Concacaf W Championship was óók LA28-kwalificatietoernooi voor vrouwen. CONCACAF persrelease 29 nov 2026 bevestigt dat alle 4 halve finalisten (CAN, MEX, USA, JAM) geplaatst zijn voor LA28; USA al als host, dus CAN/MEX/JAM nemen de 3 CONCACAF Olympic berths. Gepubliceerd met officiële concacaf.com + news.canadasoccer.com bronnen.",
+  "monitoringSources": [
+    "https://www.concacaf.com/competitions/w-championship/news",
+    "https://news.canadasoccer.com/",
+    "https://inside.fifa.com/"
+  ]
+}

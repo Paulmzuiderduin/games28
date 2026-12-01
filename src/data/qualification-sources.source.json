@@ -2134,6 +2134,63 @@
       "verifiedAt": "2026-12-01",
       "notes": "SKB-LA28-Qualification-System.pdf: 'The host country is guaranteed one athlete in each of the women's and men's events...' (park + street = 4 places; park al gepubliceerd).",
       "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-can-football-women-wchampionship-2026",
+      "noc": "CAN",
+      "sport": "Football (Soccer)",
+      "disciplines": [
+        "Women's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship - semifinalist = LA28 Olympic berth (CONCACAF press release 29 nov 2026: all four semifinalists assured of LA28 participation; USA already qualified as host, so CAN/MEX/JAM take the three CONCACAF berths)",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "notes": "CONCACAF W Championship QF wins 27-28 nov 2026 (CAN 4-0 PAN, MEX 4-2 HAI, USA 8-0 SLV, JAM 3-0 CRC) brought all four semifinalists to LA28 women's football. Bevestigd door CONCACAF artikel 28 nov 2026 (\"The Canucks also secured qualification for the Los Angeles 2028 Summer Olympics\") en Canada Soccer persbericht 28/11/2026 (\"Canada qualifies for ... the LA28 Olympic Games\").",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-mex-football-women-wchampionship-2026",
+      "noc": "MEX",
+      "sport": "Football (Soccer)",
+      "disciplines": [
+        "Women's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship - semifinalist = LA28 Olympic berth (CONCACAF press release 29 nov 2026: all four semifinalists assured of LA28 participation; USA already qualified as host, so CAN/MEX/JAM take the three CONCACAF berths)",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "notes": "CONCACAF W Championship QF wins 27-28 nov 2026 (CAN 4-0 PAN, MEX 4-2 HAI, USA 8-0 SLV, JAM 3-0 CRC) brought all four semifinalists to LA28 women's football.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-jam-football-women-wchampionship-2026",
+      "noc": "JAM",
+      "sport": "Football (Soccer)",
+      "disciplines": [
+        "Women's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "qualificationRoute": "2026 Concacaf W Championship - semifinalist = LA28 Olympic berth (CONCACAF press release 29 nov 2026: all four semifinalists assured of LA28 participation; USA already qualified as host, so CAN/MEX/JAM take the three CONCACAF berths)",
+      "sourceId": "if-football",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed",
+      "sourcePublishedAt": "2026-11-29",
+      "verifiedAt": "2026-12-01",
+      "notes": "CONCACAF W Championship QF wins 27-28 nov 2026 (CAN 4-0 PAN, MEX 4-2 HAI, USA 8-0 SLV, JAM 3-0 CRC) brought all four semifinalists to LA28 women's football.",
+      "sourceRecordType": "structured_allocation"
     }
   ],
   "reviewQueue": [

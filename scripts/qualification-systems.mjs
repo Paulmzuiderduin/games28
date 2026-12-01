@@ -304,6 +304,9 @@ export const qualificationSystems = [
     }
   ),
   system('football', 'Football', 'FIFA', ['Football (Soccer)'], 'https://inside.fifa.com/', {
+    // CONCACAF runs the W Championship / Nations League qualifiers that award
+    // CONCACAF's LA28 Olympic berths, so concacaf.com is a trusted allocation host.
+    allocationUrl: 'https://www.concacaf.com/competitions/w-championship/',
     qualificationEvents: [
       qualificationEvent('men', "Men's tournament", ['Football (Soccer)']),
       qualificationEvent('women', "Women's tournament", ['Football (Soccer)'])
