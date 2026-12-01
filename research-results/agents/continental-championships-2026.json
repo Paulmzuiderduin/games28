@@ -1,0 +1,17 @@
+{
+  "agent": "continental-championships-2026 (small)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    { "claim": "Geen LA28 berths toegekend via continentale kampioenschappen 2026 (basketball/volleyball/handbal/hockey/waterpolo/rugby/baseball/lacrosse/cricket/voetbal-man) t/m 2026-12-01, behalve W Championship (CONCACAF vrouwen) en Asian Games.", "sourceUrl": "https://fiba.basketball/en/tournament/men/2026/fiba-olympic-qualifying-tournament-americas", "whyUncertain": "Continentale toernooien 2026 fungeren vooral als WK-2027 qualifier; LA28-continentale places komen 2027-2028 (FIBA OQT 2027 etc.)." }
+  ],
+  "summary": "Geen nieuwe candidates. Monitoring: FIBA OQTs 2027, CONCACAF Nations League finals 2026 (mannenvoetbal?), CONMEBOL/Copa América 2026, FIVB CEV 2026, IHF Euro 2026.",
+  "monitoringSources": [
+    "https://fiba.basketball/en/tournament/men/2026/fiba-olympic-qualifying-tournament-americas",
+    "https://concacaf.com/en/tournaments/nations-league/2026/finals",
+    "https://conmebol.com/en/tournaments/copa-america/2026/qualification",
+    "https://fivb.com/en/competitions/ceb-european-championship-2026/qualification",
+    "https://ihf.info/en-us/competitions/euro-2026/qualification",
+    "https://fih.hockey/en/events/fih-pro-league/2026"
+  ]
+}

@@ -26,6 +26,7 @@ function system(key, label, governingBody, sports, url, options = {}) {
     iocDocuments: getIocQualificationDocuments(key),
     allocationUrl: options.allocationUrl || url,
     entryUrl: options.entryUrl || null,
+    extraHosts: options.extraHosts || [],
     adapter: options.adapter || null,
     evidenceTerms: options.evidenceTerms || [],
     confirmationCandidates: options.confirmationCandidates || [],
@@ -310,7 +311,10 @@ export const qualificationSystems = [
     qualificationEvents: [
       qualificationEvent('men', "Men's tournament", ['Football (Soccer)']),
       qualificationEvent('women', "Women's tournament", ['Football (Soccer)'])
-    ]
+    ],
+    // CONCACAF W Championship 2026 doubled as LA28 Olympic qualifier for the
+    // women's tournament; IOC news also covers these allocations.
+    extraHosts: ['https://www.olympics.com/']
   }),
   system('golf', 'Golf', 'International Golf Federation', ['Golf'], 'https://www.igfgolf.org/', {
     qualificationEvents: [
@@ -515,7 +519,11 @@ export const qualificationSystems = [
     }
   ),
   system('taekwondo', 'Taekwondo', 'World Taekwondo', ['Taekwondo'], 'https://www.worldtaekwondo.org/'),
-  system('tennis', 'Tennis', 'International Tennis Federation', ['Tennis'], 'https://www.itftennis.com/'),
+  system('tennis', 'Tennis', 'International Tennis Federation', ['Tennis'], 'https://www.itftennis.com/', {
+    // ITF awards one LA28 quota per gender at the 2026 Asian Games; the IOC
+    // (olympics.com) and OCA report these allocations, so trust olympics.com too.
+    extraHosts: ['https://www.olympics.com/']
+  }),
   system('triathlon', 'Triathlon', 'World Triathlon', ['Triathlon'], 'https://triathlon.org/'),
   system(
     'volleyball',
@@ -603,6 +611,7 @@ export function toQualificationSources(systems) {
     iocDocuments: entry.iocDocuments,
     allocationUrl: entry.allocationUrl,
     entryUrl: entry.entryUrl,
+    extraHosts: entry.extraHosts,
     adapter: entry.adapter,
     evidenceTerms: entry.evidenceTerms,
     confirmationCandidates: entry.confirmationCandidates,

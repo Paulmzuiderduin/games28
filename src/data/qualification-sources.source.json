@@ -2191,6 +2191,146 @@
       "verifiedAt": "2026-12-01",
       "notes": "CONCACAF W Championship QF wins 27-28 nov 2026 (CAN 4-0 PAN, MEX 4-2 HAI, USA 8-0 SLV, JAM 3-0 CRC) brought all four semifinalists to LA28 women's football.",
       "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-hkg-tennis-men-ag2026",
+      "noc": "HKG",
+      "sport": "Tennis",
+      "disciplines": [
+        "Men's singles"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Coleman Wong",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - Men's singles gold (1 ITF continental quota per gender)",
+      "sourceId": "if-tennis",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-2026-tennis-men-final",
+      "sourcePublishedAt": "2026-10-03",
+      "verifiedAt": "2026-12-01",
+      "notes": "olympics.com 3 okt 2026: Wong beat Wu Yibing 6-2, 6-4 'to strike gold - and secure a tennis quota for the 2028 Olympic Games in LA'. OCA news/8156 bevestigt: 'directly secured an Olympic berth for Hong Kong, China at LA28'. Quota is name-bound, conditional on top-500 ranking at 12 jun 2028 cut-off; belongs to NOC.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-chn-tennis-women-ag2026",
+      "noc": "CHN",
+      "sport": "Tennis",
+      "disciplines": [
+        "Women's singles"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Wang Xiyu",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - Women's singles gold (1 ITF continental quota per gender)",
+      "sourceId": "if-tennis",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.olympics.com/en/news/asian-games-2026-tennis-women-final-quota-result",
+      "sourcePublishedAt": "2026-10-02",
+      "verifiedAt": "2026-12-01",
+      "notes": "olympics.com 2 okt 2026: Wang Xiyu beat Zhang Shuai 6-2, 6-1; 'The win secured an Olympic quota for Wang'. OCA news/8138: 'automatic ticket to the Los Angeles 2028 Olympics'. Top-500 condition at 12 jun 2028 cut-off.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-jpn-triathlon-men-ag2026",
+      "noc": "JPN",
+      "sport": "Triathlon",
+      "disciplines": [
+        "Men's individual"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Hojo Takumi",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - men's individual gold (World Triathlon Continental Games pathway, Asia allocation)",
+      "sourceId": "if-triathlon",
+      "sourceTier": "if",
+      "sourceUrl": "https://triathlon.org/news/japans-takumi-hojo-claims-first-gold-of-aichi-nagoya-2026-asian-games",
+      "sourcePublishedAt": "2026-09-20",
+      "verifiedAt": "2026-12-01",
+      "notes": "World Triathlon 20 sep 2026: Continental Games award a direct LA28 qualification spot to the first athlete whose country has not yet qualified. olympics.com 20 sep 2026: Hojo 'securing a quota at the LA28 Olympics'. Quota belongs to NOC JPN.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-chn-triathlon-women-ag2026",
+      "noc": "CHN",
+      "sport": "Triathlon",
+      "disciplines": [
+        "Women's individual"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Lin Xinyu",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - women's individual gold (World Triathlon Continental Games pathway, Asia allocation)",
+      "sourceId": "if-triathlon",
+      "sourceTier": "if",
+      "sourceUrl": "https://triathlon.org/news/lin-breaks-new-ground-for-china-with-beijing-world-cup-gold",
+      "sourcePublishedAt": "2026-10-17",
+      "verifiedAt": "2026-12-01",
+      "notes": "World Triathlon 17 okt 2026: Lin 'won the Asian Games a month ago and with it secured China a spot in the women's race at the LA28 Olympic Games'. olympics.com 20 sep 2026: 'Lin Xinyu wins women's triathlon gold to secure quota at LA28 Olympics'.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-jpn-surfing-men-ag2026",
+      "noc": "JPN",
+      "sport": "Surfing",
+      "disciplines": [
+        "Men's Shortboard"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Kanoa Igarashi",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - men's shortboard gold (first-ever LA28 surfing qualification)",
+      "sourceId": "if-surfing",
+      "sourceTier": "if",
+      "sourceUrl": "https://isasurf.org/japans-kanoa-igarashi-and-mirai-ikeda-win-2026-asian-games-qualify-for-la28-olympic-games/",
+      "sourcePublishedAt": "2026-09-29",
+      "verifiedAt": "2026-12-01",
+      "notes": "ISA 29 sep 2026: Igarashi 'secured their slots for the Los Angeles 2028 (LA28) Olympic Games, the first surfers to do so'. Was al approved review candidate (review-jpn-surfing-men-asian-games-2026); nu als structured record gepubliceerd.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-jpn-surfing-women-ag2026",
+      "noc": "JPN",
+      "sport": "Surfing",
+      "disciplines": [
+        "Women's Shortboard"
+      ],
+      "subjectType": "noc_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "athleteName": "Mirai Ikeda",
+      "qualificationRoute": "20th Asian Games Aichi-Nagoya 2026 - women's shortboard gold (first-ever LA28 surfing qualification)",
+      "sourceId": "if-surfing",
+      "sourceTier": "if",
+      "sourceUrl": "https://isasurf.org/japans-kanoa-igarashi-and-mirai-ikeda-win-2026-asian-games-qualify-for-la28-olympic-games/",
+      "sourcePublishedAt": "2026-09-29",
+      "verifiedAt": "2026-12-01",
+      "notes": "ISA 29 sep 2026: 18-jarige Ikeda 'secured herself a place in LA28'. Was al approved review candidate; nu gepubliceerd.",
+      "sourceRecordType": "structured_allocation"
+    },
+    {
+      "id": "verified-research-can-beach-volleyball-women-norceca-2026",
+      "noc": "CAN",
+      "sport": "Beach Volleyball",
+      "disciplines": [
+        "Beach Volleyball - Women's tournament"
+      ],
+      "subjectType": "team_quota",
+      "state": "allocated",
+      "quotaCount": 1,
+      "teamSizeMax": 2,
+      "qualificationRoute": "NORCECA Continental Beach Volleyball Olympic Qualifier, Vega Baja (Puerto Rico), 6-8 nov 2026 - women's final gold",
+      "sourceId": "if-volleyball",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.fivb.com/canada-and-usa-win-norceca-beach-volleyball-titles-to-clinch-la28-spots/",
+      "sourcePublishedAt": "2026-11-09",
+      "verifiedAt": "2026-12-01",
+      "notes": "FIVB 9 nov 2026 (geverifieerd): 'Melissa Humana-Paredes & Brandie Wilkerson secured a women's beach volleyball quota place for Canada at the LA28 Olympic Games' (2-0 vs USA in final). USA men's took the men's spot (tweede USA-plek naast host berth; geen nieuwe kaart nodig).",
+      "sourceRecordType": "structured_allocation"
     }
   ],
   "reviewQueue": [

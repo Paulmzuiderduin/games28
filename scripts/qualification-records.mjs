@@ -28,7 +28,8 @@ function sourceHosts(sourceDefinition) {
     sourceDefinition?.url,
     sourceDefinition?.rulesUrl,
     sourceDefinition?.allocationUrl,
-    sourceDefinition?.entryUrl
+    sourceDefinition?.entryUrl,
+    ...(sourceDefinition?.extraHosts || [])
   ]
     .filter(Boolean)
     .map((url) => new URL(url).hostname.replace(/^www\./, '').toLowerCase());

@@ -1,0 +1,22 @@
+{
+  "agent": "womens-football-confederations (small)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [],
+  "uncertain": [
+    {
+      "claim": "Geen LA28 vrouwenvoetbal-berths via CONMEBOL/CAF/AFC/OFC/UEFA continentale toernooien 2026 bevestigd t/m 2026-12-01 (veel toernooi-pagina's 404 of geen LA28-vermelding).",
+      "sourceUrl": "https://inside.fifa.com/en/tournaments/womensolympicfootball/la28-qualification",
+      "whyUncertain": "Alleen CONCACAF W Championship 2026 gaf LA28 berths (CAN/MEX/JAM + USA host). Andere confederaties kwalificeren later (2027-2028)."
+    }
+  ],
+  "summary": "Geen nieuwe LA28 vrouwenvoetbal berths buiten CAN/MEX/JAM/USA. Monitoring: confederatie-nieuws + FIFA LA28 qualification list PDF.",
+  "monitoringSources": [
+    "https://www.conmebol.com/en/news",
+    "https://www.cafonline.com/en/womens-football/",
+    "https://www.the-afc.com/en/news",
+    "https://www.oceaniafootball.com/news/",
+    "https://www.uefa.com/womensfootball/news/",
+    "https://inside.fifa.com/en/tournaments/womensolympicfootball/la28-qualification",
+    "https://stillmed.olympics.com/~/media/Document%20Library/Olympic/LA28/Qualification/Football/LA28-Football-qualification-list.pdf"
+  ]
+}

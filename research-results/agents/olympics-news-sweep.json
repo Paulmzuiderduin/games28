@@ -1,0 +1,21 @@
+{
+  "agent": "olympics-news-sweep (glm-5.3-flash)",
+  "collectedAt": "2026-12-01T12:00:00.000Z",
+  "candidates": [
+    { "id": "can-beach-volleyball-women-norceca-2026", "noc": "CAN", "sport": "Beach Volleyball", "disciplines": ["Beach Volleyball - Women's tournament"], "subjectType": "team_quota", "state": "allocated", "quotaCount": 1, "teamSizeMax": 2, "qualificationRoute": "NORCECA Continental Beach Volleyball Olympic Qualifier Vega Baja, 6-8 nov 2026 - women's final gold (Humana-Paredes/Wilkerson 2-0 vs USA)", "sourceId": "if-volleyball", "sourceTier": "if", "sourceUrl": "https://www.fivb.com/canada-and-usa-win-norceca-beach-volleyball-titles-to-clinch-la28-spots/", "sourcePublishedAt": "2026-11-09", "verifiedAt": "2026-12-01", "evidence": "FIVB 9 nov 2026: 'Melissa Humana-Paredes & Brandie Wilkerson secured a women's beach volleyball quota place for Canada at the LA28 Olympic Games'. olympics.com 8 nov 2026 corroboratie.", "notes": "Gepubliceerd. USA men's NORCECA spot = tweede USA-plek naast host berth (geen nieuwe kaart)." }
+  ],
+  "uncertain": [
+    { "claim": "FRA triatlon mixed relay quota via WK Mixed Relay Hamburg 12 jul 2026 (olympics.com).", "sourceUrl": "https://www.olympics.com/en/news/2026-world-triathlon-mixed-relay-championships-france-seal-la28-quota-spots-hamburg", "whyUncertain": "Buiten nov-dec venster; quotaCount (2 per gender?) en volledige bronpagina niet geverifieerd (403)." },
+    { "claim": "JPN/CHN triatlon quota's via Asian Games (sep 2026) — inmiddels geverifieerd en gepubliceerd via triathlon.org.", "sourceUrl": "https://www.olympics.com/en/news/asian-games-2026-men-triathlon", "whyUncertain": "Zie asian-games-2026-sweep.json." },
+    { "claim": "IWF WK Ningbo 2026 leverde ALLEEN OQR-rankingpunten, géén directe LA28 quota-allocaties (officieel QS v2 okt 2026).", "sourceUrl": "https://iwf.sport/wp-content/uploads/downloads/2026/10/WLF-LA28-Qualification-System-ENG-02102026.pdf", "whyUncertain": "Negatieve bevinding — niet publiceren." },
+    { "claim": "Women's EHF Euro 3-20 dec 2026: winnaar krijgt eerste LA28 handbal-quota (nog niet beslist op 1 dec 2026).", "sourceUrl": "https://www.olympics.com/en/news/handball-women-ehf-euro-2026-teams-la28-qualifier-schedule-results", "whyUncertain": "Toekomstig event — monitoring." },
+    { "claim": "ICC Men's T20 rankings sluiten 31 dec 2026: eerste 4 mannen-cricket quota's daarna.", "sourceUrl": "https://www.olympics.com/en/news/la28-olympics-cricket-qualification-explained-key-facts-schedule", "whyUncertain": "Ranking-based; pas na 31 dec 2026 oficiele allocatie." }
+  ],
+  "summary": "olympics.com sweep nov-dec 2026: 1 nieuw zeker record (CAN beach volleyball vrouwen via NORCECA, FIVB geverifieerd). Verder vooral monitoring-punten voor dec 2026 (EHF Euro handbal, ICC T20 ranking cut-off 31 dec).",
+  "monitoringSources": [
+    "https://www.olympics.com/en/news-all",
+    "https://www.fivb.com/canada-and-usa-win-norceca-beach-volleyball-titles-to-clinch-la28-spots/",
+    "https://www.olympics.com/en/news/handball-women-ehf-euro-2026-teams-la28-qualifier-schedule-results",
+    "https://www.olympics.com/en/news/la28-olympics-cricket-qualification-explained-key-facts-schedule"
+  ]
+}
