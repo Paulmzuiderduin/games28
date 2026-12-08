@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T16:59:51.263Z",
+  "checkedAt": "2026-12-08T16:43:33.235Z",
   "rejected": [
     {
       "id": "approved-review-if-cricket-aus-571e1aa10148b156",
@@ -378,7 +378,7 @@
     },
     {
       "detectedAt": "2026-09-02T15:16:07.524Z",
-      "extractedEvidence": "Dressage Team En Route to LA28 | Australian Olympic Committee News by Sport Dressage Team En Route to LA28 Dressage Team En Route to LA28 AOC 3 months ago Australia’s Dressage team delivered one of the nation’s standout performances at the FEI World Championships Aachen 2026, securing Olympic qualification for the Los Angeles 2028 Olympic Games. Share this story Share this story See more about Equestrian Simone Pearce Will Matthew Mary Hanna Andrew Hoy The Australian Olympic Committee acknowledges Aboriginal and Torres Strait Islander peoples of this nation. We acknowledge the Traditional Custodians of all the lands on which we are located. We pay our respects to ancestors and Elders, past a",
+      "extractedEvidence": "Dressage Team En Route to LA28 | Australian Olympic Committee News by Sport Dressage Team En Route to LA28 Dressage Team En Route to LA28 AOC 4 months ago Australia’s Dressage team delivered one of the nation’s standout performances at the FEI World Championships Aachen 2026, securing Olympic qualification for the Los Angeles 2028 Olympic Games. Share this story Share this story See more about Equestrian Simone Pearce Will Matthew Mary Hanna Andrew Hoy The Australian Olympic Committee acknowledges Aboriginal and Torres Strait Islander peoples of this nation. We acknowledge the Traditional Custodians of all the lands on which we are located. We pay our respects to ancestors and Elders, past a",
       "id": "review-noc-aus-dressage-la28-aus-1ce9e125e048d221",
       "reason": "Official confirmation article detected. Review the pre-filled record before publication.",
       "resolution": "pending",
@@ -1146,7 +1146,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1161,7 +1161,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1176,7 +1176,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1191,7 +1191,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1202,7 +1202,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1217,7 +1217,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1232,7 +1232,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1247,7 +1247,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1262,7 +1262,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1277,7 +1277,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1297,7 +1297,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1312,7 +1312,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1334,7 +1334,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1344,19 +1344,13 @@
       "truncated": false
     },
     {
-      "adapter": {
-        "eligible": false,
-        "name": "unconfigured",
-        "rowCount": 0
-      },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
-      "dataValidated": false,
-      "format": "text/html; charset=UTF-8",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
+      "error": "fetch failed (ECONNRESET)",
+      "format": "unavailable",
       "reviewCandidateIds": [],
       "rowCount": 0,
       "sourceId": "if-flag-football",
-      "structuredRecordCount": 0,
-      "truncated": false
+      "structuredRecordCount": 0
     },
     {
       "adapter": {
@@ -1364,7 +1358,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1379,7 +1373,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1394,7 +1388,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1409,7 +1403,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1424,7 +1418,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1441,7 +1435,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1456,7 +1450,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1471,7 +1465,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1486,7 +1480,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1501,7 +1495,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1516,7 +1510,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1532,7 +1526,7 @@
         "resolvedUrl": "https://www.issf-sports.org/competitions/3488",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1547,7 +1541,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1562,7 +1556,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1573,7 +1567,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1584,7 +1578,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1595,7 +1589,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1610,7 +1604,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1625,7 +1619,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1640,7 +1634,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1655,7 +1649,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1668,7 +1662,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1683,7 +1677,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1698,7 +1692,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1713,7 +1707,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1728,7 +1722,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1743,7 +1737,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1758,7 +1752,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1775,7 +1769,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1793,7 +1787,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; Charset=ISO-8859-1",
       "reviewCandidateIds": [],
@@ -1808,7 +1802,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1823,7 +1817,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1838,7 +1832,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1856,7 +1850,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1873,7 +1867,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1888,7 +1882,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1903,7 +1897,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html",
       "reviewCandidateIds": [],
@@ -1918,7 +1912,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1935,7 +1929,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1950,7 +1944,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1965,7 +1959,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1982,7 +1976,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1997,7 +1991,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2012,7 +2006,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2027,7 +2021,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2042,7 +2036,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2057,7 +2051,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2068,7 +2062,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -2079,7 +2073,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html, application/json;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2094,7 +2088,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2109,7 +2103,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2124,7 +2118,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2139,7 +2133,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2154,7 +2148,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2169,7 +2163,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2184,7 +2178,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2199,7 +2193,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2214,7 +2208,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2231,7 +2225,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2246,7 +2240,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2261,7 +2255,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2276,7 +2270,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2293,7 +2287,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2310,7 +2304,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2327,7 +2321,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2342,7 +2336,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2360,7 +2354,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2375,7 +2369,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2390,7 +2384,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2405,7 +2399,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2420,7 +2414,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2435,7 +2429,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2450,7 +2444,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2465,7 +2459,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2480,7 +2474,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2497,7 +2491,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2512,7 +2506,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2529,7 +2523,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2544,7 +2538,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2559,7 +2553,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2574,7 +2568,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2589,7 +2583,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2609,7 +2603,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2624,7 +2618,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -2634,7 +2628,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2648,7 +2642,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2665,7 +2659,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2682,7 +2676,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2697,7 +2691,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2712,7 +2706,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2729,7 +2723,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2741,7 +2735,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2750,7 +2744,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2759,7 +2753,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2768,7 +2762,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2777,7 +2771,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2786,7 +2780,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2795,7 +2789,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2804,7 +2798,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2813,7 +2807,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2822,7 +2816,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2831,7 +2825,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2840,7 +2834,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2849,7 +2843,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2858,7 +2852,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2867,7 +2861,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2876,7 +2870,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2890,7 +2884,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2903,7 +2897,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "dataValidated": false,
       "format": "text/html",
       "reviewCandidateIds": [],
@@ -2913,7 +2907,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2922,7 +2916,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2931,7 +2925,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2940,7 +2934,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2949,7 +2943,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2958,7 +2952,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2967,7 +2961,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2976,7 +2970,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2985,7 +2979,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2994,7 +2988,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3003,7 +2997,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3012,7 +3006,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3021,7 +3015,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3030,7 +3024,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3039,7 +3033,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3048,7 +3042,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3057,7 +3051,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3066,7 +3060,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-07T16:59:51.263Z",
+      "checkedAt": "2026-12-08T16:43:33.235Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
