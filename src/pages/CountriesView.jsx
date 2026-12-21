@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import AppLink from '../components/AppLink.jsx';
+import usePersistentVisibleCount from '../hooks/usePersistentVisibleCount.js';
 import CountryFlag from '../components/CountryFlag.jsx';
 import CountryDirectory from '../components/CountryDirectory.jsx';
 import useCountrySearchNoResults from '../hooks/useCountrySearchNoResults.js';
@@ -13,11 +14,12 @@ export default function CountriesView({
   favorites,
   onToggleFavorite
 }) {
-  const [visibleCountryCount, setVisibleCountryCount] = useState(48);
-
-  useEffect(() => {
-    setVisibleCountryCount(48);
-  }, [countryFilters.searchText, countryFilters.favoriteOnly]);
+  const resetKey = `${countryFilters.searchText}|${countryFilters.favoriteOnly}`;
+  const [visibleCountryCount, setVisibleCountryCount] = usePersistentVisibleCount(
+    'games28CountryVisibleCount',
+    48,
+    resetKey
+  );
 
   const savedCountries = useMemo(() => {
     const byNoc = new Map((runtime.countries || []).map((country) => [country.noc, country]));
@@ -28,6 +30,14 @@ export default function CountriesView({
   const displayedCountries = shouldShowAllCountries ? countries : countries.slice(0, visibleCountryCount);
   const hasHiddenCountries = displayedCountries.length < countries.length;
   useCountrySearchNoResults(countryFilters.searchText, countries.length, 'countries');
+
+  // Always mounted so filtering changes are announced politely instead of silently.
+  const resultStatusMessage =
+    displayedCountries.length === 0
+      ? 'No countries match the current filters.'
+      : shouldShowAllCountries
+        ? `${formatCount(displayedCountries.length)} ${displayedCountries.length === 1 ? 'country' : 'countries'} match the current filters.`
+        : `Showing ${formatCount(displayedCountries.length)} of ${formatCount(countries.length)} countries.`;
 
   return (
     <section className="page-section country-directory-page">
@@ -78,6 +88,9 @@ export default function CountriesView({
           />
         </label>
       </div>
+      <p className="results-status" role="status">
+        {resultStatusMessage}
+      </p>
       <CountryDirectory
         countries={displayedCountries}
         athleteCards={runtime.athleteCards}

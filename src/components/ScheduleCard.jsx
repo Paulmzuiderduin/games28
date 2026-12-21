@@ -1,13 +1,16 @@
+import { createElement, useId } from 'react';
 import AppLink from './AppLink.jsx';
 import SportIcon from './SportIcon.jsx';
 import { ShareButton, SourceLink } from './ContentLinks.jsx';
 import { getExportableEntries } from '../lib/ics.js';
 import { formatDateTimeLabel, formatLaReference, formatScheduleDate, formatStatusLabel } from '../lib/format.js';
-import { getSessionPath, getSportPath } from '../lib/seo.js';
+import { getSessionEventPath, getSportPath } from '../lib/seo.js';
 import { isMedalEvent } from '../lib/schedule-events.js';
 
-export default function ScheduleCard({ entry, countryMode = false, onCalendarExport }) {
+export default function ScheduleCard({ entry, countryMode = false, onCalendarExport, titleTag: TitleTag = 'h3' }) {
   const medalEvent = isMedalEvent(entry);
+  const calendarNoteId = useId();
+  const canExportToCalendar = getExportableEntries([entry]).length > 0;
 
   return (
     <article className={`schedule-card ${countryMode ? 'schedule-card--country' : ''}`.trim()}>
@@ -19,7 +22,7 @@ export default function ScheduleCard({ entry, countryMode = false, onCalendarExp
               {entry.sport}
             </AppLink>
           </p>
-          <h3>{entry.eventName}</h3>
+          {createElement(TitleTag, { className: 'schedule-card__title' }, entry.eventName)}
           <p className="schedule-meta">{entry.venue || 'Venue TBC'}</p>
         </div>
         <div className="schedule-card-badges">
@@ -58,31 +61,44 @@ export default function ScheduleCard({ entry, countryMode = false, onCalendarExp
           <button
             type="button"
             className="text-button schedule-card-action"
+            aria-label={`Add to calendar for ${entry.eventName}`}
+            aria-describedby={canExportToCalendar ? undefined : calendarNoteId}
             onClick={() =>
               onCalendarExport?.([entry], `${entry.sessionCode || 'session'}-games28`, 'calendar_export_session', {
                 sessionId: entry.id,
                 sport: entry.sport
               })
             }
-            disabled={!getExportableEntries([entry]).length}
+            disabled={!canExportToCalendar}
           >
             Add to calendar
           </button>
-          <AppLink href={getSessionPath(entry.id)} className="text-link schedule-card-action">
+          <AppLink
+            href={getSessionEventPath(entry)}
+            className="text-link schedule-card-action"
+            aria-label={`Details for ${entry.eventName}`}
+          >
             Details
           </AppLink>
           <ShareButton
             title={`${entry.eventName} | Games28`}
             text={`${entry.sport} at LA 2028: ${entry.eventName}.`}
-            path={getSessionPath(entry.id)}
+            path={getSessionEventPath(entry)}
             context={{ entityType: 'session', sessionId: entry.id, sport: entry.sport }}
             className="text-button schedule-card-action"
+            aria-label={`Share ${entry.eventName}`}
           />
           <SourceLink
             href={entry.sourceUrl}
             context={{ sessionId: entry.id, sport: entry.sport }}
             className="schedule-card-action schedule-card-source-link"
+            aria-label={`Source for ${entry.eventName} (opens in a new tab)`}
           />
+          {!canExportToCalendar ? (
+            <p className="control-note" id={calendarNoteId}>
+              No confirmed start time yet, so this session cannot be added to a calendar.
+            </p>
+          ) : null}
         </div>
       </div>
     </article>

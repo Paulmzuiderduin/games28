@@ -78,8 +78,8 @@ export async function writeBufferIfChanged(path, buffer) {
   return true;
 }
 
-export function stableStringify(value) {
-  return JSON.stringify(sortValue(value), null, 2);
+export function stableStringify(value, space = 2) {
+  return JSON.stringify(sortValue(value), null, space);
 }
 
 function sortValue(value) {

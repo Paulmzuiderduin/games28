@@ -2,9 +2,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJson } from './dataset-utils.mjs';
-import { canonicalRoutePath, SITE_NAME, selectSeoSessionEntries } from '../src/lib/seo.js';
-import { buildSeoPages, buildSessionSeoPage, seoHeadElements } from '../src/lib/seo-pages.js';
-import { groupEntriesBySession } from '../src/lib/schedule-events.js';
+import { canonicalRoutePath, SITE_NAME } from '../src/lib/seo.js';
+import { buildSeoPages, buildSessionAliasPages, seoHeadElements } from '../src/lib/seo-pages.js';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, '..');
@@ -28,13 +27,13 @@ function renderHeadElement({ tag, attributes = {}, content }) {
   return `<${tag}${attrs}>${tag === 'script' ? content : escapeHtml(content)}</${tag}>`;
 }
 
+function renderItemLink(link) {
+  const href = link.href.startsWith('/') ? canonicalRoutePath(link.href) : link.href;
+  return `<a href="${escapeHtml(href)}">${escapeHtml(link.label)}</a>`;
+}
+
 function fallbackHtml(page) {
-  const links = (page.links || [])
-    .map(
-      (link) =>
-        `<li><a href="${escapeHtml(link.href.startsWith('/') ? canonicalRoutePath(link.href) : link.href)}">${escapeHtml(link.label)}</a></li>`
-    )
-    .join('');
+  const links = (page.links || []).map((link) => `<li>${renderItemLink(link)}</li>`).join('');
   const facts = (page.facts || []).map((fact) => `<li>${escapeHtml(fact)}</li>`).join('');
 
   return [
@@ -47,7 +46,14 @@ function fallbackHtml(page) {
     facts ? `<ul>${facts}</ul>` : '',
     ...(page.sections || []).map(
       (section) =>
-        `<section><h2>${escapeHtml(section.heading)}</h2><ul>${section.items.map((item) => `<li>${escapeHtml(item.text)} ${(item.links || []).map((link) => `<a href="${escapeHtml(link.href.startsWith('/') ? canonicalRoutePath(link.href) : link.href)}">${escapeHtml(link.label)}</a>`).join(' · ')}</li>`).join('')}</ul></section>`
+        `<section><h2>${escapeHtml(section.heading)}</h2><ul>${section.items
+          .map(
+            (item) =>
+              `<li${item.anchor ? ` id="${escapeHtml(item.anchor)}"` : ''}>${escapeHtml(item.text)} ${(item.links || [])
+                .map(renderItemLink)
+                .join(' · ')}</li>`
+          )
+          .join('')}</ul></section>`
     ),
     links ? `<nav aria-label="Related Games28 pages"><ul>${links}</ul></nav>` : '',
     '</main>'
@@ -62,7 +68,7 @@ function renderPage(template, page) {
     .replace(/<meta\s+property="og:[\s\S]*?\/>\s*/g, '')
     .replace(/<meta\s+name="twitter:[\s\S]*?\/>\s*/g, '')
     .replace('<!-- SEO_META -->', head)
-    .replace('<div id="root"></div>', `<div id="root">${fallbackHtml(page)}</div>`);
+    .replace(/<div id="static-fallback">[\s\S]*?<\/div>/, `<div id="static-fallback">${fallbackHtml(page)}</div>`);
 }
 
 async function writeRoute(template, page) {
@@ -70,6 +76,7 @@ async function writeRoute(template, page) {
   const filePath = path === '/' ? resolve(distDir, 'index.html') : resolve(distDir, path.slice(1), 'index.html');
   await mkdir(dirname(filePath), { recursive: true });
   await writeFile(filePath, renderPage(template, page), 'utf8');
+  return path;
 }
 
 async function main() {
@@ -80,17 +87,19 @@ async function main() {
   }
 
   const pages = buildSeoPages(runtime);
-  const generatedSessionIds = new Set(selectSeoSessionEntries(runtime.scheduleEntries).map((entry) => entry.id));
-  const sessionGroups = new Map(
-    groupEntriesBySession(runtime.scheduleEntries).map((group) => [group[0].sessionCode || group[0].id, group])
+  const aliasPages = buildSessionAliasPages(runtime);
+  const seenPaths = new Set();
+  for (const page of [...pages, ...aliasPages]) {
+    const path = new URL(page.url).pathname;
+    if (seenPaths.has(path)) {
+      throw new Error(`Duplicate prerender route: ${path}`);
+    }
+    seenPaths.add(path);
+  }
+  await Promise.all([...pages, ...aliasPages].map((page) => writeRoute(template, page)));
+  console.log(
+    `Pre-rendered ${pages.length} canonical SEO routes and ${aliasPages.length} noindex session alias routes.`
   );
-  const shareableSessionPages = runtime.scheduleEntries
-    .filter((entry) => !generatedSessionIds.has(entry.id))
-    .map((entry) =>
-      buildSessionSeoPage(entry, sessionGroups.get(entry.sessionCode || entry.id) || [entry], { indexable: false })
-    );
-  await Promise.all([...pages, ...shareableSessionPages].map((page) => writeRoute(template, page)));
-  console.log(`Pre-rendered ${pages.length} SEO routes and ${shareableSessionPages.length} shareable session routes.`);
 }
 
 main().catch((error) => {

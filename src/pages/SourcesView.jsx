@@ -68,7 +68,7 @@ export default function SourcesView({ runtime }) {
               <span className={`tag ${source.kind === 'official' ? 'official' : 'secondary'}`}>{source.kind}</span>
               <span className="source-updated">{formatUpdatedLabel(source.checkedAt || runtime.checkedAt)}</span>
             </div>
-            <h3>{source.label}</h3>
+            <h2 className="source-card__title">{source.label}</h2>
             <p>{source.description}</p>
             {source.fallbackUsed ? (
               <p className="source-fallback">Using local snapshot fallback on this refresh.</p>
@@ -81,7 +81,12 @@ export default function SourcesView({ runtime }) {
       </div>
       {qualificationSources.length ? (
         <div className="qualification-source-list">
-          <p className="eyebrow">Qualification source coverage</p>
+          <div className="section-heading compact">
+            <div>
+              <p className="eyebrow">Qualification monitoring</p>
+              <h2>Qualification source coverage</h2>
+            </div>
+          </div>
           <p className="supporting-copy">
             A source being watched is not a qualification record. Only dated, official allocations, selections, and
             final entries appear on country dashboards.
@@ -95,7 +100,7 @@ export default function SourcesView({ runtime }) {
                     {source.sports?.length || 1} sport{source.sports?.length === 1 ? '' : 's'}
                   </span>
                 </div>
-                <h3>{source.label}</h3>
+                <h3 className="source-card__title">{source.label}</h3>
                 <p>
                   {source.status === 'review_required'
                     ? 'Official announcements are queued for human review before publication.'

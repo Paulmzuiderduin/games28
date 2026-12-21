@@ -1,3 +1,5 @@
+export const NAVIGATION_EVENT = 'games28:navigation';
+
 export function parseRoute(pathname) {
   const normalizedPath = normalizePathname(pathname);
 
@@ -72,8 +74,36 @@ function normalizePathname(pathname) {
   return pathname.replace(/\/+$/, '') || '/';
 }
 
+export function usesContainedScroll() {
+  return typeof window.matchMedia === 'function' && window.matchMedia('(max-width: 899px)').matches;
+}
+
+export function getCurrentScrollPosition() {
+  if (usesContainedScroll() && typeof document !== 'undefined') {
+    return document.querySelector('.page-shell')?.scrollTop || 0;
+  }
+  return window.scrollY;
+}
+
+export function scrollToPosition(top) {
+  const shell = usesContainedScroll() && typeof document !== 'undefined' ? document.querySelector('.page-shell') : null;
+  if (shell) {
+    shell.scrollTo({ top, left: 0, behavior: 'auto' });
+    return;
+  }
+  window.scrollTo({ top, left: 0, behavior: 'auto' });
+}
+
 export function navigate(path, options = {}) {
   const method = options.replace ? 'replaceState' : 'pushState';
-  window.history[method](null, '', path);
-  window.dispatchEvent(new PopStateEvent('popstate'));
+  const navigationType = options.replace ? 'REPLACE' : 'PUSH';
+  const state = { ...(window.history.state || {}) };
+
+  if (method === 'pushState') {
+    window.history.replaceState({ ...state, games28ScrollY: getCurrentScrollPosition() }, '', window.location.href);
+  }
+
+  window.history[method]({ ...state, games28NavigationType: navigationType, games28ScrollY: 0 }, '', path);
+  window.dispatchEvent(new PopStateEvent('popstate', { state: window.history.state }));
+  window.dispatchEvent(new CustomEvent(NAVIGATION_EVENT, { detail: { type: navigationType } }));
 }

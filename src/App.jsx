@@ -1,24 +1,14 @@
 import { applySeoPage, getSeoPage } from './lib/seo-pages.js';
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import AppLink from './components/AppLink.jsx';
 import { SiteNavigation, SiteFooter, SupportCta, ThemeToggle } from './components/AppChrome.jsx';
 import EmptyState from './components/EmptyState.jsx';
-import SportsView from './pages/SportsView.jsx';
-import HomeView from './pages/HomeView.jsx';
-import CountriesView from './pages/CountriesView.jsx';
-import ScheduleView from './pages/ScheduleView.jsx';
-import SessionView from './pages/SessionView.jsx';
-import SourcesView from './pages/SourcesView.jsx';
-import ChangesView from './pages/ChangesView.jsx';
-import NotFoundView from './pages/NotFoundView.jsx';
-import CountryView from './pages/CountryView.jsx';
-
-import SportView from './pages/SportView.jsx';
 import { downloadCalendarEntries, getExportableEntries } from './lib/ics.js';
+import { prioritizeScheduleEntries } from './lib/schedule-order.js';
 import { trackEvent } from './lib/analytics.js';
-import { parseRoute } from './lib/router.js';
+import { getCurrentScrollPosition, NAVIGATION_EVENT, parseRoute, scrollToPosition } from './lib/router.js';
 import { loadRuntimeDataset, runtimeFallback } from './lib/runtime-data.js';
-import { findSportBySlug } from './lib/seo.js';
+import { findSportBySlug, resolveSessionRoute } from './lib/seo.js';
 import {
   buildCountryDashboard,
   buildHomeStats,
@@ -31,11 +21,21 @@ import {
 
 const AdminReviewConsole = lazy(() => import('./components/AdminReviewConsole.jsx'));
 const ReportUpdateForm = lazy(() => import('./components/ReportUpdateForm.jsx'));
+const HomeView = lazy(() => import('./pages/HomeView.jsx'));
+const CountriesView = lazy(() => import('./pages/CountriesView.jsx'));
+const ScheduleView = lazy(() => import('./pages/ScheduleView.jsx'));
+const SessionView = lazy(() => import('./pages/SessionView.jsx'));
+const SourcesView = lazy(() => import('./pages/SourcesView.jsx'));
+const ChangesView = lazy(() => import('./pages/ChangesView.jsx'));
+const NotFoundView = lazy(() => import('./pages/NotFoundView.jsx'));
+const CountryView = lazy(() => import('./pages/CountryView.jsx'));
+const SportsView = lazy(() => import('./pages/SportsView.jsx'));
+const SportView = lazy(() => import('./pages/SportView.jsx'));
 
 function RouteLoading({ label }) {
   return (
     <section className="panel page-section">
-      <EmptyState title={`Loading ${label}`} description="Please wait while this section loads." />
+      <EmptyState titleTag="h1" title={`Loading ${label}`} description="Please wait while this section loads." />
     </section>
   );
 }
@@ -77,6 +77,21 @@ function useStoredState(key, fallbackValue) {
 
 function getSystemTheme() {
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function withInstantScroll(callback) {
+  const root = document.documentElement;
+  const shell = /** @type {HTMLElement | null} */ (document.querySelector('.page-shell'));
+  const previousBehavior = root.style.scrollBehavior;
+  const previousShellBehavior = shell?.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  if (shell) shell.style.scrollBehavior = 'auto';
+  try {
+    callback();
+  } finally {
+    root.style.scrollBehavior = previousBehavior;
+    if (shell) shell.style.scrollBehavior = previousShellBehavior || '';
+  }
 }
 
 function useThemePreference() {
@@ -125,16 +140,98 @@ export default function App() {
     DEFAULT_COUNTRY_FILTERS
   );
   const themePreference = useThemePreference();
+  const mainRef = useRef(null);
+  const navigationTypeRef = useRef('INITIAL');
+  const isFirstRouteRef = useRef(true);
+  const isRestoringNavigationRef = useRef(false);
 
   useEffect(() => {
-    const onPopState = () => setRoute(parseRoute(window.location.pathname));
+    const previousScrollRestoration = window.history.scrollRestoration;
+    const scrollShell = mainRef.current;
+    window.history.scrollRestoration = 'manual';
+
+    const onPopState = () => {
+      navigationTypeRef.current = 'POP';
+      isRestoringNavigationRef.current = true;
+      setRoute(parseRoute(window.location.pathname));
+    };
+    const onNavigate = (event) => {
+      navigationTypeRef.current = event.detail?.type || 'PUSH';
+      isRestoringNavigationRef.current = true;
+      setRoute(parseRoute(window.location.pathname));
+    };
+    let scrollFrame = null;
+    const saveScrollPosition = () => {
+      if (isRestoringNavigationRef.current || scrollFrame !== null) return;
+      scrollFrame = window.requestAnimationFrame(() => {
+        scrollFrame = null;
+        const state = window.history.state || {};
+        const scrollPosition = getCurrentScrollPosition();
+        if (state.games28ScrollY !== scrollPosition) {
+          window.history.replaceState({ ...state, games28ScrollY: scrollPosition }, '');
+        }
+      });
+    };
+
     window.addEventListener('popstate', onPopState);
-    return () => window.removeEventListener('popstate', onPopState);
+    window.addEventListener(NAVIGATION_EVENT, onNavigate);
+    window.addEventListener('scroll', saveScrollPosition, { passive: true });
+    scrollShell?.addEventListener('scroll', saveScrollPosition, { passive: true });
+    return () => {
+      window.history.scrollRestoration = previousScrollRestoration;
+      window.removeEventListener('popstate', onPopState);
+      window.removeEventListener(NAVIGATION_EVENT, onNavigate);
+      window.removeEventListener('scroll', saveScrollPosition);
+      scrollShell?.removeEventListener('scroll', saveScrollPosition);
+      if (scrollFrame !== null) window.cancelAnimationFrame(scrollFrame);
+    };
   }, []);
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-  }, [route.name, route.noc, route.sportSlug, route.sessionId]);
+    if (isLoadingRuntime) return undefined;
+    if (isFirstRouteRef.current && !window.location.hash) {
+      isFirstRouteRef.current = false;
+      return undefined;
+    }
+    isFirstRouteRef.current = false;
+
+    let cancelled = false;
+    let frame = null;
+    let attempts = 0;
+    const restoreNavigation = () => {
+      if (cancelled) return;
+      let anchor;
+      try {
+        anchor = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+      } catch {
+        anchor = window.location.hash.replace(/^#/, '');
+      }
+      const anchorTarget = anchor ? document.getElementById(anchor) : null;
+      const waitingForAnchor = anchor && !anchorTarget && attempts < 60;
+      const waitingForRoute = !anchor && attempts < 2;
+      if (waitingForAnchor || waitingForRoute) {
+        attempts += 1;
+        frame = window.requestAnimationFrame(restoreNavigation);
+        return;
+      }
+
+      if (anchorTarget) {
+        anchorTarget.focus({ preventScroll: true });
+        withInstantScroll(() => anchorTarget.scrollIntoView({ block: 'start', behavior: 'auto' }));
+      } else {
+        mainRef.current?.focus({ preventScroll: true });
+        const savedTop = navigationTypeRef.current === 'POP' ? Number(window.history.state?.games28ScrollY) : 0;
+        withInstantScroll(() => scrollToPosition(Number.isFinite(savedTop) ? savedTop : 0));
+      }
+      isRestoringNavigationRef.current = false;
+    };
+    frame = window.requestAnimationFrame(restoreNavigation);
+
+    return () => {
+      cancelled = true;
+      if (frame !== null) window.cancelAnimationFrame(frame);
+    };
+  }, [route, isLoadingRuntime]);
 
   useEffect(() => {
     let cancelled = false;
@@ -163,11 +260,20 @@ export default function App() {
   }, [runtimeReloadKey]);
 
   useEffect(() => {
-    if (!isLoadingRuntime) applySeoPage(getSeoPage(runtime, window.location.pathname));
-  }, [runtime, isLoadingRuntime, route]);
+    if (isLoadingRuntime) {
+      document.documentElement.dataset.appStatus = 'loading';
+      return;
+    }
+    document.documentElement.dataset.appStatus = runtimeLoadError ? 'error' : 'ready';
+    if (!runtimeLoadError) document.getElementById('static-fallback')?.remove();
+  }, [isLoadingRuntime, runtimeLoadError]);
+
+  useEffect(() => {
+    if (!isLoadingRuntime && !runtimeLoadError) applySeoPage(getSeoPage(runtime, window.location.pathname));
+  }, [runtime, isLoadingRuntime, runtimeLoadError, route]);
 
   const scheduleEntries = useMemo(() => {
-    return filterScheduleEntries(runtime.scheduleEntries || [], scheduleFilters);
+    return prioritizeScheduleEntries(filterScheduleEntries(runtime.scheduleEntries || [], scheduleFilters));
   }, [runtime.scheduleEntries, scheduleFilters]);
 
   const scheduleOptions = useMemo(() => buildScheduleOptions(runtime.scheduleEntries || []), [runtime.scheduleEntries]);
@@ -206,21 +312,27 @@ export default function App() {
       return [];
     }
 
-    return filterScheduleEntries(runtime.scheduleEntries || [], {
-      ...scheduleFilters,
-      sport: currentSport
-    });
+    return prioritizeScheduleEntries(
+      filterScheduleEntries(runtime.scheduleEntries || [], {
+        ...scheduleFilters,
+        sport: currentSport
+      })
+    );
   }, [runtime.scheduleEntries, scheduleFilters, currentSport]);
 
   const currentSession = useMemo(() => {
     if (route.name !== 'session') {
       return null;
     }
-    return (
-      (runtime.scheduleEntries || []).find(
-        (entry) => entry.id === route.sessionId || entry.aliasIds?.includes(route.sessionId)
-      ) || null
-    );
+    const resolved = resolveSessionRoute(runtime.scheduleEntries || [], route.sessionId);
+    if (!resolved) return null;
+    let anchor;
+    try {
+      anchor = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+    } catch {
+      anchor = window.location.hash.replace(/^#/, '');
+    }
+    return resolved.entries.find((entry) => entry.id === anchor) || resolved.entry;
   }, [runtime.scheduleEntries, route]);
 
   const changes = useMemo(() => {
@@ -258,6 +370,9 @@ export default function App() {
     <div className="app-shell">
       <div className="backdrop backdrop-top" />
       <div className="backdrop backdrop-bottom" />
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <header className="site-header">
         <AppLink href="/" className="site-brand">
           <span className="site-brand-mark">G28</span>
@@ -284,7 +399,7 @@ export default function App() {
         />
       </header>
 
-      <main className="page-shell">
+      <main ref={mainRef} id="main-content" tabIndex={-1} className="page-shell">
         <div className="page-content">
           {exportNotice ? (
             <p className="timezone-note" role="status">
@@ -294,6 +409,7 @@ export default function App() {
           {isLoadingRuntime ? (
             <section className="panel page-section">
               <EmptyState
+                titleTag="h1"
                 title="Loading the latest Games28 snapshot"
                 description="The app is fetching the generated runtime dataset."
               />
@@ -302,7 +418,7 @@ export default function App() {
 
           {!isLoadingRuntime && runtimeLoadError ? (
             <section className="panel page-section" role="alert">
-              <EmptyState title="Games28 data is temporarily unavailable" description={runtimeLoadError}>
+              <EmptyState titleTag="h1" title="Games28 data is temporarily unavailable" description={runtimeLoadError}>
                 <button
                   type="button"
                   className="button-primary"
@@ -314,98 +430,106 @@ export default function App() {
             </section>
           ) : null}
 
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'home' ? (
-            <HomeView
-              runtime={runtime}
-              scheduleFilters={scheduleFilters}
-              onScheduleFiltersChange={setScheduleFilters}
-              onCalendarExport={handleCalendarExport}
-              scheduleEntries={scheduleEntries}
-              scheduleOptions={scheduleOptions}
-              homeStats={homeStats}
-              quotaLeaderboard={quotaLeaderboard}
-              countryFilters={countryFilters}
-              onCountryFiltersChange={setCountryFiltersState}
-              countries={countries}
-              favorites={favoriteCountries}
-            />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'countries' ? (
-            <CountriesView
-              runtime={runtime}
-              countryFilters={countryFilters}
-              onCountryFiltersChange={setCountryFiltersState}
-              countries={countries}
-              favorites={favoriteCountries}
-              onToggleFavorite={toggleFavoriteCountry}
-            />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'schedule' ? (
-            <ScheduleView
-              runtime={runtime}
-              scheduleEntries={scheduleEntries}
-              scheduleFilters={scheduleFilters}
-              onScheduleFiltersChange={setScheduleFilters}
-              scheduleOptions={scheduleOptions}
-              onCalendarExport={handleCalendarExport}
-            />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'sports' ? <SportsView sports={sports} /> : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'sport' ? (
-            <SportView
-              runtime={runtime}
-              sport={currentSport}
-              entries={currentSportEntries}
-              scheduleFilters={scheduleFilters}
-              onScheduleFiltersChange={setScheduleFilters}
-              scheduleOptions={scheduleOptions}
-              onCalendarExport={handleCalendarExport}
-            />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'session' ? (
-            <SessionView runtime={runtime} entry={currentSession} onCalendarExport={handleCalendarExport} />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'country' && currentDashboard ? (
-            <CountryView
-              runtime={runtime}
-              dashboard={currentDashboard}
-              favoriteCountries={favoriteCountries}
-              onToggleFavorite={toggleFavoriteCountry}
-              onCalendarExport={handleCalendarExport}
-            />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'country' && !currentDashboard ? (
-            <NotFoundView />
-          ) : null}
-
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'changes' ? (
-            <ChangesView runtime={runtime} changes={changes} />
-          ) : null}
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'sources' ? (
-            <SourcesView runtime={runtime} />
-          ) : null}
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'report' ? (
-            <Suspense fallback={<RouteLoading label="the report form" />}>
-              <ReportUpdateForm countries={runtime.countries} scheduleEntries={runtime.scheduleEntries} />
-            </Suspense>
-          ) : null}
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'admin' ? (
-            <Suspense fallback={<RouteLoading label="the review console" />}>
-              <AdminReviewConsole
-                countries={runtime.countries}
-                qualificationSources={runtime.meta.qualificationSources}
-                qualificationCards={runtime.athleteCards}
+          <Suspense fallback={<RouteLoading label="this page" />}>
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'home' ? (
+              <HomeView
+                runtime={runtime}
+                scheduleFilters={scheduleFilters}
+                onScheduleFiltersChange={setScheduleFilters}
+                onCalendarExport={handleCalendarExport}
+                scheduleEntries={scheduleEntries}
+                scheduleOptions={scheduleOptions}
+                homeStats={homeStats}
+                quotaLeaderboard={quotaLeaderboard}
+                countryFilters={countryFilters}
+                onCountryFiltersChange={setCountryFiltersState}
+                countries={countries}
+                favorites={favoriteCountries}
               />
-            </Suspense>
-          ) : null}
-          {!isLoadingRuntime && !runtimeLoadError && route.name === 'not-found' ? <NotFoundView /> : null}
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'countries' ? (
+              <CountriesView
+                runtime={runtime}
+                countryFilters={countryFilters}
+                onCountryFiltersChange={setCountryFiltersState}
+                countries={countries}
+                favorites={favoriteCountries}
+                onToggleFavorite={toggleFavoriteCountry}
+              />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'schedule' ? (
+              <ScheduleView
+                runtime={runtime}
+                scheduleEntries={scheduleEntries}
+                scheduleFilters={scheduleFilters}
+                onScheduleFiltersChange={setScheduleFilters}
+                scheduleOptions={scheduleOptions}
+                onCalendarExport={handleCalendarExport}
+              />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'sports' ? <SportsView sports={sports} /> : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'sport' && !currentSport ? (
+              <NotFoundView />
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'sport' && currentSport ? (
+              <SportView
+                runtime={runtime}
+                sport={currentSport}
+                entries={currentSportEntries}
+                scheduleFilters={scheduleFilters}
+                onScheduleFiltersChange={setScheduleFilters}
+                scheduleOptions={scheduleOptions}
+                onCalendarExport={handleCalendarExport}
+              />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'session' && !currentSession ? (
+              <NotFoundView />
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'session' && currentSession ? (
+              <SessionView runtime={runtime} entry={currentSession} onCalendarExport={handleCalendarExport} />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'country' && currentDashboard ? (
+              <CountryView
+                runtime={runtime}
+                dashboard={currentDashboard}
+                favoriteCountries={favoriteCountries}
+                onToggleFavorite={toggleFavoriteCountry}
+                onCalendarExport={handleCalendarExport}
+              />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'country' && !currentDashboard ? (
+              <NotFoundView />
+            ) : null}
+
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'changes' ? (
+              <ChangesView runtime={runtime} changes={changes} />
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'sources' ? (
+              <SourcesView runtime={runtime} />
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'report' ? (
+              <Suspense fallback={<RouteLoading label="the report form" />}>
+                <ReportUpdateForm countries={runtime.countries} scheduleEntries={runtime.scheduleEntries} />
+              </Suspense>
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'admin' ? (
+              <Suspense fallback={<RouteLoading label="the review console" />}>
+                <AdminReviewConsole
+                  countries={runtime.countries}
+                  qualificationSources={runtime.meta.qualificationSources}
+                  qualificationCards={runtime.athleteCards}
+                />
+              </Suspense>
+            ) : null}
+            {!isLoadingRuntime && !runtimeLoadError && route.name === 'not-found' ? <NotFoundView /> : null}
+          </Suspense>
           {!isLoadingRuntime && !runtimeLoadError && route.name !== 'admin' && showSupportCta ? (
             <SupportCta onDismiss={() => setShowSupportCta(false)} />
           ) : null}

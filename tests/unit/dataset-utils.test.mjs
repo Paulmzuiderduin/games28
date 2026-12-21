@@ -9,8 +9,15 @@ import {
   makeId,
   parseCsv,
   readJsonIfExists,
-  readJsonRequired
+  readJsonRequired,
+  stableStringify
 } from '../../scripts/dataset-utils.mjs';
+
+test('stableStringify supports minified public JSON without changing key ordering', () => {
+  const value = { z: 1, a: { b: 2 } };
+  assert.equal(stableStringify(value, 0), '{"a":{"b":2},"z":1}');
+  assert.equal(stableStringify(value), '{\n  "a": {\n    "b": 2\n  },\n  "z": 1\n}');
+});
 
 test('parseCsv handles quoted commas and line endings', () => {
   const rows = parseCsv('A,B\r\n1,"hello, world"\r\n');

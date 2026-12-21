@@ -6,7 +6,7 @@
     <title>Games28 | Country Dashboards and Olympic Schedule</title>
     <meta
       name="description"
-      content="Games28 tracks the LA 2028 competition schedule with country dashboards, favorites, change tracking, and a qualification pipeline ready for official athlete updates."
+      content="Explore the LA 2028 schedule by sport category and country, with confirmed quota records, local session times, favorites and calendar exports."
     />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff9ef" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10131a" />
@@ -27,8 +27,10 @@
     <meta name="twitter:image" content="https://games28.paulzuiderduin.com/social-card.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script>
       (function () {
+        document.documentElement.dataset.appStatus = 'loading';
         try {
           var preference = JSON.parse(window.localStorage.getItem('games28-theme-preference'));
           var theme =
@@ -45,34 +47,15 @@
         }
       })();
     </script>
-    <script>
-      (function () {
-        var search = window.location.search;
-        if (!search || search.indexOf('?p=') !== 0) {
-          return;
-        }
-
-        var path = search.slice(3);
-        var queryIndex = path.indexOf('&q=');
-        var route = queryIndex >= 0 ? path.slice(0, queryIndex) : path;
-        var query = queryIndex >= 0 ? path.slice(queryIndex + 3) : '';
-        var decodedPath =
-          '/' +
-          route
-            .split('&')
-            .shift()
-            .split('/')
-            .map(function (part) {
-              return decodeURIComponent(part);
-            })
-            .join('/');
-        var decodedQuery = query ? '?' + decodeURIComponent(query) : '';
-        window.history.replaceState(null, '', decodedPath + decodedQuery + window.location.hash);
-      })();
-    </script>
     <script type="module" src="/src/main.jsx"></script>
   </head>
   <body>
     <div id="root"></div>
+    <div id="static-fallback">
+      <main class="seo-fallback">
+        <h1>Games28</h1>
+        <p>Loading the latest LA 2028 schedule and country dashboards…</p>
+      </main>
+    </div>
   </body>
 </html>

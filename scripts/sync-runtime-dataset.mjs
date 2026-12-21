@@ -38,13 +38,13 @@ async function main() {
     throw new Error('Missing runtime dataset. Run npm run data:update first.');
   }
   const publicData = publicRuntime(runtime);
-  const publicDataJson = stableStringify(publicData);
+  const publicDataJson = stableStringify(publicData, 0);
   const runtimeVersion = sha256Hex(publicDataJson).slice(0, 20);
   await writeFile(publicRuntimePath, publicDataJson + '\n');
   const ingestion = await readJson(qualificationIngestionPath, {});
   await writeFile(
     resolve(publicDir, 'qualification-ingestion.json'),
-    stableStringify(publicIngestion(ingestion)) + '\n'
+    stableStringify(publicIngestion(ingestion), 0) + '\n'
   );
 
   const meta = {
@@ -68,7 +68,7 @@ async function main() {
     sportCount: runtime.meta.sportCount
   };
 
-  await writeFile(publicMetaPath, JSON.stringify(meta, null, 2) + '\n', 'utf8');
+  await writeFile(publicMetaPath, JSON.stringify(meta) + '\n', 'utf8');
 
   const urls = buildSeoPages(runtime)
     .filter((page) => page.indexable !== false)

@@ -24,11 +24,13 @@ export default function SportView({
     () => (sport ? buildSportQualificationOverview(runtime, sport) : { cards: [], groups: [], stats: {} }),
     [runtime, sport]
   );
+  const canExportSchedule = getExportableEntries(entries).length > 0;
 
   if (!sport) {
     return (
       <section className="page-section">
         <EmptyState
+          titleTag="h1"
           title="Sport not found"
           description="Open the schedule explorer to choose one of the sports currently indexed by Games28."
         />
@@ -47,7 +49,7 @@ export default function SportView({
           </h1>
         </div>
         <div className="heading-meta">
-          <span className="status-pill">
+          <span className="status-pill" role="status" aria-live="polite" aria-atomic="true">
             {formatCount(countUniqueSessions(entries))} sessions · {formatCount(entries.length)} events
           </span>
           <button
@@ -60,7 +62,8 @@ export default function SportView({
                 count: entries.length
               })
             }
-            disabled={!getExportableEntries(entries).length}
+            disabled={!canExportSchedule}
+            title={!canExportSchedule ? 'Available when a session has a confirmed start time.' : undefined}
           >
             Export sport schedule
           </button>

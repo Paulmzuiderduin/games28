@@ -22,7 +22,7 @@ function quotaCard(overrides = {}) {
   };
 }
 
-test('sums earned quota places per country across sports', () => {
+test('sums confirmed quota places per country across sports', () => {
   const runtime = {
     countries,
     athleteCards: [
@@ -129,6 +129,16 @@ test('falls back to the NOC code when the country is not indexed', () => {
 test('returns an empty board for an empty runtime', () => {
   assert.deepEqual(buildQuotaLeaderboard({ countries: [], athleteCards: [] }), []);
   assert.deepEqual(buildQuotaLeaderboard({}), []);
+});
+
+test('leaderboard wording says confirmed quota places in the UI and the build comment', async () => {
+  const component = await readFile(new URL('../../src/components/QuotaLeaderboard.jsx', import.meta.url), 'utf8');
+  assert.match(component, /Countries by confirmed quota places/);
+  assert.match(component, /No confirmed quota places yet/);
+  assert.doesNotMatch(component, /earned quota/i);
+
+  const viewModels = await readFile(new URL('../../src/lib/view-models.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(viewModels, /confirmed \(earned\) quota places/);
 });
 
 test('matches a direct aggregation over the bundled runtime dataset', async () => {

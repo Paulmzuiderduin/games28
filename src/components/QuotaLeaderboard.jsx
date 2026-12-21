@@ -10,7 +10,7 @@ export default function QuotaLeaderboard({ entries = [], limit = QUOTA_LEADERBOA
       <div className="section-heading section-heading--flush">
         <div>
           <p className="eyebrow">Leaderboard · top {limit}</p>
-          <h2 id="quota-leaderboard-heading">Countries by earned quota places</h2>
+          <h2 id="quota-leaderboard-heading">Countries by confirmed quota places</h2>
         </div>
         <div className="heading-meta">
           <AppLink href="/countries" className="text-link">
@@ -34,7 +34,7 @@ export default function QuotaLeaderboard({ entries = [], limit = QUOTA_LEADERBOA
                   <div className="quota-leaderboard-country">
                     <h3>{entry.name}</h3>
                     <p>
-                      {entry.noc} · {entry.sportCount} {entry.sportCount === 1 ? 'sport' : 'sports'}
+                      {entry.noc} · {entry.sportCount} {entry.sportCount === 1 ? 'sport category' : 'sport categories'}
                     </p>
                   </div>
                 </div>
@@ -49,7 +49,7 @@ export default function QuotaLeaderboard({ entries = [], limit = QUOTA_LEADERBOA
       ) : (
         <div className="quota-leaderboard-empty">
           <EmptyState
-            title="No earned quota places yet"
+            title="No confirmed quota places yet"
             description="This leaderboard updates automatically as official federation, NOC, or IOC sources confirm quota places."
             compact
           />

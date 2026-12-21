@@ -18,7 +18,7 @@ test('runtime loading removes legacy allocated team cards from the public datase
     globalThis.fetch = originalFetch;
   });
   globalThis.fetch = async (_url, options) => {
-    assert.equal(options.cache, 'no-store');
+    assert.equal(options.cache, 'no-cache');
     return new Response(
       JSON.stringify({
         athleteCards: [
@@ -37,7 +37,7 @@ test('runtime loading removes legacy allocated team cards from the public datase
   );
 });
 
-test('runtime loading uses the small meta version to cache the large dataset', async (t) => {
+test('runtime loading revalidates directly without a meta waterfall and uses AbortController', async (t) => {
   const originalFetch = globalThis.fetch;
   t.after(() => {
     globalThis.fetch = originalFetch;
@@ -45,18 +45,12 @@ test('runtime loading uses the small meta version to cache the large dataset', a
   const calls = [];
   globalThis.fetch = async (url, options) => {
     calls.push({ url: String(url), options });
-    if (String(url).includes('runtime.meta.json')) {
-      return new Response(
-        JSON.stringify({ checkedAt: '2026-10-07T11:47:38.757Z', runtimeVersion: 'runtime-hash-123' }),
-        { status: 200 }
-      );
-    }
     return new Response(JSON.stringify({ athleteCards: [] }), { status: 200 });
   };
 
   await loadRuntimeDataset();
-  assert.equal(calls.length, 2);
-  assert.equal(calls[0].options.cache, 'no-store');
-  assert.match(calls[1].url, /runtime\.json\?v=runtime-hash-123$/);
-  assert.equal(calls[1].options.cache, 'force-cache');
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, '/runtime.json');
+  assert.equal(calls[0].options.cache, 'no-cache');
+  assert.ok(calls[0].options.signal instanceof AbortSignal);
 });

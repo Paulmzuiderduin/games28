@@ -92,27 +92,21 @@ function protectPublicQualificationCards(runtime) {
   };
 }
 
-export async function loadRuntimeDataset() {
-  let version = '';
-  try {
-    const metaResponse = await fetch(RUNTIME_META_URL, { cache: 'no-store', signal: AbortSignal.timeout(15000) });
-    if (metaResponse.ok) {
-      const meta = await metaResponse.json();
-      if (meta?.runtimeVersion) version = String(meta.runtimeVersion);
-      else if (meta?.checkedAt) version = String(meta.checkedAt);
-    }
-  } catch (error) {
-    // The small meta endpoint is an optimization; never let it replace the
-    // runtime request or hide the real data error.
-  }
+async function fetchWithTimeout(url, options, timeoutMs) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), timeoutMs);
 
-  const runtimeUrl = version
-    ? `${RUNTIME_URL}${RUNTIME_URL.includes('?') ? '&' : '?'}v=${encodeURIComponent(version)}`
-    : RUNTIME_URL;
-  const response = await fetch(runtimeUrl, {
-    cache: version ? 'force-cache' : 'no-store',
-    signal: AbortSignal.timeout(30000)
-  });
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
+export async function loadRuntimeDataset() {
+  // Revalidate the versioned runtime directly instead of waiting for a second
+  // meta request. AbortController also works in the browser targets Vite declares.
+  const response = await fetchWithTimeout(RUNTIME_URL, { cache: 'no-cache' }, 30000);
 
   if (!response.ok) {
     throw new Error(`Runtime dataset request failed with ${response.status}`);

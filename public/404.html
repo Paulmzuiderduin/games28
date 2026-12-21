@@ -2,16 +2,121 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Games28</title>
-    <script>
-      var path = window.location.pathname.replace(/^\//, '');
-      var query = window.location.search.replace(/^\?/, '');
-      var redirect = '/?p=' + path.split('/').map(encodeURIComponent).join('/');
-      if (query) {
-        redirect += '&q=' + encodeURIComponent(query);
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found | Games28</title>
+    <meta
+      name="description"
+      content="The requested Games28 page could not be found. Browse the LA 2028 competition schedule, all sports and country dashboards instead."
+    />
+    <meta name="robots" content="noindex,follow" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff9ef" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#10131a" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fff9ef;
+        --fg: #1c2333;
+        --muted: #4d5766;
+        --accent: #0b5cad;
+        --card: #ffffff;
+        --border: #e3d9c6;
       }
-      window.location.replace(redirect + window.location.hash);
-    </script>
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #10131a;
+          --fg: #eef1f6;
+          --muted: #b9c2cf;
+          --accent: #8ec2ff;
+          --card: #171c26;
+          --border: #2c3542;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          sans-serif;
+        line-height: 1.6;
+      }
+      main {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 4rem 1.25rem;
+      }
+      .brand {
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin: 0 0 2rem;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin: 0 0 1rem;
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      nav {
+        margin-top: 2rem;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        padding: 1.25rem 1.5rem;
+      }
+      nav h2 {
+        font-size: 1.05rem;
+        margin: 0 0 0.75rem;
+      }
+      ul {
+        margin: 0;
+        padding-left: 1.25rem;
+      }
+      li {
+        margin: 0.35rem 0;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: 0.25rem;
+      }
+    </style>
   </head>
-  <body></body>
+  <body>
+    <main>
+      <p class="brand">Games28</p>
+      <h1>Page not found</h1>
+      <p>
+        The page you requested does not exist, may have moved, or the address may be mistyped. This site covers the
+        LA 2028 Olympic schedule, confirmed qualification records and country dashboards.
+      </p>
+      <p class="muted">No content was lost &mdash; use one of the links below to keep exploring.</p>
+      <nav aria-label="Helpful pages">
+        <h2>Where you can go instead</h2>
+        <ul>
+          <li><a href="/">Games28 home</a> &mdash; schedule, qualification and country overview</li>
+          <li><a href="/schedule/">Full LA 2028 schedule</a> &mdash; every session by sport, date and venue</li>
+          <li><a href="/sports/">All LA 2028 sport categories</a> &mdash; schedules and qualification per category</li>
+          <li><a href="/countries/">Country dashboards</a> &mdash; confirmed quotas and selections by country</li>
+          <li><a href="/changes/">Recent changes</a> &mdash; verified schedule and qualification updates</li>
+          <li><a href="/sources/">Data &amp; sources</a> &mdash; how Games28 verifies official records</li>
+        </ul>
+      </nav>
+    </main>
+  </body>
 </html>

@@ -474,7 +474,7 @@ export function buildHomeStats(runtime) {
       value: countUniqueSessions(runtime.scheduleEntries)
     },
     {
-      label: 'Sports in schedule',
+      label: 'Sport categories in schedule',
       value: sports.size
     },
     {
@@ -492,7 +492,7 @@ export const QUOTA_LEADERBOARD_LIMIT = 10;
 const INACTIVE_LEADERBOARD_STATES = new Set(['withdrawn', 'replaced']);
 
 /**
- * Ranks countries by confirmed (earned) quota places so the homepage
+ * Ranks countries by confirmed quota places so the homepage
  * leaderboard stays in sync with the runtime dataset automatically.
  * Only active quota records count; linked named athletes never double-count.
  * @param {any} runtime @param {{ limit?: number }} [options]

@@ -74,7 +74,12 @@ export function SiteNavigation({ routeName, mobile = false }) {
           : `desktop-nav-link ${isActive ? 'active' : ''}`.trim();
 
         return (
-          <AppLink key={item.href} href={item.href} className={linkClassName}>
+          <AppLink
+            key={item.href}
+            href={item.href}
+            className={linkClassName}
+            aria-current={isActive ? 'page' : undefined}
+          >
             <NavIcon name={item.icon} />
             <span>{item.label}</span>
           </AppLink>

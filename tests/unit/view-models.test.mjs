@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import {
   buildCountryDashboard,
   buildCountryQualificationOverview,
   buildCountryScheduleStatusOverview,
+  buildHomeStats,
   buildSportDirectory,
   buildSportQualificationOverview,
   filterCountries,
@@ -521,4 +523,21 @@ test('a record with an explicit sport is not inherited by related sports', () =>
 
 test('unknown country dashboards are not invented', () => {
   assert.equal(buildCountryDashboard(runtime, 'XXX'), null);
+});
+
+test('buildHomeStats labels the schedule count as sport categories, not sports', () => {
+  const stats = buildHomeStats(runtime);
+  assert.deepEqual(
+    stats.map((card) => card.label),
+    ['Sessions tracked', 'Sport categories in schedule', 'Countries indexed', 'Countries with qualification data']
+  );
+  const categoryCard = stats.find((card) => card.label === 'Sport categories in schedule');
+  assert.equal(categoryCard.value, 2);
+  assert.ok(!stats.some((card) => card.label === 'Sports in schedule'));
+});
+
+test('sports directory pill counts sport categories instead of sports', async () => {
+  const source = await readFile(new URL('../../src/pages/SportsView.jsx', import.meta.url), 'utf8');
+  assert.match(source, /\{formatCount\(sports\.length\)\} sport categories/);
+  assert.doesNotMatch(source, /\{formatCount\(sports\.length\)\} sports/);
 });

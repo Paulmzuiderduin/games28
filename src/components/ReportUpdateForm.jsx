@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { submitCommunityReport } from '../lib/supabase.js';
 import { trackEvent } from '../lib/analytics.js';
 
@@ -12,10 +12,45 @@ const EMPTY_REPORT = {
   website: ''
 };
 
+// Pure and self-contained so the unit tests can exercise the exact shipped validation rules.
+export function validateReportSubmission(report) {
+  const detailsMinLength = 20;
+  const detailsMaxLength = 3000;
+  const errors = {};
+
+  const details = String(report.details || '').trim();
+  if (details.length < detailsMinLength) {
+    errors.details = `Please describe what we should check in at least ${detailsMinLength} characters.`;
+  } else if (details.length > detailsMaxLength) {
+    errors.details = `Please keep the details to ${detailsMaxLength} characters or fewer.`;
+  }
+
+  const sourceUrl = String(report.sourceUrl || '').trim();
+  if (sourceUrl) {
+    let parsedUrl;
+    try {
+      parsedUrl = new URL(sourceUrl);
+    } catch {
+      parsedUrl = null;
+    }
+    if (!parsedUrl) {
+      errors.sourceUrl = 'Enter a complete link, including https://.';
+    } else if (parsedUrl.protocol !== 'https:') {
+      errors.sourceUrl = 'The source link must start with https://.';
+    }
+  }
+
+  return errors;
+}
+
 export default function ReportUpdateForm({ countries = [], scheduleEntries = [] }) {
   const [report, setReport] = useState(EMPTY_REPORT);
+  const [errors, setErrors] = useState(/** @type {Record<string, string>} */ ({}));
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [message, setMessage] = useState('');
+  const [successMessage, setSuccessMessage] = useState('');
+  const [submitError, setSubmitError] = useState('');
+  const sourceUrlRef = useRef(null);
+  const detailsRef = useRef(null);
   const sports = useMemo(
     () =>
       [...new Set(scheduleEntries.map((entry) => entry.sport).filter(Boolean))].sort((left, right) =>
@@ -26,15 +61,40 @@ export default function ReportUpdateForm({ countries = [], scheduleEntries = [] 
 
   function update(changes) {
     setReport((current) => ({ ...current, ...changes }));
+    // Clear the field-specific error as soon as the reporter edits that field.
+    setErrors((current) => {
+      const next = { ...current };
+      for (const field of Object.keys(changes)) {
+        delete next[field];
+      }
+      return next;
+    });
   }
 
   async function submit(event) {
     event.preventDefault();
     if (report.website) return;
+
+    const validationErrors = validateReportSubmission(report);
+    setErrors(validationErrors);
+    setSuccessMessage('');
+    setSubmitError('');
+
+    // Focus the first invalid field in form order so keyboard and screen reader users land on the problem.
+    const fieldRefs = { sourceUrl: sourceUrlRef, details: detailsRef };
+    const firstInvalidField = ['sourceUrl', 'details'].find((field) => validationErrors[field]);
+    if (firstInvalidField) {
+      fieldRefs[firstInvalidField].current?.focus();
+      return;
+    }
+
     setIsSubmitting(true);
-    setMessage('');
     try {
-      await submitCommunityReport(report);
+      await submitCommunityReport({
+        ...report,
+        details: report.details.trim(),
+        sourceUrl: report.sourceUrl.trim()
+      });
       trackEvent('report_submitted', {
         category: report.category,
         hasCountry: Boolean(report.noc),
@@ -42,12 +102,12 @@ export default function ReportUpdateForm({ countries = [], scheduleEntries = [] 
         hasOfficialSource: Boolean(report.sourceUrl.trim())
       });
       setReport(EMPTY_REPORT);
-      setMessage(
+      setSuccessMessage(
         'Thanks - your report is private and is now waiting for review. Games28 only publishes information confirmed by an official source.'
       );
     } catch (error) {
       console.error('Unable to send the Games28 community report.', error);
-      setMessage('Your report could not be sent. Please try again later.');
+      setSubmitError('Your report could not be sent. Please try again later.');
     } finally {
       setIsSubmitting(false);
     }
@@ -77,7 +137,7 @@ export default function ReportUpdateForm({ countries = [], scheduleEntries = [] 
           source.
         </p>
       </section>
-      <form className="report-form" onSubmit={submit}>
+      <form className="report-form" onSubmit={submit} noValidate>
         <label>
           <span>What are you reporting?</span>
           <select value={report.category} onChange={(event) => update({ category: event.target.value })}>
@@ -114,25 +174,42 @@ export default function ReportUpdateForm({ countries = [], scheduleEntries = [] 
         <label>
           <span>Official source link (recommended)</span>
           <input
+            ref={sourceUrlRef}
             type="url"
             value={report.sourceUrl}
             onChange={(event) => update({ sourceUrl: event.target.value })}
             placeholder="https://..."
+            aria-invalid={errors.sourceUrl ? true : undefined}
+            aria-describedby={
+              errors.sourceUrl ? 'report-source-url-hint report-source-url-error' : 'report-source-url-hint'
+            }
           />
-          <small>
+          <small id="report-source-url-hint">
             Please link to LA28, the IOC, an international federation, an NOC, or a national federation where possible.
           </small>
+          {errors.sourceUrl ? (
+            <span className="field-error" id="report-source-url-error">
+              {errors.sourceUrl}
+            </span>
+          ) : null}
         </label>
         <label>
           <span>What should we check?</span>
           <textarea
+            ref={detailsRef}
             value={report.details}
             onChange={(event) => update({ details: event.target.value })}
-            minLength={20}
-            maxLength={3000}
             required
+            aria-invalid={errors.details ? true : undefined}
+            aria-describedby={errors.details ? 'report-details-hint report-details-error' : 'report-details-hint'}
             placeholder="For example: Country, athlete or team, event, and what the official source confirms."
           />
+          <small id="report-details-hint">Between 20 and 3000 characters.</small>
+          {errors.details ? (
+            <span className="field-error" id="report-details-error">
+              {errors.details}
+            </span>
+          ) : null}
         </label>
         <label className="report-form__honeypot" aria-hidden="true">
           <span>Leave this empty</span>
@@ -159,9 +236,14 @@ export default function ReportUpdateForm({ countries = [], scheduleEntries = [] 
           <p>Your details are only used to review this report. Nothing is published automatically.</p>
         </div>
       </form>
-      {message ? (
+      {submitError ? (
+        <p className="timezone-note report-form__alert" role="alert">
+          {submitError}
+        </p>
+      ) : null}
+      {successMessage ? (
         <p className="timezone-note" role="status">
-          {message}
+          {successMessage}
         </p>
       ) : null}
     </section>

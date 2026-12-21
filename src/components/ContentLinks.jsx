@@ -4,7 +4,7 @@ import { trackEvent, trackOutboundClick } from '../lib/analytics.js';
 import { getShareUrl, sharePage } from '../lib/share.js';
 import { formatUpdatedLabel } from '../lib/format.js';
 
-export function SourceLink({ href, children = 'Source', context = {}, className = '' }) {
+export function SourceLink({ href, children = 'Source', context = {}, className = '', ...rest }) {
   if (!href || !/^https?:\/\//i.test(String(href))) {
     return null;
   }
@@ -15,6 +15,7 @@ export function SourceLink({ href, children = 'Source', context = {}, className 
       className={className}
       target="_blank"
       rel="noreferrer"
+      {...rest}
       onClick={() => trackOutboundClick('source_click', href, context)}
     >
       {children}
@@ -22,11 +23,27 @@ export function SourceLink({ href, children = 'Source', context = {}, className 
   );
 }
 
-export function ShareButton({ title, text, path, context = {}, className = 'text-button', children = 'Share' }) {
+export function ShareButton({
+  title,
+  text,
+  path,
+  context = {},
+  className = 'text-button',
+  children = 'Share',
+  ...rest
+}) {
   const [feedback, setFeedback] = useState('');
 
   async function handleShare() {
-    const result = await sharePage({ title, text, url: getShareUrl(path) });
+    setFeedback('');
+
+    let result;
+    try {
+      result = await sharePage({ title, text, url: getShareUrl(path) });
+    } catch (error) {
+      setFeedback('Sharing failed. Copy the link from the address bar instead.');
+      return;
+    }
 
     if (result.status === 'shared') {
       trackEvent('page_share', { ...context, method: result.method });
@@ -36,21 +53,18 @@ export function ShareButton({ title, text, path, context = {}, className = 'text
     }
 
     if (result.status === 'unavailable') {
-      setFeedback('Sharing is unavailable');
-      window.setTimeout(() => setFeedback(''), 2200);
+      setFeedback('Sharing is unavailable in this browser. Copy the link from the address bar instead.');
     }
   }
 
   return (
     <span className="share-control">
-      <button type="button" className={className} onClick={handleShare}>
+      <button type="button" className={className} {...rest} onClick={handleShare}>
         {children}
       </button>
-      {feedback ? (
-        <span className="share-feedback" aria-live="polite">
-          {feedback}
-        </span>
-      ) : null}
+      <span className="share-feedback" role="status">
+        {feedback}
+      </span>
     </span>
   );
 }

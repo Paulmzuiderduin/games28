@@ -19,13 +19,13 @@ export default function SportsView({ sports }) {
           <p className="eyebrow">Sports</p>
           <h1>Find your sport</h1>
         </div>
-        <span className="status-pill">{formatCount(sports.length)} sports</span>
+        <span className="status-pill">{formatCount(sports.length)} sport categories</span>
       </div>
       <p className="section-intro section-intro--flush">
         Open a sport page for its schedule, local session times, and confirmed qualification records.
       </p>
       <label className="search-field sport-directory-search">
-        <span>Search sports</span>
+        <span>Search sport categories</span>
         <input
           type="search"
           value={query}
@@ -33,6 +33,9 @@ export default function SportsView({ sports }) {
           onChange={(event) => setQuery(event.target.value)}
         />
       </label>
+      <p className="supporting-copy" role="status" aria-live="polite" aria-atomic="true">
+        {formatCount(filteredSports.length)} of {formatCount(sports.length)} sport categories shown
+      </p>
       {filteredSports.length ? (
         <div className="sport-directory-grid">
           {filteredSports.map((sport) => (
@@ -56,7 +59,12 @@ export default function SportsView({ sports }) {
           ))}
         </div>
       ) : (
-        <EmptyState compact title="No matching sports" description="Try a broader sport name." />
+        <EmptyState
+          compact
+          titleTag="h2"
+          title="No matching sport categories"
+          description="Try a broader sport or category name."
+        />
       )}
     </section>
   );

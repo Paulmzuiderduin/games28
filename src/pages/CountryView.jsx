@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useId, useMemo } from 'react';
 import AppLink from '../components/AppLink.jsx';
 import CountryFlag from '../components/CountryFlag.jsx';
 import SportIcon from '../components/SportIcon.jsx';
@@ -29,6 +29,9 @@ function compactQuotaSelection(card) {
 export default function CountryView({ runtime, dashboard, favoriteCountries, onToggleFavorite, onCalendarExport }) {
   const hasQualificationData = dashboard.athleteCards.length > 0;
   const hasConfirmedSessions = dashboard.confirmedSessions.length > 0;
+  const isFavorite = favoriteCountries.includes(dashboard.country.noc);
+  const canExportSessions = getExportableEntries(dashboard.confirmedSessions).length > 0;
+  const exportNoteId = useId();
   const qualificationOverview = useMemo(
     () => buildCountryQualificationOverview(runtime, dashboard.quotaPlaces),
     [runtime, dashboard.quotaPlaces]
@@ -59,15 +62,21 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
           <div className="country-page__actions">
             <button
               type="button"
-              className={`button-secondary ${favoriteCountries.includes(dashboard.country.noc) ? 'active' : ''}`}
+              className={`button-secondary ${isFavorite ? 'active' : ''}`}
+              aria-pressed={isFavorite}
+              aria-label={
+                isFavorite ? `Saved country: ${dashboard.country.name}` : `Save country: ${dashboard.country.name}`
+              }
               onClick={() => onToggleFavorite(dashboard.country.noc)}
             >
-              {favoriteCountries.includes(dashboard.country.noc) ? 'Saved country' : 'Save country'}
+              {isFavorite ? 'Saved country' : 'Save country'}
             </button>
             <button
               type="button"
               className="button-primary"
-              disabled={!getExportableEntries(dashboard.confirmedSessions).length}
+              disabled={!canExportSessions}
+              aria-describedby={canExportSessions ? undefined : exportNoteId}
+              aria-label={`Export confirmed sessions for ${dashboard.country.name}`}
               onClick={() =>
                 onCalendarExport(
                   dashboard.confirmedSessions,
@@ -82,6 +91,11 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
             >
               Export confirmed sessions
             </button>
+            {!canExportSessions ? (
+              <p className="control-note" id={exportNoteId}>
+                No confirmed session times yet, so there is nothing to export to a calendar.
+              </p>
+            ) : null}
           </div>
         </div>
         <p className="country-page__intro">
@@ -95,6 +109,7 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
               text={`Follow ${dashboard.country.name}'s LA 2028 qualification updates and schedule in your local time.`}
               path={`/countries/${dashboard.country.noc}`}
               context={{ entityType: 'country', noc: dashboard.country.noc }}
+              aria-label={`Share dashboard for ${dashboard.country.name}`}
             >
               Share dashboard
             </ShareButton>
@@ -130,7 +145,8 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
                   ? `quota ${dashboard.stats.quotaCount === 1 ? 'place' : 'places'}`
                   : `named ${dashboard.stats.namedAthleteCount === 1 ? 'entry' : 'entries'}`}
                 {' · '}
-                {formatCount(qualificationSportCount)} {qualificationSportCount === 1 ? 'sport' : 'sports'}
+                {formatCount(qualificationSportCount)}{' '}
+                {qualificationSportCount === 1 ? 'sport category' : 'sport categories'}
               </span>
             </div>
           ) : null}
@@ -246,7 +262,7 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
           </section>
         </div>
 
-        <aside className="country-page__aside">
+        <div className="country-page__aside">
           <section className="country-section country-section--status">
             <div className="country-section__heading">
               <div className="country-section__title">
@@ -378,7 +394,7 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
                   <article key={change.id} className="change-card">
                     <div>
                       <p className="eyebrow">{formatChangeEntityLabel(change)}</p>
-                      <h3>{change.summary}</h3>
+                      <h3 className="change-card__title">{change.summary}</h3>
                       <p>
                         {change.changeType} · {formatUpdatedLabel(change.changedAt)}
                       </p>
@@ -395,7 +411,7 @@ export default function CountryView({ runtime, dashboard, favoriteCountries, onT
               />
             )}
           </section>
-        </aside>
+        </div>
       </div>
     </section>
   );

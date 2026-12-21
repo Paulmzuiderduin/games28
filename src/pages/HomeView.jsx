@@ -42,6 +42,8 @@ export default function HomeView({
     countryFilters.searchText || countryFilters.favoriteOnly ? countries.slice(0, 6) : featuredCountries;
   const isSearchingCountries = Boolean(countryFilters.searchText || countryFilters.favoriteOnly);
   useCountrySearchNoResults(countryFilters.searchText, countries.length, 'home');
+  const visibleScheduleEntries = scheduleEntries.slice(0, 8);
+  const canExportVisibleSchedule = getExportableEntries(visibleScheduleEntries).length > 0;
 
   return (
     <>
@@ -63,7 +65,7 @@ export default function HomeView({
             />
           </label>
         </section>
-        <aside className="home-discovery" aria-live={isSearchingCountries ? 'polite' : undefined}>
+        <aside className="home-discovery">
           <div className="section-heading section-heading--flush">
             <div>
               <p className="eyebrow">{isSearchingCountries ? 'Search results' : 'Popular dashboards'}</p>
@@ -75,6 +77,11 @@ export default function HomeView({
               </AppLink>
             ) : null}
           </div>
+          <p className="supporting-copy" role="status" aria-live="polite" aria-atomic="true">
+            {isSearchingCountries
+              ? `${displayCountries.length} matching ${displayCountries.length === 1 ? 'country' : 'countries'} shown`
+              : `${featuredCountries.length} popular dashboards`}
+          </p>
           {displayCountries.length ? (
             <div className="featured-country-list">
               {displayCountries.map((country) => (
@@ -148,12 +155,15 @@ export default function HomeView({
               type="button"
               className="button-secondary"
               onClick={() =>
-                onCalendarExport(scheduleEntries.slice(0, 8), 'games28-schedule', 'calendar_export_visible', {
+                onCalendarExport(visibleScheduleEntries, 'games28-schedule', 'calendar_export_visible', {
                   route: 'home',
-                  count: scheduleEntries.slice(0, 8).length
+                  count: visibleScheduleEntries.length
                 })
               }
-              disabled={!getExportableEntries(scheduleEntries.slice(0, 8)).length}
+              disabled={!canExportVisibleSchedule}
+              title={
+                !canExportVisibleSchedule ? 'Available when a visible session has a confirmed start time.' : undefined
+              }
             >
               Export visible sessions
             </button>
@@ -167,7 +177,7 @@ export default function HomeView({
         />
         {scheduleEntries.length ? (
           <div className="schedule-grid">
-            {scheduleEntries.slice(0, 8).map((entry) => (
+            {visibleScheduleEntries.map((entry) => (
               <ScheduleCard key={entry.id} entry={entry} onCalendarExport={onCalendarExport} />
             ))}
           </div>

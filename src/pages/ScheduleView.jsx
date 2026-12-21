@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
 import AppLink from '../components/AppLink.jsx';
+import usePersistentVisibleCount from '../hooks/usePersistentVisibleCount.js';
 import EmptyState from '../components/EmptyState.jsx';
 import { TrustLine } from '../components/ContentLinks.jsx';
 import FilterBar from '../components/FilterBar.jsx';
@@ -17,15 +17,13 @@ export default function ScheduleView({
   scheduleOptions,
   onCalendarExport
 }) {
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
-
-  useEffect(() => {
-    setVisibleCount(PAGE_SIZE);
-  }, [scheduleFilters.sport, scheduleFilters.dayKey, scheduleFilters.searchText]);
+  const resetKey = `${scheduleFilters.sport}|${scheduleFilters.dayKey}|${scheduleFilters.searchText}`;
+  const [visibleCount, setVisibleCount] = usePersistentVisibleCount('games28ScheduleVisibleCount', PAGE_SIZE, resetKey);
 
   const visibleEntries = scheduleEntries.slice(0, visibleCount);
   const hasHiddenEntries = visibleEntries.length < scheduleEntries.length;
   const sessionCount = countUniqueSessions(scheduleEntries);
+  const exportableEntries = getExportableEntries(scheduleEntries);
 
   return (
     <section className="page-section">
@@ -35,7 +33,7 @@ export default function ScheduleView({
           <h1>Competition schedule</h1>
         </div>
         <div className="heading-meta">
-          <span className="status-pill">
+          <span className="status-pill" role="status" aria-live="polite" aria-atomic="true">
             {sessionCount} session{sessionCount === 1 ? '' : 's'} · {scheduleEntries.length} event
             {scheduleEntries.length === 1 ? '' : 's'}
           </span>
@@ -51,7 +49,10 @@ export default function ScheduleView({
                 count: scheduleEntries.length
               })
             }
-            disabled={!getExportableEntries(scheduleEntries).length}
+            disabled={!exportableEntries.length}
+            title={
+              !exportableEntries.length ? 'Available when a filtered session has a confirmed start time.' : undefined
+            }
           >
             Export filtered schedule
           </button>
@@ -68,7 +69,7 @@ export default function ScheduleView({
         <>
           <div className="schedule-grid">
             {visibleEntries.map((entry) => (
-              <ScheduleCard key={entry.id} entry={entry} onCalendarExport={onCalendarExport} />
+              <ScheduleCard key={entry.id} entry={entry} onCalendarExport={onCalendarExport} titleTag="h2" />
             ))}
           </div>
           {hasHiddenEntries ? (
@@ -87,7 +88,7 @@ export default function ScheduleView({
           ) : null}
         </>
       ) : (
-        <EmptyState title="No schedule results" description="No sessions match those filters yet." />
+        <EmptyState titleTag="h2" title="No schedule results" description="No sessions match those filters yet." />
       )}
     </section>
   );

@@ -14,19 +14,24 @@ export default function CountryDirectory({ countries, athleteCards, favorites, o
     <div className="country-grid">
       {countries.map((country) => {
         const count = qualificationCountByNoc.get(country.noc) || 0;
+        const isFavorite = favorites.includes(country.noc);
         return (
           <article key={country.noc} className="country-card">
             <div className="country-card-top">
               <div className="country-card-identity">
                 <CountryFlag country={country} size="md" />
-                <h3>{country.name}</h3>
+                <h2 className="country-card__title">{country.name}</h2>
               </div>
               <button
                 type="button"
-                className={`favorite-toggle ${favorites.includes(country.noc) ? 'active' : ''}`}
+                className={`favorite-toggle ${isFavorite ? 'active' : ''}`}
+                aria-pressed={isFavorite}
+                aria-label={
+                  isFavorite ? `Remove ${country.name} from saved countries` : `Save ${country.name} to saved countries`
+                }
                 onClick={() => onToggleFavorite(country.noc)}
               >
-                {favorites.includes(country.noc) ? 'Saved' : 'Save'}
+                {isFavorite ? 'Saved' : 'Save'}
               </button>
             </div>
             <p>

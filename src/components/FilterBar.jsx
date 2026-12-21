@@ -13,7 +13,7 @@ export default function FilterBar({ filters, options, onChange, searchPlaceholde
         <label>
           <span>Sport</span>
           <select value={filters.sport} onChange={(event) => onChange({ ...filters, sport: event.target.value })}>
-            <option value="all">All sports</option>
+            <option value="all">All sport categories</option>
             {options.sportOptions.map((sport) => (
               <option key={sport} value={sport}>
                 {sport}
