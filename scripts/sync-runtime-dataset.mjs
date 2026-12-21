@@ -57,6 +57,8 @@ async function main() {
     qualificationRecordCount: runtime.meta.qualificationRecordCount,
     qualificationReviewCount: runtime.meta.qualificationReviewCount,
     qualificationAutoRecordCount: runtime.meta.qualificationAutoRecordCount,
+    qualificationTrackerCandidateCount: runtime.meta.qualificationTrackerCandidateCount || 0,
+    qualificationTrackerDuplicateCount: runtime.meta.qualificationTrackerDuplicateCount || 0,
     qualificationSourceScanCount: runtime.meta.qualificationSourceScanCount,
     qualificationReferenceSourceCount: runtime.meta.qualificationReferenceSourceCount,
     iocQualificationRules: runtime.meta.iocQualificationRules,

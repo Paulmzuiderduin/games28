@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { normalizeQualificationRecords } from './qualification-records.mjs';
+import { parseFeiQuotaTracker, parseIssfQuotaTracker } from './tracker-parsers.mjs';
 
 const MAX_SOURCE_BYTES = 2 * 1024 * 1024;
 const DEFAULT_FETCH_CONCURRENCY = 6;
@@ -206,10 +207,10 @@ function safeFetchError(error) {
   return typeof code === 'string' && /^[A-Z0-9_]+$/.test(code) ? `${message} (${code})` : message;
 }
 
-async function readLimitedText(response, maxBytes) {
+async function readLimitedBuffer(response, maxBytes) {
   if (!response.body?.getReader) {
-    const text = await response.text();
-    return { body: text.slice(0, maxBytes), truncated: text.length > maxBytes };
+    const buffer = Buffer.from(await response.arrayBuffer());
+    return { buffer: buffer.subarray(0, maxBytes), truncated: buffer.length > maxBytes };
   }
 
   const reader = response.body.getReader();
@@ -233,7 +234,7 @@ async function readLimitedText(response, maxBytes) {
   } finally {
     reader.releaseLock?.();
   }
-  return { body: Buffer.concat(chunks.map((chunk) => Buffer.from(chunk))).toString('utf8'), truncated };
+  return { buffer: Buffer.concat(chunks.map((chunk) => Buffer.from(chunk))), truncated };
 }
 
 async function fetchSource(source, fetchImpl, { attempts, retryDelayMs }) {
@@ -254,14 +255,16 @@ async function fetchSource(source, fetchImpl, { attempts, retryDelayMs }) {
         continue;
       }
       const contentType = response.headers.get('content-type') || '';
-      const limited = await readLimitedText(response, MAX_SOURCE_BYTES);
+      const limited = await readLimitedBuffer(response, MAX_SOURCE_BYTES);
+      const isPdf = /pdf/i.test(contentType) || limited.buffer.subarray(0, 4).toString('ascii') === '%PDF';
       return {
         available: response.ok,
         httpStatus: response.status,
         resolvedUrl: response.url || source.url,
         contentType,
         lastModified: response.headers.get('last-modified') || null,
-        body: limited.body,
+        body: isPdf ? null : limited.buffer.toString('utf8'),
+        bytes: isPdf ? limited.buffer : null,
         truncated: limited.truncated
       };
     } catch (error) {
@@ -290,105 +293,6 @@ async function mapWithConcurrency(items, concurrency, transform) {
   return results;
 }
 
-function htmlLinks(body, baseUrl) {
-  const anchors = String(body || '').match(/<a\b[\s\S]*?<\/a>/gi) || [];
-  return anchors.flatMap((anchor) => {
-    const href = anchor.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2];
-    if (!href) return [];
-    try {
-      return [{ url: new URL(href, baseUrl).toString(), label: stripHtml(anchor) }];
-    } catch {
-      return [];
-    }
-  });
-}
-
-function extractPublishedAt(body, fallback = null) {
-  const html = String(body || '');
-  const candidates = [
-    html.match(/<time\b[^>]*\bdatetime\s*=\s*(["'])(.*?)\1/i)?.[2],
-    html.match(
-      /<meta\b[^>]*(?:property|name)\s*=\s*(["'])(?:article:published_time|datePublished)\1[^>]*\bcontent\s*=\s*(["'])(.*?)\2/i
-    )?.[3],
-    html.match(/"datePublished"\s*:\s*"([^"]+)"/i)?.[1],
-    fallback
-  ];
-  return candidates.find((value) => isIsoDate(value)) || null;
-}
-
-function issfQuotaTrackerUrl(body, baseUrl) {
-  return (
-    htmlLinks(body, baseUrl).find(({ label, url }) => {
-      const description = `${label} ${url}`.toLowerCase();
-      return description.includes('quota') && (description.includes('nation') || description.includes('country'));
-    })?.url || null
-  );
-}
-
-async function recordsFromIssfQuotaTracker(
-  source,
-  sourceResult,
-  knownNocs,
-  nocByCountryName,
-  checkedAt,
-  fetchImpl,
-  fetchOptions
-) {
-  let tracker = sourceResult;
-  const trackerUrl = issfQuotaTrackerUrl(sourceResult.body, sourceResult.resolvedUrl);
-  if (trackerUrl && trackerUrl !== sourceResult.resolvedUrl) {
-    tracker = await fetchSource({ ...source, url: trackerUrl }, fetchImpl, fetchOptions);
-  }
-
-  // The ISSF page has also hosted previous Olympic cycles. Never carry those
-  // quota places into LA28 just because the table shape matches.
-  if (
-    !tracker.available ||
-    tracker.truncated ||
-    !sameOrigin(source.url, tracker.resolvedUrl) ||
-    !/\b(?:la\s*28|los angeles\s*2028)\b/i.test(stripHtml(tracker.body)) ||
-    /\b(?:paris\s*2024|tokyo\s*2020|projection|projected|ranking)\b/i.test(stripHtml(tracker.body))
-  ) {
-    return {
-      records: [],
-      adapter: { name: 'issf_quota_tracker', resolvedUrl: tracker.resolvedUrl, rowCount: 0, eligible: false }
-    };
-  }
-
-  const publishedAt = extractPublishedAt(tracker.body, source.sourcePublishedAt);
-  const rows = detectRows(tracker.body, tracker.contentType);
-  const records = rows
-    .map((row, index) =>
-      recordFromRow(
-        {
-          ...row,
-          Status: findValue(row, HEADER_ALIASES.state) || 'Allocated',
-          'Qualification date': findValue(row, HEADER_ALIASES.sourcePublishedAt) || publishedAt
-        },
-        source,
-        knownNocs,
-        nocByCountryName,
-        checkedAt,
-        index,
-        {
-          sourceUrl: tracker.resolvedUrl,
-          sourcePublishedAt: publishedAt
-        }
-      )
-    )
-    .filter(Boolean);
-
-  return {
-    records: rows.length > 0 && records.length === rows.length ? records : [],
-    adapter: {
-      name: 'issf_quota_tracker',
-      resolvedUrl: tracker.resolvedUrl,
-      rowCount: rows.length,
-      eligible: rows.length > 0 && records.length === rows.length
-    }
-  };
-}
-
 function sameOrigin(expected, actual) {
   try {
     return new URL(expected).origin === new URL(actual).origin;
@@ -397,32 +301,29 @@ function sameOrigin(expected, actual) {
   }
 }
 
-async function recordsFromAdapter(
-  source,
-  sourceResult,
-  knownNocs,
-  nocByCountryName,
-  checkedAt,
-  fetchImpl,
-  fetchOptions
-) {
-  const rejected = { records: [], adapter: { name: source.adapter || 'unconfigured', eligible: false, rowCount: 0 } };
+async function recordsFromAdapter(source, sourceResult, knownNocs, nocByCountryName, checkedAt) {
+  const rejected = {
+    records: [],
+    reviewCandidates: [],
+    adapter: { name: source.adapter || 'unconfigured', eligible: false, rowCount: 0 }
+  };
   if (
     !['ioc', 'if', 'noc', 'national_federation'].includes(source.sourceTier) ||
     sourceResult.truncated ||
     !sameOrigin(source.url, sourceResult.resolvedUrl)
   )
     return rejected;
-  if (source.adapter === 'issf_quota_tracker') {
-    return recordsFromIssfQuotaTracker(
+  if (['issf_quota_tracker', 'fei_quota_tracker_pdf'].includes(source.adapter)) {
+    if (source.status !== 'structured_live') return rejected;
+    const options = {
       source,
-      sourceResult,
       knownNocs,
-      nocByCountryName,
       checkedAt,
-      fetchImpl,
-      fetchOptions
-    );
+      resolvedUrl: sourceResult.resolvedUrl
+    };
+    return source.adapter === 'issf_quota_tracker'
+      ? parseIssfQuotaTracker({ ...options, body: sourceResult.body })
+      : parseFeiQuotaTracker({ ...options, bytes: sourceResult.bytes });
   }
   // Generic tables on rules/news/rankings pages are not allocation feeds. This
   // adapter must be opted into for a vetted endpoint, with edition per record.
@@ -437,7 +338,11 @@ async function recordsFromAdapter(
     })
     .filter(Boolean);
   const eligible = rows.length > 0 && records.length === rows.length;
-  return { records: eligible ? records : [], adapter: { name: source.adapter, rowCount: rows.length, eligible } };
+  return {
+    records: eligible ? records : [],
+    reviewCandidates: [],
+    adapter: { name: source.adapter, rowCount: rows.length, eligible }
+  };
 }
 
 function sentenceAround(textValue, term) {
@@ -559,12 +464,16 @@ export async function ingestQualificationSources({
     try {
       const result = await fetchSource(source, fetchImpl, fetchOptions);
       const extracted = result.available
-        ? await recordsFromAdapter(source, result, knownNocs, nocByCountryName, checkedAt, fetchImpl, fetchOptions)
-        : { records: [], adapter: null };
+        ? await recordsFromAdapter(source, result, knownNocs, nocByCountryName, checkedAt)
+        : { records: [], reviewCandidates: [], adapter: null };
       const validated = normalizeQualificationRecords(extracted.records, [source]);
       if (validated.rejected.length) {
         extracted.records = [];
-        if (extracted.adapter) extracted.adapter.eligible = false;
+        extracted.reviewCandidates = [];
+        if (extracted.adapter) {
+          extracted.adapter.eligible = false;
+          extracted.adapter.validationErrors = validated.rejected;
+        }
       }
       const records = extracted.records;
       const candidateEvidenceEligible =
@@ -576,7 +485,11 @@ export async function ingestQualificationSources({
         candidateEvidenceEligible && !configuredCandidates.length
           ? genericReviewCandidate(source, result.body, checkedAt)
           : null;
-      const reviewCandidates = [...configuredCandidates, genericCandidate].filter(Boolean);
+      const reviewCandidates = [
+        ...(extracted.reviewCandidates || []),
+        ...configuredCandidates,
+        genericCandidate
+      ].filter(Boolean);
       return {
         sourceCheck: {
           ...source,
@@ -584,7 +497,9 @@ export async function ingestQualificationSources({
           available: result.available,
           checkStatus: result.available ? 'available' : 'failed',
           httpStatus: result.httpStatus,
-          resolvedUrl: result.resolvedUrl
+          resolvedUrl: result.resolvedUrl,
+          dataValidated: extracted.adapter?.eligible === true,
+          tracker: extracted.adapter ? { ...extracted.adapter, structuredRecordCount: records.length } : null
         },
         records,
         reviewCandidates,

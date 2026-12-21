@@ -125,3 +125,32 @@ test('a reference-only source is neutral rather than a false health failure', ()
   assert.equal(result[0].lastSuccessfulAt, '2028-01-01');
   assert.equal(result[0].healthCheckFailedAt, null);
 });
+
+test('HTTP 200 without validated tracker data is not a successful structured-live check', () => {
+  const result = preserveQualificationSourceHealth(
+    [
+      {
+        id: 'if-shooting',
+        status: 'structured_live',
+        available: true,
+        dataValidated: false,
+        checkedAt: '2028-01-03',
+        httpStatus: 200
+      }
+    ],
+    [
+      {
+        id: 'if-shooting',
+        status: 'structured_live',
+        available: true,
+        dataValidated: false,
+        checkedAt: '2028-01-02',
+        httpStatus: 200
+      }
+    ]
+  );
+
+  assert.equal(result[0].available, true);
+  assert.equal(result[0].lastSuccessfulAt, null);
+  assert.equal(result[0].healthCheckFailedAt, '2028-01-03');
+});

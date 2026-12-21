@@ -224,6 +224,19 @@ test('only removes an approved review after Supabase explicitly changes its stat
   );
 });
 
+test('does not duplicate an approval that the current review queue rebuilds', () => {
+  const approved = record({
+    id: 'approved-candidate-1',
+    reviewCandidateId: 'candidate-1',
+    sourceRecordType: 'review_approved'
+  });
+  const previousRuntime = { qualificationHistory: [approved] };
+  const currentQueue = [{ id: 'candidate-1', resolution: 'approved', record: approved }];
+
+  assert.deepEqual(retainedApprovedRecords(previousRuntime, { available: false }, currentQueue), []);
+  assert.deepEqual(retainedApprovedRecords(previousRuntime, { available: false }), [approved]);
+});
+
 test('rejects predictions, untrusted sources, and undated records', () => {
   const result = normalizeQualificationRecords(
     [

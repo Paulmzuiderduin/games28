@@ -46,6 +46,8 @@ export const runtimeFallback = {
     qualificationRejectedCount: 0,
     qualificationReviewCount: 0,
     qualificationAutoRecordCount: 0,
+    qualificationTrackerCandidateCount: 0,
+    qualificationTrackerDuplicateCount: 0,
     qualificationSourceScanCount: 0,
     qualificationPolicy: 'confirmation_only',
     iocQualificationRules: {

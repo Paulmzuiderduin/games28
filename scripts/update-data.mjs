@@ -24,6 +24,7 @@ import { buildCountrySelectionRegistry, toCountrySelectionSources } from './coun
 import { ingestQualificationSources } from './qualification-ingestion.mjs';
 import { buildIocQualificationRulesIndex } from './ioc-qualification-documents.mjs';
 import { applyEntryLists } from './schedule-entry-lists.mjs';
+import { dedupeReviewQueue, reconcileConfirmedTrackerRecords } from './tracker-reconciliation.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, '..');
@@ -144,8 +145,19 @@ function reviewCandidateIdFor(record) {
   return String(record?.id || '').startsWith('approved-') ? record.id.slice('approved-'.length) : null;
 }
 
-export function retainedApprovedRecords(previousRuntime, reviewResult) {
-  const previous = approvedRecordsFromRuntime(previousRuntime);
+export function retainedApprovedRecords(previousRuntime, reviewResult, currentReviewQueue = []) {
+  const rebuiltCandidateIds = new Set(
+    currentReviewQueue
+      .filter((entry) => entry?.resolution === 'approved')
+      .map((entry) => entry.id)
+      .filter(Boolean)
+  );
+  const previous = approvedRecordsFromRuntime(previousRuntime).filter((record) => {
+    const reviewCandidateId = reviewCandidateIdFor(record);
+    // The current queue rebuilds this approval. Retaining the old history copy
+    // as a direct record as well would duplicate it on every offline refresh.
+    return !reviewCandidateId || !rebuiltCandidateIds.has(reviewCandidateId);
+  });
   if (!reviewResult?.available) return previous;
   const statusesById = reviewResult.statusesById || {};
   return previous.filter((record) => {
@@ -170,12 +182,16 @@ export function preserveQualificationSourceHealth(currentChecks, previousSources
         healthCheckFailedAt: null
       };
     }
+    const requiresValidatedData = ['structured_live', 'final_entries_live'].includes(source.status);
+    const healthy = source.available === true && (!requiresValidatedData || source.dataValidated === true);
+    const previouslyHealthy =
+      previous?.available === true && (!requiresValidatedData || previous?.dataValidated === true);
     return {
       ...source,
-      lastSuccessfulAt: source.available
+      lastSuccessfulAt: healthy
         ? source.checkedAt
-        : previous?.lastSuccessfulAt || (previous?.available ? previous.checkedAt : null),
-      healthCheckFailedAt: source.available ? null : source.checkedAt
+        : previous?.lastSuccessfulAt || (previouslyHealthy ? previous.checkedAt : null),
+      healthCheckFailedAt: healthy ? null : source.checkedAt
     };
   });
 }
@@ -696,21 +712,57 @@ async function main() {
     previousRuntime?.meta?.qualificationSources
   );
   const manualReviewQueue = qualificationInput.reviewQueue || [];
-  const manualReviewIds = new Set(manualReviewQueue.map((entry) => entry.id).filter(Boolean));
   const approvedReviewQueue = approvedReviewResult.entries;
-  const retainedRecords = retainedApprovedRecords(previousRuntime, approvedReviewResult);
+  const retainedRecords = retainedApprovedRecords(previousRuntime, approvedReviewResult, [
+    ...manualReviewQueue,
+    ...approvedReviewQueue
+  ]);
+  const confirmedTrackerSourceIds = new Set(
+    qualificationSources
+      .filter((source) => ['structured_live', 'final_entries_live'].includes(source.status))
+      .map((source) => source.id)
+  );
+  const confirmedTrackerRecords = ingestion.structuredRecords.filter((record) =>
+    confirmedTrackerSourceIds.has(record.sourceId)
+  );
+  const otherStructuredRecords = ingestion.structuredRecords.filter(
+    (record) => !confirmedTrackerSourceIds.has(record.sourceId)
+  );
+  const existingConfirmedRecords = [
+    ...(qualificationInput.structuredRecords || []),
+    ...(qualificationInput.records || []),
+    ...manualReviewQueue
+      .filter((entry) => entry.resolution === 'approved')
+      .map((entry) => entry.record)
+      .filter(Boolean),
+    ...retainedRecords,
+    ...approvedReviewQueue.map((entry) => entry.record).filter(Boolean)
+  ].filter((record) => !String(record.id || '').startsWith('auto-'));
+  const reconciliation = reconcileConfirmedTrackerRecords({
+    records: confirmedTrackerRecords,
+    existingRecords: existingConfirmedRecords,
+    sources: qualificationSources,
+    checkedAt
+  });
+  const reviewQueue = dedupeReviewQueue([
+    ...manualReviewQueue,
+    ...approvedReviewQueue,
+    ...ingestion.reviewQueue,
+    ...reconciliation.reviewQueue
+  ]);
   const qualificationResult = buildQualificationPipeline(
     {
-      structuredRecords: [...(qualificationInput.structuredRecords || []), ...ingestion.structuredRecords],
+      structuredRecords: [
+        ...(qualificationInput.structuredRecords || []),
+        ...otherStructuredRecords,
+        ...reconciliation.records
+      ],
       records: [...(qualificationInput.records || []), ...retainedRecords],
-      reviewQueue: [
-        ...manualReviewQueue,
-        ...approvedReviewQueue,
-        ...ingestion.reviewQueue.filter((entry) => !manualReviewIds.has(entry.id))
-      ]
+      reviewQueue
     },
     qualificationSources
   );
+  const qualificationRejected = [...qualificationResult.rejected, ...reconciliation.rejected];
   const qualificationRecords = qualificationResult.activeRecords;
   const athleteCards = toQualificationCards(qualificationRecords, qualificationResult.history);
 
@@ -800,10 +852,13 @@ async function main() {
         fetchedApprovedCount: approvedReviewQueue.length,
         retainedApprovedCount: retainedRecords.length
       },
-      qualificationRejectedCount: qualificationResult.rejected.length,
+      qualificationRejectedCount: qualificationRejected.length,
       qualificationReviewCount: qualificationResult.reviewQueue.filter((entry) => entry.resolution === 'pending')
         .length,
-      qualificationAutoRecordCount: ingestion.structuredRecords.length,
+      qualificationAutoRecordCount: qualificationRecords.filter((record) => String(record.id).startsWith('auto-'))
+        .length,
+      qualificationTrackerCandidateCount: reconciliation.stats.input,
+      qualificationTrackerDuplicateCount: reconciliation.duplicates.length,
       qualificationSourceScanCount: ingestion.scans.filter((scan) => scan.format !== 'reference_only').length,
       qualificationReferenceSourceCount: ingestion.scans.filter((scan) => scan.format === 'reference_only').length,
       qualificationPolicy: 'confirmation_only',
@@ -844,7 +899,11 @@ async function main() {
         httpStatus: source.httpStatus,
         resolvedUrl: source.resolvedUrl,
         lastSuccessfulAt: source.lastSuccessfulAt,
-        healthCheckFailedAt: source.healthCheckFailedAt
+        healthCheckFailedAt: source.healthCheckFailedAt,
+        checkError: source.checkError || null,
+        adapter: source.tracker?.name || null,
+        dataValidated: source.dataValidated ?? null,
+        tracker: source.tracker || null
       })),
       refreshCadence: 'Daily',
       scheduleAuthority: publication.scheduleAuthority,
@@ -895,8 +954,8 @@ async function main() {
       checkedAt,
       scans: ingestion.scans,
       structuredRecords: ingestion.structuredRecords,
-      reviewQueue: ingestion.reviewQueue,
-      rejected: qualificationResult.rejected
+      reviewQueue: dedupeReviewQueue([...ingestion.reviewQueue, ...reconciliation.reviewQueue]),
+      rejected: qualificationRejected
     })
   ]);
 

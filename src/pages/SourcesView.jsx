@@ -15,7 +15,14 @@ export default function SourcesView({ runtime }) {
   const countrySelectionCoverage = runtime.meta.countrySelectionCoverage || {};
   const iocQualificationRules = runtime.meta.iocQualificationRules || {};
   const qualificationSources = runtime.meta.qualificationSources || [];
-  const activeQualificationSources = qualificationSources.filter((source) => source.status !== 'watching');
+  const confirmedTrackerSources = qualificationSources.filter((source) =>
+    ['structured_live', 'final_entries_live'].includes(source.status)
+  );
+  const confirmedTrackerIds = new Set(confirmedTrackerSources.map((source) => source.id));
+  const activeQualificationSources = qualificationSources.filter(
+    (source) => source.status !== 'watching' && !confirmedTrackerIds.has(source.id)
+  );
+  const validatedTrackerCount = confirmedTrackerSources.filter((source) => source.dataValidated === true).length;
 
   return (
     <section className="page-section sources-page">
@@ -52,13 +59,13 @@ export default function SourcesView({ runtime }) {
           detail="Every IOC NOC has a source slot; unavailable endpoints stay explicitly unavailable."
         />
         <SummaryCard
-          label="Qualification monitoring"
-          value={`${runtime.meta.qualificationSourceScanCount || 0} automated source checks`}
-          detail={`${runtime.meta.qualificationReferenceSourceCount || 0} bot-blocked official pages are retained as manual references, not reported as failed checks. ${
-            runtime.meta.qualificationAutoRecordCount
-              ? `${runtime.meta.qualificationAutoRecordCount} structured records passed automatic validation.`
-              : 'Only complete official allocation tables publish automatically; prose stays in review.'
-          }`}
+          label="Confirmed quota trackers"
+          value={
+            confirmedTrackerSources.length
+              ? `${validatedTrackerCount}/${confirmedTrackerSources.length} validated`
+              : 'None configured'
+          }
+          detail={`${runtime.meta.qualificationTrackerCandidateCount || 0} official allocation rows read; ${runtime.meta.qualificationTrackerDuplicateCount || 0} exact duplicates skipped. ${runtime.meta.qualificationSourceScanCount || 0} automated source checks across qualification monitoring.`}
         />
       </div>
       <div className="source-list">
@@ -79,7 +86,97 @@ export default function SourcesView({ runtime }) {
           </article>
         ))}
       </div>
-      {qualificationSources.length ? (
+      {confirmedTrackerSources.length ? (
+        <div className="qualification-source-list confirmed-tracker-list">
+          <div className="section-heading compact">
+            <div>
+              <p className="eyebrow">Confirmed quota trackers</p>
+              <h2>Direct official allocation trackers</h2>
+            </div>
+          </div>
+          <p className="supporting-copy">
+            These federation trackers are parsed directly. Only explicit confirmed allocations are eligible; open
+            places, provisional rankings, and host places already covered by IOC evidence are excluded or deduplicated.
+          </p>
+          <div className="source-list">
+            {confirmedTrackerSources.map((source) => {
+              const tracker = source.tracker || {};
+              const validationLabel =
+                source.dataValidated === true
+                  ? 'Validated'
+                  : source.dataValidated === false
+                    ? 'Validation failed'
+                    : 'Not checked';
+              return (
+                <article key={source.id} className="source-card tracker-card">
+                  <div className="source-card-top">
+                    <span className={`tag ${source.dataValidated === true ? 'official' : 'secondary'}`}>
+                      {validationLabel}
+                    </span>
+                    <span className="source-updated">
+                      Checked {formatUpdatedLabel(source.checkedAt || runtime.checkedAt)}
+                    </span>
+                  </div>
+                  <h3 className="source-card__title">{source.label}</h3>
+                  <p>{source.governingBody}</p>
+                  <dl className="tracker-facts">
+                    <div>
+                      <dt>Version</dt>
+                      <dd>{tracker.sourcePublishedAt?.slice(0, 10) || 'Unknown'}</dd>
+                    </div>
+                    <div>
+                      <dt>Allocation rows</dt>
+                      <dd>{tracker.rowCount ?? 0}</dd>
+                    </div>
+                    <div>
+                      <dt>Validated records</dt>
+                      <dd>{tracker.structuredRecordCount ?? 0}</dd>
+                    </div>
+                    <div>
+                      <dt>Review rows</dt>
+                      <dd>{tracker.reviewRowCount ?? 0}</dd>
+                    </div>
+                    {Number.isInteger(tracker.openRowsExcluded) ? (
+                      <div>
+                        <dt>Open rows excluded</dt>
+                        <dd>{tracker.openRowsExcluded}</dd>
+                      </div>
+                    ) : null}
+                    {Number.isInteger(tracker.hostRowsExcluded) ? (
+                      <div>
+                        <dt>Host rows deduplicated</dt>
+                        <dd>{tracker.hostRowsExcluded}</dd>
+                      </div>
+                    ) : null}
+                  </dl>
+                  {source.dataValidated === true ? (
+                    <p className="tracker-validation tracker-validation--valid">
+                      Document structure and row totals passed validation. Exact duplicates never create another public
+                      quota card.
+                    </p>
+                  ) : (
+                    <p className="tracker-validation tracker-validation--invalid">
+                      No new rows from this response were published. The last validated evidence is retained.
+                      {tracker.reason || source.checkError ? ` ${tracker.reason || source.checkError}` : ''}
+                    </p>
+                  )}
+                  <div className="tracker-links">
+                    <SourceLink href={source.url} context={{ sourceId: source.id }}>
+                      Open official tracker
+                    </SourceLink>
+                    {source.rulesUrl && source.rulesUrl !== source.url ? (
+                      <SourceLink href={source.rulesUrl} context={{ sourceId: source.id }}>
+                        Qualification hub
+                      </SourceLink>
+                    ) : null}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      ) : null}
+      {activeQualificationSources.length ? (
         <div className="qualification-source-list">
           <div className="section-heading compact">
             <div>

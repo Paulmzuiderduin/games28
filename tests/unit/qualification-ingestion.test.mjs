@@ -181,29 +181,24 @@ test('preserves an unnamed team allocation without treating it as a selected ros
   assert.equal(record.teamName, null);
 });
 
-test('uses the ISSF quota tracker only when its table explicitly names LA28', async () => {
+test('does not follow links from an ISSF landing page instead of parsing the direct tracker', async () => {
+  const requestedUrls = [];
   const result = await ingestQualificationSources({
     sources: [{ ...source, id: 'if-shooting', sport: 'Shooting', adapter: 'issf_quota_tracker' }],
     countries,
     checkedAt: '2028-01-02T00:00:00.000Z',
     fetchImpl: async (url) => {
-      if (url === 'https://if.example.org/allocations') {
-        return response('<a href="/la28-quota-places">LA28 quota places by nation</a>');
-      }
-      return response(`
-        <time datetime="2028-01-01"></time><h1>LA28 Quota Places by Nation</h1>
-        <table><tr><th>Games</th><th>Event</th><th>NOC</th><th>Quota places</th></tr><tr><td>LA28</td><td>Mixed event</td><td>NED</td><td>2</td></tr></table>
-      `);
+      requestedUrls.push(url);
+      return response('<a href="/la28-quota-places">LA28 quota places by nation</a>');
     }
   });
 
-  assert.equal(result.structuredRecords.length, 1);
-  assert.equal(result.structuredRecords[0].noc, 'NED');
-  assert.equal(result.structuredRecords[0].state, 'allocated');
-  assert.equal(result.scans[0].adapter.eligible, true);
+  assert.deepEqual(requestedUrls, [source.url]);
+  assert.equal(result.structuredRecords.length, 0);
+  assert.equal(result.scans[0].adapter.eligible, false);
 });
 
-test('does not use a stale non-LA28 ISSF tracker even when its table looks valid', async () => {
+test('does not validate an ISSF table without grouped tracker rows and a version date', async () => {
   const result = await ingestQualificationSources({
     sources: [{ ...source, id: 'if-shooting', sport: 'Shooting', adapter: 'issf_quota_tracker' }],
     countries,

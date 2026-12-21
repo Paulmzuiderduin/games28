@@ -8,9 +8,38 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { qualificationSupersessionLinks } from '../../scripts/qualification-records.mjs';
 const run = promisify(execFile);
+const reviewedReplacements = {
+  'verified-research-arg-shooting-lima-2026': ['approved-if-shooting-3500db9fce80e896'],
+  'verified-research-mex-shooting-lima-2026': ['approved-if-shooting-eb9c4e506586ab63'],
+  'verified-research-usa-shooting-lima-2026-aggregate': [
+    'approved-if-shooting-55f74a092b0f375c',
+    'approved-if-shooting-8a6a57b5305a099b',
+    'approved-if-shooting-00bdbe23c2036288',
+    'approved-if-shooting-0a733344701eba91',
+    'approved-if-shooting-5675d0dd11d08058',
+    'approved-if-shooting-876e027184763224',
+    'approved-if-shooting-966e783d3b473c1e',
+    'approved-if-shooting-842117f5aa9eb50a'
+  ]
+};
 function assertRetained(original, next) {
   const { supersededIds } = qualificationSupersessionLinks(next.qualificationHistory);
   for (const previous of original.qualificationRecords) {
+    const replacementIds = reviewedReplacements[previous.id];
+    if (replacementIds) {
+      const replacements = replacementIds.map((id) => next.qualificationRecords.find((row) => row.id === id));
+      assert.ok(replacements.every(Boolean), `Lost reviewed replacement for ${previous.id}`);
+      assert.ok(
+        replacementIds.every((id) => next.qualificationHistory.some((row) => row.id === id)),
+        `Lost reviewed replacement history for ${previous.id}`
+      );
+      assert.equal(
+        replacements.reduce((sum, record) => sum + record.quotaCount, 0),
+        previous.quotaCount,
+        `Changed quota total for ${previous.id}`
+      );
+      continue;
+    }
     assert.ok(
       next.qualificationHistory.some((row) => row.id === previous.id),
       `Lost history ${previous.id}`

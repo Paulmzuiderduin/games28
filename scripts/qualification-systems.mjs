@@ -28,6 +28,7 @@ function system(key, label, governingBody, sports, url, options = {}) {
     entryUrl: options.entryUrl || null,
     extraHosts: options.extraHosts || [],
     adapter: options.adapter || null,
+    additionalSources: options.additionalSources || [],
     evidenceTerms: options.evidenceTerms || [],
     confirmationCandidates: options.confirmationCandidates || [],
     // These are qualification-level labels, never LA28 schedule rounds or sessions.
@@ -287,7 +288,25 @@ export const qualificationSystems = [
         qualificationEvent('jumping-individual', 'Jumping - Individual', ['Equestrian'])
       ],
       notes:
-        'Review source: Equestrian Australia reports the six Dressage team quota allocations at Aachen. FEI remains the governing qualification authority.'
+        'Review source: Equestrian Australia reports the six Dressage team quota allocations at Aachen. FEI remains the governing qualification authority.',
+      additionalSources: [
+        {
+          id: 'if-fei-la28-quota-tracker',
+          sourceLabel: 'FEI - LA28 Olympic Qualification tracker',
+          governingBody: 'Fédération Equestre Internationale',
+          sourceTier: 'if',
+          sourceType: 'quota_tracker',
+          status: 'structured_live',
+          adapter: 'fei_quota_tracker_pdf',
+          url: 'https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf',
+          rulesUrl: 'https://inside.fei.org/fei/games/la28/disciplines',
+          allocationUrl: 'https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf',
+          qualificationEvents: [],
+          iocDocuments: [],
+          notes:
+            'Explicit FEI List of Qualified Nations. Only versioned NOC allocation rows are imported; eligibility and ranking documents are not quota evidence.'
+        }
+      ]
     }
   ),
   system('fencing', 'Fencing', 'International Fencing Federation', ['Fencing'], 'https://fie.org/'),
@@ -439,11 +458,15 @@ export const qualificationSystems = [
     'Shooting',
     'International Shooting Sport Federation',
     ['Shooting (Rifle & Pistol)', 'Shooting (Shotgun)'],
-    'https://www.issf-sports.org/competitions/3488',
+    'https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country',
     {
-      status: 'rules_published',
+      status: 'structured_live',
       sourceType: 'quota_tracker',
       adapter: 'issf_quota_tracker',
+      rulesUrl: 'https://www.issf-sports.org/competitions/3488',
+      allocationUrl: 'https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country',
+      notes:
+        'Only the versioned allocated section is imported. Host rows already covered by IOC evidence and open ranking/universality places are excluded.',
       qualificationEvents: [
         qualificationEvent('10m-air-rifle-men', '10m Air Rifle Men', ['Shooting (Rifle & Pistol)']),
         qualificationEvent('10m-air-rifle-women', '10m Air Rifle Women', ['Shooting (Rifle & Pistol)']),
@@ -596,31 +619,41 @@ export function buildQualificationSystemIndex(scheduleEntries) {
   return { systems, missingSports, bySport };
 }
 
-export function toQualificationSources(systems) {
-  return systems.map((entry) => ({
-    id: `if-${entry.key}`,
+function toQualificationSource(entry, additional = null, index = 0) {
+  const value = additional ? { ...entry, ...additional } : entry;
+  return {
+    id: additional?.id || (additional ? `if-${entry.key}-additional-${index + 1}` : `if-${entry.key}`),
     qualificationSystemKey: entry.key,
-    label: entry.sourceLabel || `${entry.governingBody} - ${entry.label}`,
-    governingBody: entry.governingBody,
-    sport: entry.label,
-    sports: entry.sports,
-    sourceTier: entry.sourceTier,
-    kind: entry.sourceType,
-    status: STATUS_VALUES.has(entry.status) ? entry.status : 'watching',
-    rulesUrl: entry.rulesUrl,
-    iocDocuments: entry.iocDocuments,
-    allocationUrl: entry.allocationUrl,
-    entryUrl: entry.entryUrl,
-    extraHosts: entry.extraHosts,
-    adapter: entry.adapter,
-    evidenceTerms: entry.evidenceTerms,
-    confirmationCandidates: entry.confirmationCandidates,
-    qualificationEvents: entry.qualificationEvents,
-    sourcePublishedAt: entry.sourcePublishedAt,
-    sourceCheckMode: entry.sourceCheckMode,
-    sourceCheckReason: entry.sourceCheckReason,
-    url: entry.url,
+    label: additional
+      ? additional.sourceLabel || `${value.governingBody} - ${entry.label}`
+      : entry.sourceLabel || `${entry.governingBody} - ${entry.label}`,
+    governingBody: value.governingBody,
+    sport: additional?.sport || entry.label,
+    sports: additional?.sports || entry.sports,
+    sourceTier: value.sourceTier,
+    kind: value.sourceType,
+    status: STATUS_VALUES.has(value.status) ? value.status : 'watching',
+    rulesUrl: value.rulesUrl,
+    iocDocuments: additional ? additional.iocDocuments || [] : entry.iocDocuments,
+    allocationUrl: value.allocationUrl,
+    entryUrl: value.entryUrl,
+    extraHosts: value.extraHosts,
+    adapter: value.adapter,
+    evidenceTerms: additional ? additional.evidenceTerms || [] : entry.evidenceTerms,
+    confirmationCandidates: additional ? [] : entry.confirmationCandidates,
+    qualificationEvents: additional ? additional.qualificationEvents || [] : entry.qualificationEvents,
+    sourcePublishedAt: additional ? additional.sourcePublishedAt || null : entry.sourcePublishedAt,
+    sourceCheckMode: value.sourceCheckMode,
+    sourceCheckReason: additional ? additional.sourceCheckReason || null : entry.sourceCheckReason,
+    url: value.url,
     refreshPolicy: 'daily',
-    notes: entry.notes
-  }));
+    notes: value.notes
+  };
+}
+
+export function toQualificationSources(systems) {
+  return systems.flatMap((entry) => [
+    toQualificationSource(entry),
+    ...(entry.additionalSources || []).map((additional, index) => toQualificationSource(entry, additional, index))
+  ]);
 }

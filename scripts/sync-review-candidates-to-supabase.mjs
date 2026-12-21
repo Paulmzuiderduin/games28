@@ -19,6 +19,8 @@ function headers(serviceRoleKey) {
 }
 
 function toDatabaseCandidate(entry) {
+  const resolution = entry.resolution || entry.status;
+  const resolved = ['approved', 'rejected'].includes(resolution);
   return {
     id: entry.id,
     source_id:
@@ -27,7 +29,18 @@ function toDatabaseCandidate(entry) {
     extracted_evidence: entry.extractedEvidence || entry.extracted_evidence,
     reason: entry.reason,
     detected_at: entry.detectedAt || entry.detected_at,
-    suggested_record: entry.suggestedRecord || entry.suggested_record || null
+    suggested_record: entry.suggestedRecord || entry.suggested_record || null,
+    ...(resolved
+      ? {
+          status: resolution,
+          confirmation_record:
+            resolution === 'approved'
+              ? entry.confirmation_record || entry.confirmationRecord || entry.record || null
+              : null,
+          resolution_note: entry.resolutionNote || entry.resolution_note || entry.reason || null,
+          resolved_at: entry.resolvedAt || entry.resolved_at || entry.record?.verifiedAt || null
+        }
+      : {})
   };
 }
 
@@ -48,7 +61,9 @@ function reviewEvidenceChanged(candidate, existing) {
     next.source_url !== existing.source_url ||
     next.extracted_evidence !== existing.extracted_evidence ||
     next.reason !== existing.reason ||
-    stableJson(next.suggested_record) !== stableJson(existing.suggested_record)
+    stableJson(next.suggested_record) !== stableJson(existing.suggested_record) ||
+    Boolean(next.status && next.status !== existing.status) ||
+    stableJson(next.confirmation_record || null) !== stableJson(existing.confirmation_record || null)
   );
 }
 
@@ -75,6 +90,7 @@ export async function syncReviewCandidates({ candidates, supabaseUrl, serviceRol
     }
   );
   const existingById = new Map(existing.map((candidate) => [candidate.id, candidate]));
+  const candidatesById = new Map(candidates.map((candidate) => [candidate.id, candidate]));
   const newCandidates = candidates.filter((candidate) => !existingById.has(candidate.id));
   const evidenceUpdates = candidates.filter((candidate) => {
     const existingCandidate = existingById.get(candidate.id);
@@ -87,9 +103,10 @@ export async function syncReviewCandidates({ candidates, supabaseUrl, serviceRol
   // Older upserts could reset an approved row to pending. A pending row that
   // retains its confirmation record is unambiguously such a reset: reopening
   // an item in Admin clears that record first.
-  const resetApprovals = existing.filter(
-    (candidate) => candidate.status === 'pending' && candidate.confirmation_record
-  );
+  const resetApprovals = existing.filter((candidate) => {
+    const resolution = candidatesById.get(candidate.id)?.resolution || candidatesById.get(candidate.id)?.status;
+    return candidate.status === 'pending' && candidate.confirmation_record && resolution !== 'rejected';
+  });
   await Promise.all(
     resetApprovals.map(async (candidate) => {
       const response = await fetchImpl(`${endpoint}?id=eq.${encodeURIComponent(candidate.id)}`, {

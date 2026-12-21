@@ -3,7 +3,7 @@ function pick(value, keys) {
 }
 
 const SOURCE_KEYS =
-  'id qualificationSystemKey label governingBody sport sports qualificationEvents sourceTier kind status url rulesUrl iocDocuments allocationUrl entryUrl refreshPolicy sourceCheckMode sourceCheckReason checkStatus checkedAt available httpStatus resolvedUrl lastSuccessfulAt healthCheckFailedAt'.split(
+  'id qualificationSystemKey label governingBody sport sports qualificationEvents sourceTier kind status url rulesUrl iocDocuments allocationUrl entryUrl refreshPolicy sourceCheckMode sourceCheckReason checkStatus checkedAt available httpStatus resolvedUrl lastSuccessfulAt healthCheckFailedAt checkError adapter dataValidated tracker'.split(
     ' '
   );
 const CARD_KEYS =
@@ -11,7 +11,7 @@ const CARD_KEYS =
     ' '
   );
 const META_KEYS =
-  'communityReferenceCount communityScheduleUrl countryCount flagPack hasSecondaryScheduleSource lastChangedAt officialCandidateCount officialEventPdfUrl officialPageUrl officialPdfHash officialSessionPdfUrl officialSourceVersion officialValidation officialShadowSuccessStreak qualificationCount qualificationRecordCount qualificationHistoryCount qualificationRejectedCount qualificationReviewCount qualificationAutoRecordCount qualificationSourceScanCount qualificationReferenceSourceCount qualificationPolicy iocQualificationRules qualificationCoverage countrySelectionCoverage refreshCadence scheduleAuthority scheduleCount entryListCount entryListAppliedCount shadowMode sportCount staleWarning'.split(
+  'communityReferenceCount communityScheduleUrl countryCount flagPack hasSecondaryScheduleSource lastChangedAt officialCandidateCount officialEventPdfUrl officialPageUrl officialPdfHash officialSessionPdfUrl officialSourceVersion officialValidation officialShadowSuccessStreak qualificationCount qualificationRecordCount qualificationHistoryCount qualificationRejectedCount qualificationReviewCount qualificationAutoRecordCount qualificationTrackerCandidateCount qualificationTrackerDuplicateCount qualificationSourceScanCount qualificationReferenceSourceCount qualificationPolicy iocQualificationRules qualificationCoverage countrySelectionCoverage refreshCadence scheduleAuthority scheduleCount entryListCount entryListAppliedCount shadowMode sportCount staleWarning'.split(
     ' '
   );
 
@@ -37,7 +37,18 @@ export function publicIngestion(ingestion) {
   return {
     checkedAt: ingestion.checkedAt,
     scans: (ingestion.scans || []).map((scan) =>
-      pick(scan, ['sourceId', 'checkedAt', 'format', 'rowCount', 'structuredRecordCount', 'truncated', 'dataValidated'])
+      pick(scan, [
+        'sourceId',
+        'checkedAt',
+        'format',
+        'rowCount',
+        'structuredRecordCount',
+        'reviewCandidateIds',
+        'truncated',
+        'dataValidated',
+        'adapter',
+        'error'
+      ])
     ),
     reviewCount: (ingestion.reviewQueue || []).length
   };
