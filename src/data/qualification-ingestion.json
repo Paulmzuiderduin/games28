@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T12:58:59.305Z",
+  "checkedAt": "2026-12-22T12:42:20.682Z",
   "rejected": [
     {
       "id": "approved-review-if-cricket-aus-571e1aa10148b156",
@@ -23,36 +23,6 @@
       "id": "approved-review-if-cricket-rsa-84005752d2b77618",
       "problems": [
         "allocated places must use a quota record; named athletes or teams require earned, selected, or entered evidence"
-      ]
-    },
-    {
-      "id": "approved-review-jpn-surfing-men-asian-games-2026",
-      "problems": [
-        "duplicate qualification record id"
-      ]
-    },
-    {
-      "id": "approved-review-jpn-surfing-women-asian-games-2026",
-      "problems": [
-        "duplicate qualification record id"
-      ]
-    },
-    {
-      "id": "approved-review-mas-squash-men-asian-games-2026",
-      "problems": [
-        "duplicate qualification record id"
-      ]
-    },
-    {
-      "id": "approved-review-mas-squash-women-asian-games-2026",
-      "problems": [
-        "duplicate qualification record id"
-      ]
-    },
-    {
-      "id": "approved-review-rus-artistic-team-men-rotterdam-2026",
-      "problems": [
-        "duplicate qualification record id"
       ]
     }
   ],
@@ -1146,17 +1116,87 @@
       "resolution": "pending",
       "sourceId": "if-fih-usa-host-la28",
       "sourceUrl": "https://www.fih.hockey/news/road-to-la28-continental-glory-and-olympic-qualifying-on-the-line-at-20th-asian-games"
+    },
+    {
+      "detectedAt": "2026-12-22T12:42:20.682Z",
+      "extractedEvidence": "AIN · 50m Rifle 3 Positions Men · PIMENOV Dmitrii · 2026 WCH, Doha (QAT) · tracker version 2026-11-29",
+      "id": "review-if-shooting-bb9c9cbfc6514589",
+      "reason": "Official ISSF allocation found for a code outside the Games28 NOC registry. Review the registry before publication.",
+      "resolution": "pending",
+      "sourceId": "if-shooting",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "suggestedRecord": {
+        "athleteName": "PIMENOV Dmitrii",
+        "disciplines": [
+          "50m Rifle 3 Positions Men"
+        ],
+        "id": "approved-if-shooting-fe1d34fdf8bd34de",
+        "noc": "AIN",
+        "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+        "qualificationRoute": "2026 WCH, Doha (QAT)",
+        "quotaCount": 1,
+        "reviewCandidateId": "review-if-shooting-bb9c9cbfc6514589",
+        "sourceId": "if-shooting",
+        "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+        "sourceRecordType": "review_approved",
+        "sourceTier": "if",
+        "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+        "sport": "Shooting (Rifle & Pistol)",
+        "state": "allocated",
+        "subjectType": "noc_quota",
+        "teamName": null,
+        "teamSizeMax": null,
+        "verifiedAt": "2026-12-22T12:42:20.682Z"
+      }
+    },
+    {
+      "detectedAt": "2026-12-22T12:42:20.682Z",
+      "extractedEvidence": "AIN · Trap Women · SEMIANOVA Daria · 2026 WCH, Doha (QAT) · tracker version 2026-11-29",
+      "id": "review-if-shooting-94f07c05a2f85eeb",
+      "reason": "Official ISSF allocation found for a code outside the Games28 NOC registry. Review the registry before publication.",
+      "resolution": "pending",
+      "sourceId": "if-shooting",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "suggestedRecord": {
+        "athleteName": "SEMIANOVA Daria",
+        "disciplines": [
+          "Trap Women"
+        ],
+        "id": "approved-if-shooting-0379689017eaa7e5",
+        "noc": "AIN",
+        "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+        "qualificationRoute": "2026 WCH, Doha (QAT)",
+        "quotaCount": 1,
+        "reviewCandidateId": "review-if-shooting-94f07c05a2f85eeb",
+        "sourceId": "if-shooting",
+        "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+        "sourceRecordType": "review_approved",
+        "sourceTier": "if",
+        "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+        "sport": "Shooting (Shotgun)",
+        "state": "allocated",
+        "subjectType": "noc_quota",
+        "teamName": null,
+        "teamSizeMax": null,
+        "verifiedAt": "2026-12-22T12:42:20.682Z"
+      }
     }
   ],
   "scans": [
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-      "format": "unavailable",
+      "adapter": {
+        "eligible": false,
+        "name": "unconfigured",
+        "rowCount": 0
+      },
+      "checkedAt": "2026-12-22T12:42:20.682Z",
+      "dataValidated": false,
+      "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
       "rowCount": 0,
       "sourceId": "if-3x3-basketball",
-      "structuredRecordCount": 0
+      "structuredRecordCount": 0,
+      "truncated": false
     },
     {
       "adapter": {
@@ -1164,7 +1204,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1179,7 +1219,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1194,7 +1234,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1205,7 +1245,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1220,7 +1260,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1235,7 +1275,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1250,7 +1290,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1265,7 +1305,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1280,7 +1320,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1300,7 +1340,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1315,7 +1355,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1333,11 +1373,30 @@
     },
     {
       "adapter": {
+        "eligible": true,
+        "name": "fei_quota_tracker_pdf",
+        "reason": null,
+        "resolvedUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+        "reviewRowCount": 0,
+        "rowCount": 24,
+        "sourcePublishedAt": "2026-08-25T00:00:00.000Z"
+      },
+      "checkedAt": "2026-12-22T12:42:20.682Z",
+      "dataValidated": true,
+      "format": "application/pdf",
+      "reviewCandidateIds": [],
+      "rowCount": 24,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "structuredRecordCount": 24,
+      "truncated": false
+    },
+    {
+      "adapter": {
         "eligible": false,
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1352,7 +1411,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1367,7 +1426,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1382,7 +1441,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1397,7 +1456,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1412,7 +1471,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1427,7 +1486,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1444,7 +1503,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1459,7 +1518,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1474,7 +1533,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1489,7 +1548,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1504,14 +1563,14 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
       "rowCount": 0,
       "sourceId": "if-rugby-sevens",
       "structuredRecordCount": 0,
-      "truncated": true
+      "truncated": false
     },
     {
       "adapter": {
@@ -1519,7 +1578,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1530,18 +1589,28 @@
     },
     {
       "adapter": {
-        "eligible": false,
+        "allocatedRowCount": 52,
+        "eligible": true,
+        "hostRowsExcluded": 4,
         "name": "issf_quota_tracker",
-        "resolvedUrl": "https://www.issf-sports.org/competitions/3488",
-        "rowCount": 0
+        "namedRowCount": 48,
+        "openRowsExcluded": 288,
+        "reason": null,
+        "resolvedUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+        "reviewRowCount": 2,
+        "rowCount": 52,
+        "sourcePublishedAt": "2026-11-29T00:00:00.000Z"
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
-      "dataValidated": false,
+      "checkedAt": "2026-12-22T12:42:20.682Z",
+      "dataValidated": true,
       "format": "text/html; charset=utf-8",
-      "reviewCandidateIds": [],
-      "rowCount": 0,
+      "reviewCandidateIds": [
+        "review-if-shooting-bb9c9cbfc6514589",
+        "review-if-shooting-94f07c05a2f85eeb"
+      ],
+      "rowCount": 52,
       "sourceId": "if-shooting",
-      "structuredRecordCount": 0,
+      "structuredRecordCount": 46,
       "truncated": false
     },
     {
@@ -1550,7 +1619,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1565,7 +1634,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1576,7 +1645,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1587,7 +1656,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1598,7 +1667,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1613,7 +1682,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1628,7 +1697,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1643,7 +1712,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1658,7 +1727,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1671,7 +1740,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -1686,7 +1755,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -1701,7 +1770,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1716,7 +1785,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1731,7 +1800,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1746,7 +1815,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -1761,7 +1830,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -1778,7 +1847,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1796,7 +1865,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; Charset=ISO-8859-1",
       "reviewCandidateIds": [],
@@ -1811,7 +1880,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1826,7 +1895,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1841,7 +1910,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1859,7 +1928,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1876,7 +1945,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1891,7 +1960,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1906,7 +1975,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html",
       "reviewCandidateIds": [],
@@ -1921,7 +1990,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1938,7 +2007,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -1953,7 +2022,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -1968,7 +2037,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -1985,7 +2054,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2000,7 +2069,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2015,7 +2084,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2030,7 +2099,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2045,7 +2114,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2060,7 +2129,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2071,7 +2140,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "reference_only",
       "reviewCandidateIds": [],
@@ -2082,7 +2151,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html, application/json;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2097,7 +2166,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2112,7 +2181,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2127,7 +2196,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2142,7 +2211,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2157,7 +2226,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2172,7 +2241,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2187,7 +2256,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2202,7 +2271,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2217,7 +2286,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2234,7 +2303,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2249,7 +2318,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2264,7 +2333,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2279,7 +2348,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2296,7 +2365,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2313,7 +2382,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2330,7 +2399,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2345,7 +2414,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2363,7 +2432,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2378,7 +2447,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2393,7 +2462,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2408,7 +2477,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2423,7 +2492,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2438,7 +2507,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2453,7 +2522,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2468,7 +2537,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2483,7 +2552,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2500,7 +2569,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2515,7 +2584,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2532,7 +2601,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2547,7 +2616,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [],
@@ -2562,7 +2631,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2577,7 +2646,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2592,7 +2661,7 @@
         "name": "official_confirmation_article",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [
@@ -2612,7 +2681,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2627,7 +2696,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "application/pdf",
       "reviewCandidateIds": [],
@@ -2637,7 +2706,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2651,7 +2720,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2668,7 +2737,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2685,7 +2754,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [],
@@ -2700,7 +2769,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=UTF-8",
       "reviewCandidateIds": [],
@@ -2715,7 +2784,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2732,7 +2801,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html;charset=utf-8",
       "reviewCandidateIds": [
@@ -2744,7 +2813,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2753,7 +2822,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2762,7 +2831,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2771,7 +2840,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2780,7 +2849,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2789,7 +2858,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2798,7 +2867,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2807,7 +2876,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2816,7 +2885,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2825,7 +2894,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2834,7 +2903,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2843,7 +2912,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2852,7 +2921,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2861,7 +2930,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2870,7 +2939,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2879,7 +2948,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2893,7 +2962,7 @@
         "name": "unconfigured",
         "rowCount": 0
       },
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html; charset=utf-8",
       "reviewCandidateIds": [
@@ -2906,7 +2975,7 @@
     },
     {
       "adapter": null,
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "dataValidated": false,
       "format": "text/html",
       "reviewCandidateIds": [],
@@ -2916,7 +2985,7 @@
       "truncated": false
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2925,7 +2994,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2934,7 +3003,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2943,7 +3012,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2952,7 +3021,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2961,7 +3030,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2970,7 +3039,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2979,7 +3048,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2988,7 +3057,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -2997,7 +3066,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3006,7 +3075,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3015,7 +3084,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3024,7 +3093,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3033,7 +3102,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3042,7 +3111,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3051,7 +3120,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3060,7 +3129,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3069,7 +3138,7 @@
       "structuredRecordCount": 0
     },
     {
-      "checkedAt": "2026-12-21T12:58:59.305Z",
+      "checkedAt": "2026-12-22T12:42:20.682Z",
       "error": "The operation was aborted due to timeout",
       "format": "unavailable",
       "reviewCandidateIds": [],
@@ -3078,5 +3147,1546 @@
       "structuredRecordCount": 0
     }
   ],
-  "structuredRecords": []
+  "structuredRecords": [
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-2895a1df832a38df",
+      "noc": "USA",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "Host Country",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-985e93e8b470056c",
+      "noc": "GER",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-cd610fb46b20886b",
+      "noc": "BEL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-ee2a6bd743c8aec6",
+      "noc": "GBR",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-ef9c5ad0095dd4fb",
+      "noc": "ITA",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-340ab05b591da57e",
+      "noc": "SUI",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-aabdb925482f74f1",
+      "noc": "IRL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Jumping - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-06a4b6f082e80375",
+      "noc": "FRA",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Jumping World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-b88871db10fefecc",
+      "noc": "USA",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "Host Country",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-023ea93cbfb6d132",
+      "noc": "GER",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-2235f5af4e97a232",
+      "noc": "GBR",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-95a3a544a270939d",
+      "noc": "DEN",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-8ef7f746e5a1ea4b",
+      "noc": "BEL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-7f4c5d4321e10610",
+      "noc": "NED",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-7640265f15742b4e",
+      "noc": "SWE",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) – 6 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Dressage - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-9aa7ae84698bc221",
+      "noc": "AUS",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Dressage World Championship, Aachen (GER) (11-23 August 2026) - Highest Ranked Team from Olympic Group G",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-16fca9fd409d87ce",
+      "noc": "USA",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "Host Country",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-58df0ebff3bc377d",
+      "noc": "GBR",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-a32719cb4dd65c2c",
+      "noc": "GER",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-d93de43dcb6c7763",
+      "noc": "IRL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-ee9edba47b7fe8d8",
+      "noc": "SUI",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-1eb039192f810741",
+      "noc": "NZL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-57e8cf8150fe9629",
+      "noc": "SWE",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": null,
+      "disciplines": [
+        "Eventing - Team"
+      ],
+      "id": "auto-if-fei-la28-quota-tracker-1bf4b66c418918d9",
+      "noc": "BEL",
+      "notes": "Official FEI LA28 tracker PDF 2026-08-25. One team quota with at most 3 athletes; the PDF column reports athlete places.",
+      "qualificationRoute": "FEI Eventing World Championship, Aachen (GER) (11-23 August 2026) – 7 Highest Ranked Teams",
+      "quotaCount": 1,
+      "sourceId": "if-fei-la28-quota-tracker",
+      "sourcePublishedAt": "2026-08-25T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://inside.fei.org/system/files/LA28%20-%20Olympic%20Qualification%20tracker.pdf",
+      "sport": "Equestrian",
+      "state": "allocated",
+      "subjectType": "team_quota",
+      "teamName": null,
+      "teamSizeMax": 3,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "EBERHARDT Alexis Exequiel",
+      "disciplines": [
+        "10m Air Rifle Men"
+      ],
+      "id": "auto-if-shooting-3500db9fce80e896",
+      "noc": "ARG",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "SHENG Lihao",
+      "disciplines": [
+        "10m Air Rifle Men"
+      ],
+      "id": "auto-if-shooting-dd0a913403841c66",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "HU Kai",
+      "disciplines": [
+        "10m Air Pistol Men"
+      ],
+      "id": "auto-if-shooting-5f76d9d0ec0d1cb9",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "QI Ying",
+      "disciplines": [
+        "Trap Men"
+      ],
+      "id": "auto-if-shooting-1299f6d04fb6bb69",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "HAN Jiayu",
+      "disciplines": [
+        "10m Air Rifle Women"
+      ],
+      "id": "auto-if-shooting-04613f7ae80e0e48",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "JIANG Ranxin",
+      "disciplines": [
+        "10m Air Pistol Women"
+      ],
+      "id": "auto-if-shooting-86fca2137ef5b1b4",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ZHANG Yueyue",
+      "disciplines": [
+        "25m Pistol Women"
+      ],
+      "id": "auto-if-shooting-567e16f7f4c9f76f",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "JIANG Yiting",
+      "disciplines": [
+        "Skeet Women"
+      ],
+      "id": "auto-if-shooting-a7c07ce18b694bfc",
+      "noc": "CHN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MARICIC Miran",
+      "disciplines": [
+        "10m Air Rifle Men"
+      ],
+      "id": "auto-if-shooting-b9209be66da1aade",
+      "noc": "CRO",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "GRAU POTRILLE Jorge",
+      "disciplines": [
+        "25m Rapid Fire Pistol Men"
+      ],
+      "id": "auto-if-shooting-9da0a7f0312a41bb",
+      "noc": "CUB",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "DUBOVY Jindrich",
+      "disciplines": [
+        "10m Air Pistol Men"
+      ],
+      "id": "auto-if-shooting-fd53a131db2bd0f9",
+      "noc": "CZE",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "RAMPULA Matej",
+      "disciplines": [
+        "25m Rapid Fire Pistol Men"
+      ],
+      "id": "auto-if-shooting-f03c8625416072e4",
+      "noc": "CZE",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "HANSEN Jesper",
+      "disciplines": [
+        "Skeet Men"
+      ],
+      "id": "auto-if-shooting-59cee7d493eb1def",
+      "noc": "DEN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MEHELBA Azmy",
+      "disciplines": [
+        "Skeet Men"
+      ],
+      "id": "auto-if-shooting-5b01f45f1d4b7132",
+      "noc": "EGY",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "BESSAGUET Clement",
+      "disciplines": [
+        "25m Rapid Fire Pistol Men"
+      ],
+      "id": "auto-if-shooting-194238ebde42a104",
+      "noc": "FRA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MULLER Oceanne",
+      "disciplines": [
+        "10m Air Rifle Women"
+      ],
+      "id": "auto-if-shooting-721c3faa96a6e301",
+      "noc": "FRA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "PETER Florian",
+      "disciplines": [
+        "25m Rapid Fire Pistol Men"
+      ],
+      "id": "auto-if-shooting-6a6f4ce4b87d3479",
+      "noc": "GER",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "RUANO OLIVA Adriana",
+      "disciplines": [
+        "Trap Women"
+      ],
+      "id": "auto-if-shooting-2cb30c83b068522e",
+      "noc": "GUA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MAJOR Veronika",
+      "disciplines": [
+        "10m Air Pistol Women"
+      ],
+      "id": "auto-if-shooting-0f836a005228fa1e",
+      "noc": "HUN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "KUMAR Niraj",
+      "disciplines": [
+        "50m Rifle 3 Positions Men"
+      ],
+      "id": "auto-if-shooting-be43c7b1e2109bdb",
+      "noc": "IND",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MALVIYA Jaypal",
+      "disciplines": [
+        "10m Air Pistol Men"
+      ],
+      "id": "auto-if-shooting-d8c4a839e2f70e8b",
+      "noc": "IND",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "KAPOOR Vivaan",
+      "disciplines": [
+        "Trap Men"
+      ],
+      "id": "auto-if-shooting-74dfbe5d37d761a2",
+      "noc": "IND",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ROSTAMIYAN Haniyeh",
+      "disciplines": [
+        "10m Air Pistol Women"
+      ],
+      "id": "auto-if-shooting-863bb9e85e7f923b",
+      "noc": "IRI",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ROSSI Jessica",
+      "disciplines": [
+        "Trap Women"
+      ],
+      "id": "auto-if-shooting-aaa0777167cbd63f",
+      "noc": "ITA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "NOBATA Misaki",
+      "disciplines": [
+        "50m Rifle 3 Positions Women"
+      ],
+      "id": "auto-if-shooting-4673f29abf88c9ca",
+      "noc": "JPN",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ORYNBAY Assem",
+      "disciplines": [
+        "Skeet Women"
+      ],
+      "id": "auto-if-shooting-0c8bbc857502d32a",
+      "noc": "KAZ",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "BAN Hyojin",
+      "disciplines": [
+        "10m Air Rifle Women"
+      ],
+      "id": "auto-if-shooting-8a138df716232aeb",
+      "noc": "KOR",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "OH Sehee",
+      "disciplines": [
+        "50m Rifle 3 Positions Women"
+      ],
+      "id": "auto-if-shooting-0b96e89a34f4b38b",
+      "noc": "KOR",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "YANG Jiin",
+      "disciplines": [
+        "25m Pistol Women"
+      ],
+      "id": "auto-if-shooting-d0706baf925ac52f",
+      "noc": "KOR",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ALFAIHAN Abdulrahman",
+      "disciplines": [
+        "Trap Men"
+      ],
+      "id": "auto-if-shooting-d7826d301d36f5d0",
+      "noc": "KUW",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ALSAAD Abdulaziz",
+      "disciplines": [
+        "Skeet Men"
+      ],
+      "id": "auto-if-shooting-9453a9b07c0fe555",
+      "noc": "KUW",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ZAVALA VAZQUEZ Alejandra",
+      "disciplines": [
+        "25m Pistol Women"
+      ],
+      "id": "auto-if-shooting-eb9c4e506586ab63",
+      "noc": "MEX",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "HEGG Jon-Hermann",
+      "disciplines": [
+        "50m Rifle 3 Positions Men"
+      ],
+      "id": "auto-if-shooting-8bbf47ad1ad4ee9c",
+      "noc": "NOR",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "PACHECO ESPINOSA Nicolas",
+      "disciplines": [
+        "Skeet Men"
+      ],
+      "id": "auto-if-shooting-5a0e740989039b81",
+      "noc": "PER",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "STOJADINOVIC Aleksandra",
+      "disciplines": [
+        "50m Rifle 3 Positions Women"
+      ],
+      "id": "auto-if-shooting-7b3d02ae417a0a63",
+      "noc": "SRB",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "JANY Patrik",
+      "disciplines": [
+        "10m Air Rifle Men"
+      ],
+      "id": "auto-if-shooting-aaf1fc37183fee28",
+      "noc": "SVK",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "STIBRAVA Monika",
+      "disciplines": [
+        "Skeet Women"
+      ],
+      "id": "auto-if-shooting-fdaa476706c3836d",
+      "noc": "SVK",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "BARNICK Gavin Raymond Leigh",
+      "disciplines": [
+        "50m Rifle 3 Positions Men"
+      ],
+      "id": "auto-if-shooting-55f74a092b0f375c",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MOWRER Nickolaus",
+      "disciplines": [
+        "10m Air Pistol Men"
+      ],
+      "id": "auto-if-shooting-8a6a57b5305a099b",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ELLER Walton",
+      "disciplines": [
+        "Trap Men"
+      ],
+      "id": "auto-if-shooting-00bdbe23c2036288",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "MADDALENA Sagen",
+      "disciplines": [
+        "10m Air Rifle Women"
+      ],
+      "id": "auto-if-shooting-0a733344701eba91",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "ZAUN Katie Lorraine",
+      "disciplines": [
+        "50m Rifle 3 Positions Women"
+      ],
+      "id": "auto-if-shooting-5675d0dd11d08058",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "KORKHIN Ada Claudia",
+      "disciplines": [
+        "10m Air Pistol Women"
+      ],
+      "id": "auto-if-shooting-876e027184763224",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "TOZIER Rachel",
+      "disciplines": [
+        "Trap Women"
+      ],
+      "id": "auto-if-shooting-966e783d3b473c1e",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "SIMONTON Samantha",
+      "disciplines": [
+        "Skeet Women"
+      ],
+      "id": "auto-if-shooting-842117f5aa9eb50a",
+      "noc": "USA",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 CAT, Lima (PER)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Shotgun)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    },
+    {
+      "athleteName": "TRINH Thu Vinh",
+      "disciplines": [
+        "25m Pistol Women"
+      ],
+      "id": "auto-if-shooting-d7e94fa70277177f",
+      "noc": "VIE",
+      "notes": "Official ISSF LA28 quota tracker, version 2026-11-29. The place belongs to the NOC; the named athlete is not confirmed as selected.",
+      "qualificationRoute": "2026 WCH, Doha (QAT)",
+      "quotaCount": 1,
+      "sourceId": "if-shooting",
+      "sourcePublishedAt": "2026-11-29T00:00:00.000Z",
+      "sourceRecordType": "structured_allocation",
+      "sourceTier": "if",
+      "sourceUrl": "https://www.issf-sports.org/competitions/olympic-qualification-data/quota-places/by-country",
+      "sport": "Shooting (Rifle & Pistol)",
+      "state": "allocated",
+      "subjectType": "noc_quota",
+      "teamName": null,
+      "teamSizeMax": null,
+      "verifiedAt": "2026-12-22T12:42:20.682Z"
+    }
+  ]
 }
